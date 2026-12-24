@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-24T04:11:28.166Z",
+  "updatedAt": "2026-12-24T18:00:39.768Z",
   "pricingConfigured": false,
   "pricing": null,
   "totals": {
-    "requests": 112,
-    "successfulResponses": 112,
-    "inputTokens": 83461,
-    "outputTokens": 284842,
-    "totalTokens": 368303,
+    "requests": 115,
+    "successfulResponses": 115,
+    "inputTokens": 85830,
+    "outputTokens": 292885,
+    "totalTokens": 378715,
     "estimatedCostUSD": null
   },
   "daily": {
@@ -297,6 +297,14 @@
       "inputTokens": 2226,
       "outputTokens": 7577,
       "totalTokens": 9803,
+      "estimatedCostUSD": null
+    },
+    "2026-12-25": {
+      "requests": 3,
+      "successfulResponses": 3,
+      "inputTokens": 2369,
+      "outputTokens": 8043,
+      "totalTokens": 10412,
       "estimatedCostUSD": null
     }
   }
