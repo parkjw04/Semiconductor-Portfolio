@@ -1,21 +1,7 @@
 {
-  "generatedAt": "2026-12-26T03:53:03.112Z",
+  "generatedAt": "2026-12-26T17:04:00.781Z",
   "dailyBriefing": "AI 브리핑은 추후 분석 기능 연결 후 제공됩니다.",
   "articles": [
-    {
-      "id": 874,
-      "title": "AI 반도체가 키우는 후공정 시장…하나마이크론 성장 기회 확대 - 핀포인트뉴스",
-      "category": "공정",
-      "source": "\"반도체 제조 공정 OR 반도체 미세공정\" - Google 뉴스",
-      "publishedAt": "2026-12-25",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GYllMc3hGejE3Yk41MFRsSUEtODU3MEpQSm9qSDBqc2VMTURuUDNNS1dHQ01ROTVrZFFxQWljZ2pCZzBHRGQzbE5sZnZPQllzY2MySHFnbTByTWE4Rk5fUFFEZkVMUkpZOF8tWk9mTUo2QlnSAXdBVV95cUxOakhSV3N2aXJlXzVtZEM4UWdPeVhialRtTzR1OUxEczNBOURMNUF1OWNUUEdVaXJ3a0QwcE5sVTkzSWliam51VEpBWXlYOGg4NHdnS29vS1hnQUUwNlFZQm5NejVDbVJVbC1FSnZ6Q2YxY2VPOVNYdw?oc=5",
-      "summary": "AI 반도체가 키우는 후공정 시장…하나마이크론 성장 기회 확대  핀포인트뉴스",
-      "technicalSignificance": "",
-      "careerRelevance": "",
-      "relatedJobs": [],
-      "skillsToLearn": [],
-      "terms": []
-    },
     {
       "id": 851,
       "title": "삼성-SK, 日 업체와 특허도 공유한다…깊어지는 반도체 기술 동맹 - 한국경제",
@@ -178,6 +164,45 @@
       "aiAnalyzedAt": "2026-12-22T18:26:29.097Z"
     },
     {
+      "id": 874,
+      "title": "AI 반도체가 키우는 후공정 시장…하나마이크론 성장 기회 확대 - 핀포인트뉴스",
+      "category": "공정",
+      "source": "\"반도체 제조 공정 OR 반도체 미세공정\" - Google 뉴스",
+      "publishedAt": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GYllMc3hGejE3Yk41MFRsSUEtODU3MEpQSm9qSDBqc2VMTURuUDNNS1dHQ01ROTVrZFFxQWljZ2pCZzBHRGQzbE5sZnZPQllzY2MySHFnbTByTWE4Rk5fUFFEZkVMUkpZOF8tWk9mTUo2QlnSAXdBVV95cUxOakhSV3N2aXJlXzVtZEM4UWdPeVhialRtTzR1OUxEczNBOURMNUF1OWNUUEdVaXJ3a0QwcE5sVTkzSWliam51VEpBWXlYOGg4NHdnS29vS1hnQUUwNlFZQm5NejVDbVJVbC1FSnZ6Q2YxY2VPOVNYdw?oc=5",
+      "summary": "AI 반도체가 키우는 후공정 시장…하나마이크론 성장 기회 확대  핀포인트뉴스",
+      "technicalSignificance": "제목상 AI 반도체 수요 확대가 후공정 시장과 하나마이크론의 성장 기회로 이어질 가능성을 다룹니다. AI 반도체는 칩 조립·패키징과 검사도 중요해 후공정의 역할이 커질 수 있습니다. 다만 기사 본문이 없어 구체적인 공정이나 수혜 규모는 확인하기 어렵습니다.",
+      "careerRelevance": "후공정·패키징·테스트 분야의 수요와 기술 동향을 살펴볼 수 있는 주제입니다. 실제 채용이나 회사별 성장 전망은 기사 제목만으로 판단하기 어렵습니다.",
+      "relatedJobs": [
+        "반도체 패키징 공정 엔지니어",
+        "반도체 테스트 엔지니어",
+        "후공정 제조기술 엔지니어",
+        "반도체 품질·수율 엔지니어"
+      ],
+      "skillsToLearn": [
+        "반도체 조립·패키징 및 테스트 공정 기초",
+        "패키지 구조와 열·전기적 특성 이해",
+        "공정 데이터 분석과 수율 개선 기초",
+        "반도체 품질 관리 및 불량 분석"
+      ],
+      "terms": [
+        {
+          "term": "후공정",
+          "explanation": "웨이퍼에서 회로를 만드는 전공정 이후, 칩을 자르고 연결·포장한 뒤 정상 작동하는지 검사하는 단계입니다."
+        },
+        {
+          "term": "패키징",
+          "explanation": "반도체 칩을 외부 회로와 연결하고 보호하는 구조로 만드는 작업입니다. 칩의 성능과 열 관리에도 영향을 줍니다."
+        },
+        {
+          "term": "테스트",
+          "explanation": "제조된 칩이 정해진 기능과 성능을 만족하는지 검사하는 과정입니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-27",
+      "aiAnalyzedAt": "2026-12-26T17:03:23.756Z"
+    },
+    {
       "id": 803,
       "title": "네패스, PLP 기반 AI 반도체용 2.5D 첨단 패키징 사업 확대 - 전자신문",
       "category": "패키징",
@@ -258,6 +283,45 @@
       "aiAnalyzedAt": "2026-12-20T16:27:39.745Z"
     },
     {
+      "id": 841,
+      "title": "네패스, PLP 기반 2.5D 첨단 패키징 사업 확대한다 - 세종경제뉴스",
+      "category": "패키징",
+      "source": "\"반도체 첨단 패키징 OR HBM 패키징\" - Google 뉴스",
+      "publishedAt": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwVzQyeEh2d1pxczRMUTlnNF9sRzl6c3ZkX29iczg0RHNWLWlfVGxINU82UXlubzRBR3JSSmJNcF9vNDhxNERiMWJ5QlI5OUxSeWJTOFRkU1hZWllUVWR5bk5IQjBialBDcHlBUtIBcEFVX3lxTE5oOXg2d1JTbks3R2JLUy02RjZZcV9mNEk4SmhqanJKNk5DWW1PdzRrMlk5dzNJXzcyVWQwTm9MUnZaSmtpZ0ZYek1acUtyN2luN1cwbjQwX1FkdHpDeUVPOHlNay1DeUZwMmFhVWhCSTg?oc=5",
+      "summary": "네패스, PLP 기반 2.5D 첨단 패키징 사업 확대한다  세종경제뉴스",
+      "technicalSignificance": "제목에 따르면 네패스가 패널레벨패키징(PLP)을 활용한 2.5D 첨단 패키징 사업을 확대하려는 내용이다. 패키징의 대형화·고집적화 가능성과 관련된 움직임으로 볼 수 있지만, 투자 규모, 양산 일정, 적용 제품 및 기술 성능은 제공된 내용만으로 확인할 수 없다.",
+      "careerRelevance": "첨단 패키징 사업 확대는 패키징 공정 개발·양산, 공정 통합, 품질 및 설비 직무와 연관될 수 있다. 실제 채용 규모나 요구 경력은 기사 본문이 없어 판단하기 어렵다.",
+      "relatedJobs": [
+        "첨단 패키징 공정 엔지니어",
+        "패키지 설계·공정 통합 엔지니어",
+        "패키징 설비 엔지니어",
+        "패키지 품질·신뢰성 엔지니어"
+      ],
+      "skillsToLearn": [
+        "반도체 패키징 공정과 조립 흐름",
+        "2.5D 패키징의 기본 구조와 인터포저 개념",
+        "PLP 공정 및 패널 기반 공정의 기초",
+        "패키지 수율·결함 분석과 품질 관리"
+      ],
+      "terms": [
+        {
+          "term": "PLP(Panel Level Packaging)",
+          "explanation": "웨이퍼 대신 큰 사각형 패널 형태의 기판 위에서 여러 반도체 칩을 패키징하는 방식이다. 패널 크기와 공정 조건에 따라 생산성이나 비용에 영향을 줄 수 있다."
+        },
+        {
+          "term": "2.5D 패키징",
+          "explanation": "여러 칩을 하나의 패키지 안에 나란히 배치하고, 인터포저 같은 연결 구조를 이용해 칩끼리 가깝게 연결하는 패키징 방식이다."
+        },
+        {
+          "term": "인터포저",
+          "explanation": "패키지 안에서 여러 칩을 연결하는 중간 기판 또는 배선 구조다. 칩 사이의 신호 연결을 돕는다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-26",
+      "aiAnalyzedAt": "2026-12-25T18:00:21.817Z"
+    },
+    {
       "id": 745,
       "title": "마이크론, 미국내 첫 HBM 패키징공장…한국 장비업계에 새 기회 - 연합뉴스",
       "category": "패키징",
@@ -299,57 +363,43 @@
       "aiAnalyzedAt": "2026-12-20T16:27:39.745Z"
     },
     {
-      "id": 791,
-      "title": "네패스, AI 반도체 대형화 대응…PLP 기반 2.5D 패키징 사업 확대 - 뉴스핌",
-      "category": "패키징",
-      "source": "\"반도체 첨단 패키징 OR HBM 패키징\" - Google 뉴스",
-      "publishedAt": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05YmNHaTF0aklHZDFiZVlFQlZWNnBONWl1UlpfWHp4U3hTUkluMUtTcVZCQWxGdFpRSWdhbjc2QmVodTNMcEcxLVZpb1RzMFBZRVBWenRRVnRlS25s?oc=5",
-      "summary": "네패스, AI 반도체 대형화 대응…PLP 기반 2.5D 패키징 사업 확대  뉴스핌",
-      "technicalSignificance": "",
-      "careerRelevance": "",
-      "relatedJobs": [],
-      "skillsToLearn": [],
-      "terms": []
-    },
-    {
-      "id": 841,
-      "title": "네패스, PLP 기반 2.5D 첨단 패키징 사업 확대한다 - 세종경제뉴스",
+      "id": 827,
+      "title": "전영현 삼성전자 반도체 '턴키' 전략 시험대, 브로드컴 AI 칩 패키징 검증 통과가 관건 - 비즈니스포스트",
       "category": "패키징",
       "source": "\"반도체 첨단 패키징 OR HBM 패키징\" - Google 뉴스",
       "publishedAt": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwVzQyeEh2d1pxczRMUTlnNF9sRzl6c3ZkX29iczg0RHNWLWlfVGxINU82UXlubzRBR3JSSmJNcF9vNDhxNERiMWJ5QlI5OUxSeWJTOFRkU1hZWllUVWR5bk5IQjBialBDcHlBUtIBcEFVX3lxTE5oOXg2d1JTbks3R2JLUy02RjZZcV9mNEk4SmhqanJKNk5DWW1PdzRrMlk5dzNJXzcyVWQwTm9MUnZaSmtpZ0ZYek1acUtyN2luN1cwbjQwX1FkdHpDeUVPOHlNay1DeUZwMmFhVWhCSTg?oc=5",
-      "summary": "네패스, PLP 기반 2.5D 첨단 패키징 사업 확대한다  세종경제뉴스",
-      "technicalSignificance": "제목에 따르면 네패스가 패널레벨패키징(PLP)을 활용한 2.5D 첨단 패키징 사업을 확대하려는 내용이다. 패키징의 대형화·고집적화 가능성과 관련된 움직임으로 볼 수 있지만, 투자 규모, 양산 일정, 적용 제품 및 기술 성능은 제공된 내용만으로 확인할 수 없다.",
-      "careerRelevance": "첨단 패키징 사업 확대는 패키징 공정 개발·양산, 공정 통합, 품질 및 설비 직무와 연관될 수 있다. 실제 채용 규모나 요구 경력은 기사 본문이 없어 판단하기 어렵다.",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OX2t3UFZzTDJTRmhPSEs1c0pOYUNDRUZLeTZhU0g3eTByRllRUzFBN1Zvb2N4Znp4bkhVOWZ2aHF5SlRma1FfNmFUZ2U3SEJnbjBncDBZRVVOajQ0UHRzOU5WTjh2OEloQnZuOGdjelFDN0U?oc=5",
+      "summary": "전영현 삼성전자 반도체 '턴키' 전략 시험대, 브로드컴 AI 칩 패키징 검증 통과가 관건  비즈니스포스트",
+      "technicalSignificance": "제목은 삼성전자의 반도체 턴키 전략이 브로드컴 AI 칩의 패키징 검증을 통과할 수 있는지에 달려 있다고 전합니다. 설계·제조·패키징을 연계해 고객 요구를 충족하는 역량과 고객 검증이 중요하다는 점을 시사합니다. 다만 실제 검증 결과, 패키지 구조, 생산 물량 및 계약 여부는 제공된 내용만으로 확인할 수 없습니다.",
+      "careerRelevance": "첨단 패키징 공정, 제품 통합, 고객 품질 및 검증 직무와 직접 관련될 수 있습니다. 고객사 요구조건에 맞춰 패키지 성능과 신뢰성을 확인하는 업무의 중요성을 보여주지만, 구체적인 기술 사양은 확인되지 않습니다.",
       "relatedJobs": [
-        "첨단 패키징 공정 엔지니어",
-        "패키지 설계·공정 통합 엔지니어",
-        "패키징 설비 엔지니어",
-        "패키지 품질·신뢰성 엔지니어"
+        "반도체 패키징 공정 엔지니어",
+        "첨단 패키지 제품·공정 통합 엔지니어",
+        "패키지 신뢰성 및 품질 평가",
+        "고객 기술 지원 및 제품 검증"
       ],
       "skillsToLearn": [
-        "반도체 패키징 공정과 조립 흐름",
-        "2.5D 패키징의 기본 구조와 인터포저 개념",
-        "PLP 공정 및 패널 기반 공정의 기초",
-        "패키지 수율·결함 분석과 품질 관리"
+        "반도체 패키징 공정과 패키지 구조 기초",
+        "칩·패키지 통합 및 열·전기적 특성 이해",
+        "신뢰성 시험과 검증 데이터 분석",
+        "고객 요구사항 및 품질 기준 관리"
       ],
       "terms": [
         {
-          "term": "PLP(Panel Level Packaging)",
-          "explanation": "웨이퍼 대신 큰 사각형 패널 형태의 기판 위에서 여러 반도체 칩을 패키징하는 방식이다. 패널 크기와 공정 조건에 따라 생산성이나 비용에 영향을 줄 수 있다."
+          "term": "턴키 전략",
+          "explanation": "고객에게 필요한 여러 단계의 서비스를 한 회사가 묶어서 제공하는 방식입니다. 반도체에서는 설계 지원, 제조, 패키징 등을 연계하는 전략을 가리킬 수 있습니다."
         },
         {
-          "term": "2.5D 패키징",
-          "explanation": "여러 칩을 하나의 패키지 안에 나란히 배치하고, 인터포저 같은 연결 구조를 이용해 칩끼리 가깝게 연결하는 패키징 방식이다."
+          "term": "첨단 패키징",
+          "explanation": "칩을 보호하는 데 그치지 않고 여러 칩이나 구성 요소를 연결해 성능과 기능을 높이는 패키징 기술입니다."
         },
         {
-          "term": "인터포저",
-          "explanation": "패키지 안에서 여러 칩을 연결하는 중간 기판 또는 배선 구조다. 칩 사이의 신호 연결을 돕는다."
+          "term": "고객 검증",
+          "explanation": "고객이 제품이나 공정이 요구한 성능과 품질 기준을 만족하는지 확인하는 절차입니다. 제목만으로는 검증 결과를 알 수 없습니다."
         }
       ],
-      "aiAnalyzedDate": "2026-12-26",
-      "aiAnalyzedAt": "2026-12-25T18:00:21.817Z"
+      "aiAnalyzedDate": "2026-12-24",
+      "aiAnalyzedAt": "2026-12-23T18:20:30.437Z"
     },
     {
       "id": 828,
@@ -501,196 +551,355 @@
       "aiAnalyzedAt": "2026-12-22T18:26:44.379Z"
     },
     {
-      "id": 875,
-      "title": "미래에셋, ‘TIGER 글로벌메모리반도체TOP10 ETF’ 신규 상장 - SWTV",
+      "id": 294,
+      "title": "\"韓 반도체 호황에도 中 추격 등 대비 골든타임 1~3년 불과\" - DongA Science",
       "category": "메모리",
       "source": "\"반도체 메모리 OR HBM DRAM NAND\" - Google 뉴스",
-      "publishedAt": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10UVBBbnRyWGR3N2VTWU1wcENIWjRWb0pnczlBTWt1bUJkamFyMW1YSFBmOWNjdjlyd01PNFdYVzc1c213MzhNdTBMN2VHVHQ4bkwxZW9jXzZteS1oRWFWb0lqVHFLanRZOXJXVEVR0gFrQVVfeXFMUHJQUUViUjYyTnYzVFZYc3FYWlZlam1Pc0NEdlQ5elloai04MjBOUmgzc3RNZmEwel9CTnA3Z0xuODVVdS1DVTNLTXRtbnVfVmdRMzA0RkpfMWo5WnZFRjJWUklEVTNWVnBmb00?oc=5",
-      "summary": "미래에셋, ‘TIGER 글로벌메모리반도체TOP10 ETF’ 신규 상장  SWTV",
-      "technicalSignificance": "",
-      "careerRelevance": "",
-      "relatedJobs": [],
-      "skillsToLearn": [],
-      "terms": []
+      "publishedAt": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DZXgyNXRBemhSbEpHSVJORjlzLXhua3RRUHpiNFQ3bjNYSUt0MVlFR2ZWYTc2cm1lWW9icTUzZTVIOVpxR0hHbXFaUzNUUjZTTGgzVA?oc=5",
+      "summary": "\"韓 반도체 호황에도 中 추격 등 대비 골든타임 1~3년 불과\"  DongA Science",
+      "technicalSignificance": "제목은 한국 반도체 산업의 호황에도 중국의 추격에 대비할 시간이 1~3년뿐이라는 경고를 담고 있습니다. 이는 경쟁력 유지와 기술·생산 역량 강화의 시급성을 강조하지만, 어떤 기술 분야에서 어떤 근거로 해당 기간을 제시했는지는 기사 본문이 없어 확인할 수 없습니다.",
+      "careerRelevance": "산업 경쟁력 강화는 연구개발, 공정·패키징 기술, 제조 생산성, 공급망 대응 등 다양한 분야와 관련될 수 있습니다. 다만 제목만으로 특정 직무의 채용 전망이나 중국과의 기술 격차를 판단하기는 어렵습니다.",
+      "relatedJobs": [
+        "반도체 공정·소자 연구개발 엔지니어",
+        "첨단 패키징 엔지니어",
+        "반도체 제조 생산성·수율 개선 엔지니어",
+        "기술전략·산업분석 직무"
+      ],
+      "skillsToLearn": [
+        "반도체 제조와 패키징 공정의 기본 원리",
+        "기술 경쟁력과 생산성 지표를 해석하는 능력",
+        "국내외 반도체 산업 및 공급망 동향 분석",
+        "객관적 자료에 기반한 기술·시장 비교"
+      ],
+      "terms": [
+        {
+          "term": "골든타임",
+          "explanation": "경쟁력 확보를 위해 중요한 조치를 취할 수 있는 제한된 기간을 뜻하는 표현입니다. 이 뉴스에서는 구체적인 산정 근거를 확인할 수 없습니다."
+        },
+        {
+          "term": "기술 격차",
+          "explanation": "기업이나 국가 간에 기술 성능, 생산 경험, 수율 또는 양산 능력에서 나타나는 차이입니다."
+        },
+        {
+          "term": "양산 경쟁력",
+          "explanation": "기술을 실제 제품으로 안정적으로 대량 생산하면서 품질과 비용을 관리하는 능력입니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-01",
+      "aiAnalyzedAt": "2026-12-01T01:03:25.262Z"
     },
     {
-      "id": 876,
-      "title": "美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대응 나서 - 뉴스핌",
+      "id": 883,
+      "title": "ASML, 유럽 첫 시총 1조달러 기업 도전…AI 반도체 장비 독점 경쟁력 주목 - 제민일보",
       "category": "장비",
       "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
       "publishedAt": "2026-12-26",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrVHlYeG1zb3RSMDBHTGxIR281elhuZWJhVzR1R2x4T1FhVjlPa3R5eDFoeWJaQWtrSkFkR2NpWU1BZlczQV80T2JIX3prMVp2WGVhblA3WDlYOUI5?oc=5",
-      "summary": "美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대응 나서  뉴스핌",
-      "technicalSignificance": "",
-      "careerRelevance": "",
-      "relatedJobs": [],
-      "skillsToLearn": [],
-      "terms": []
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nNms5QTJZMlhYam05V3VWVXFJM1MxOXdLQ0hnbDBuOFJXZ0NCR1FrWEFuaTY2aFhkOWdkU193T19HLVZPZHN2Z05zbHZ4djdSckNXY2dPNXlTb19IV0tmZW5DZXl4Nlk?oc=5",
+      "summary": "ASML, 유럽 첫 시총 1조달러 기업 도전…AI 반도체 장비 독점 경쟁력 주목  제민일보",
+      "technicalSignificance": "제목은 AI 반도체 장비 수요와 ASML의 경쟁력을 조명합니다. ASML은 노광 장비 기업으로 알려져 있으며, 특히 EUV 노광 기술은 첨단 반도체 제조와 관련이 있습니다. 다만 기사 본문이 없어 시가총액 전망의 근거와 구체적인 장비 수요는 확인할 수 없습니다.",
+      "careerRelevance": "노광 장비의 원리와 반도체 제조에서 장비사의 역할을 이해하는 데 참고할 수 있습니다. 장비 개발·설치·유지보수뿐 아니라 공정 엔지니어 직무와도 연관됩니다.",
+      "relatedJobs": [
+        "반도체 장비 개발 엔지니어",
+        "노광 공정 엔지니어",
+        "장비 필드서비스 엔지니어",
+        "반도체 장비 유지보수 엔지니어"
+      ],
+      "skillsToLearn": [
+        "반도체 노광 공정과 리소그래피 기초",
+        "광학·정밀기계·진공 시스템 기초",
+        "장비 제어 및 센서 데이터 해석",
+        "장비 트러블슈팅과 안전 절차"
+      ],
+      "terms": [
+        {
+          "term": "노광",
+          "explanation": "빛을 이용해 웨이퍼 위 감광막에 회로 모양을 옮기는 반도체 제조 공정입니다."
+        },
+        {
+          "term": "EUV",
+          "explanation": "극자외선(Extreme Ultraviolet)을 이용하는 노광 기술입니다. 매우 미세한 회로 패턴을 만드는 데 활용됩니다."
+        },
+        {
+          "term": "장비 독점 경쟁력",
+          "explanation": "특정 장비나 기술을 공급할 수 있는 기업이 제한적이어서 해당 기업의 시장 내 영향력이 커지는 상황을 뜻합니다. 실제 경쟁 구도는 기사 본문 확인이 필요합니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-27",
+      "aiAnalyzedAt": "2026-12-26T17:03:23.757Z"
     },
     {
       "id": 877,
-      "title": "美, 中 AI 반도체 봉쇄 강화 … 기술 격차 2개월 더 벌린다 - 뉴데일리 경제",
+      "title": "美, 반도체 공급망 틀어쥐고 中 AI 굴기 견제 … 기술 격차 2개월 더 벌린다 - 뉴데일리 경제",
       "category": "장비",
       "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
       "publishedAt": "2026-12-26",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yTUVSeHRIV2d0MFJ3clNrcFFPT0hYdVVGMGZYOE1QZFJweko0WHFCSDBVVHdaWGxBUXRTR0FHSG9rQzAxTFJqNkJXTXNkSHpJWTFtNFFiTVlObWRwMW0taXU2dWszQm5tSjgxSjZiazVEVHVLcEFwb3hHVdIBgAFBVV95cUxNb0JVX0VoRHI3eUxpM05RTFdxMVlKQnN5UUJNMU9CVV9jMUt0SFIwLWdnNGxYVWxiR2ZuVnZRRDZOcFp5RjNvWmZGRkhoS3hjZjBVUXpUNmZzelA2U3BZNWQ5VnF0a0xvRkZEdFJLZkJZbmw5UEhldk9KUnduS2dDRw?oc=5",
-      "summary": "美, 中 AI 반도체 봉쇄 강화 … 기술 격차 2개월 더 벌린다  뉴데일리 경제",
-      "technicalSignificance": "",
-      "careerRelevance": "",
-      "relatedJobs": [],
-      "skillsToLearn": [],
-      "terms": []
-    },
-    {
-      "id": 878,
-      "title": "광주대 대학원, 반도체안전·품질공학과 신설…내년 1월 11~14일 석사과정 모집 - 전자신문",
-      "category": "장비",
-      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
-      "publishedAt": "2026-12-26",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xZ2hEM3laRU1pVmZRaFFGdDlLNDJjTTRrSlBqLWNyZmxqdThtYVBhVEVkYkNWc0RfVGNHRGIxZDNaZ0JudWM3SmFHbm1MZw?oc=5",
-      "summary": "광주대 대학원, 반도체안전·품질공학과 신설…내년 1월 11~14일 석사과정 모집  전자신문",
-      "technicalSignificance": "",
-      "careerRelevance": "",
-      "relatedJobs": [],
-      "skillsToLearn": [],
-      "terms": []
-    },
-    {
-      "id": 868,
-      "title": "도쿄일렉트론, 미국발 반도체 규제에 비상…중국 매출 36.4% 노출 - 제민일보",
-      "category": "장비",
-      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
-      "publishedAt": "2026-12-25",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MbXp0VDY0ZlpGaG12eWFBZEJ5aEI3T1EwRC11dEhwc1RTWUl4QWMxcEY2Y1FjUjRfRTAxOVJzU1RLcjRoOHAyRDRHQWFiNGRya2JzY2U4OFBFbVJFMVFlai1McEdkSE0?oc=5",
-      "summary": "도쿄일렉트론, 미국발 반도체 규제에 비상…중국 매출 36.4% 노출  제민일보",
-      "technicalSignificance": "제목은 도쿄일렉트론의 매출 중 중국 비중이 36.4%이며 미국발 반도체 규제가 사업에 부담이 될 수 있음을 시사한다. 장비 기술 자체의 변화보다는 수출 규제와 지역별 매출 노출이 핵심이다. 규제 대상 장비와 실제 영향 규모는 제공된 내용만으로 확인할 수 없다.",
-      "careerRelevance": "반도체 장비 기업에서는 수출 규제와 고객·지역별 사업 환경이 영업, 법무·컴플라이언스, 공급망 및 사업 전략 업무에 영향을 줄 수 있다. 특정 직무의 채용이나 규제의 구체적 영향은 추가 정보가 필요하다.",
+      "summary": "美, 반도체 공급망 틀어쥐고 中 AI 굴기 견제 … 기술 격차 2개월 더 벌린다  뉴데일리 경제",
+      "technicalSignificance": "제목상 미국의 반도체 공급망 통제와 중국 AI 산업 견제가 기술 격차에 영향을 줄 수 있다는 내용입니다. 수출 제한은 특정 장비·기술의 접근성을 바꿀 수 있지만, 어떤 품목과 기업이 대상인지 및 '2개월' 격차의 산정 기준은 제목만으로 알 수 없습니다.",
+      "careerRelevance": "반도체 기술뿐 아니라 수출통제와 공급망 변화가 기업의 장비 조달·생산 계획에 미치는 영향을 이해하는 데 관련된 주제입니다. 정책의 구체적 영향은 기사 본문과 공식 자료 확인이 필요합니다.",
       "relatedJobs": [
-        "반도체 장비 기술영업",
-        "수출통제·컴플라이언스 담당자",
-        "글로벌 공급망 관리 담당자",
-        "장비 사업기획·시장분석 담당자"
+        "반도체 공급망 관리 담당자",
+        "반도체 장비 조달·구매 담당자",
+        "수출통제·무역 컴플라이언스 담당자",
+        "반도체 시장·정책 분석가"
       ],
       "skillsToLearn": [
-        "반도체 제조 장비와 공정의 기본 구조",
-        "수출통제·무역 컴플라이언스의 기초",
-        "지역별 매출 및 고객 의존도 분석",
-        "공급망 리스크와 사업 영향 분석"
+        "반도체 공급망 구조와 장비 조달 기초",
+        "수출통제 및 무역 컴플라이언스의 기본 개념",
+        "반도체 공정과 핵심 장비 이해",
+        "정책·시장 자료를 검증하고 분석하는 능력"
       ],
       "terms": [
+        {
+          "term": "수출통제",
+          "explanation": "정부가 안보나 외교 등의 이유로 특정 국가·기업에 대한 제품, 기술, 소프트웨어의 수출을 제한하는 조치입니다."
+        },
+        {
+          "term": "반도체 공급망",
+          "explanation": "설계, 장비·소재 공급, 제조, 패키징, 검사와 판매로 이어지는 기업과 생산 단계의 연결 구조입니다."
+        },
+        {
+          "term": "기술 격차",
+          "explanation": "두 국가나 기업 사이의 기술 수준 차이를 말합니다. 제목에 언급된 '2개월'의 의미와 계산 방식은 기사 본문 없이는 확인하기 어렵습니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-27",
+      "aiAnalyzedAt": "2026-12-26T17:03:23.757Z"
+    },
+    {
+      "id": 807,
+      "title": "미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향 - VOA 한국어 홈페이지",
+      "category": "장비",
+      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
+      "publishedAt": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zLUlfSjBGWHo3X3NnMzYxakRtanowQmR1dkUxZUpMa2ktdy1peFVYY2xqWUFuZWZrZUJ0WC1yYjgzSVVRWTUtbFBxNWRMXzF30gFTQVVfeXFMUGVmSXlFMU1STGZFZTk4d0FzVWhXVGxuQUJjR3hyOUNRY2xjandvb2dfZXVmT3NJcFV5UW5DUFNuWWJZa2RHSmVsb0xva2k4Q2g4OE0?oc=5",
+      "summary": "미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향  VOA 한국어 홈페이지",
+      "technicalSignificance": "제목에 따르면 미 의회가 인공지능 반도체 등을 대상으로 한 수출통제 강화 법안을 통과시켰습니다. 통제 대상 제품과 시행 시점, 한국 기업에 적용되는 구체적 조건은 제공된 내용에 없어 확인할 수 없습니다. 기술 측면에서는 반도체 성능 자체보다 제품·기술의 해외 공급 가능성이 쟁점입니다.",
+      "careerRelevance": "AI 반도체와 장비를 개발·판매하는 기업에서는 제품 사양과 수출 규제 요건을 함께 검토하는 역량이 중요해질 수 있습니다. 법안의 구체적 범위가 확인되지 않아 직무별 영향 정도는 단정할 수 없습니다.",
+      "relatedJobs": [
+        "AI 반도체 제품·사업 기획",
+        "반도체 수출통제·법무 담당자",
+        "반도체 기술영업 및 해외사업 담당자",
+        "반도체 제품 규제·인증 담당자"
+      ],
+      "skillsToLearn": [
+        "AI 반도체의 주요 성능 지표와 제품 분류 이해",
+        "수출통제 법령 및 규제 대상 판정의 기초",
+        "제품 사양·고객·최종 용도 정보를 검토하는 역량",
+        "해외사업 관련 문서 작성과 부서 간 협업"
+      ],
+      "terms": [
+        {
+          "term": "AI 반도체",
+          "explanation": "인공지능의 학습이나 추론에 필요한 대량의 계산을 효율적으로 처리하도록 설계되거나 활용되는 반도체를 말합니다."
+        },
+        {
+          "term": "수출통제",
+          "explanation": "국가 안보나 정책상의 이유로 특정 제품·기술의 수출, 재수출 또는 이전을 허가제로 관리하거나 제한하는 제도입니다."
+        },
+        {
+          "term": "최종 사용자",
+          "explanation": "제품을 구매한 중간 업체가 아니라 실제로 제품을 사용하거나 통제하는 주체를 뜻합니다. 수출 규제 검토에서 중요한 확인 대상입니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-23",
+      "aiAnalyzedAt": "2026-12-22T18:27:00.031Z"
+    },
+    {
+      "id": 884,
+      "title": "\"中, 미 반도체장비 추가 수출통제에 양대 메모리사 소집\" - 연합뉴스",
+      "category": "장비",
+      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
+      "publishedAt": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43bEQxbjNfOWZtOXpMTTljeTdxLS1kZU1PdzhaLUdnY25DNmdKU1BobEJ1Sm44a082TGRqMjRxblY2YlRvOHpvdkZmbU1NcHlKM3ZGdmJiSTJZWEHSAWBBVV95cUxNOFZ4cnhua3FYblVfNDE1LXVLSU9QRDhrb21DVVkwS3FCQkZIM2hvZ2VUNnRsX3NsbF9SRFRGeU4wUmtUZlVpTjhlZHNPZFBfM09qR0RjclJBcHZOUl9nb1M?oc=5",
+      "summary": "\"中, 미 반도체장비 추가 수출통제에 양대 메모리사 소집\"  연합뉴스",
+      "technicalSignificance": "제목상 미국의 추가 반도체 장비 수출통제에 대응해 중국이 양대 메모리 업체를 소집한 상황을 다룹니다. 장비 접근 제한은 메모리 생산과 설비 투자에 영향을 줄 수 있지만, 통제 대상 장비와 소집 목적, 해당 기업명은 제목만으로 확인할 수 없습니다.",
+      "careerRelevance": "메모리 제조 현장에서 장비 조달과 생산 계획이 정책 변화에 영향을 받을 수 있음을 보여주는 주제입니다. 장비·공정 직무와 더불어 공급망 및 규정 대응 직무에도 연관됩니다.",
+      "relatedJobs": [
+        "메모리 공정 엔지니어",
+        "반도체 장비 엔지니어",
+        "장비 조달·공급망 담당자",
+        "수출통제·컴플라이언스 담당자"
+      ],
+      "skillsToLearn": [
+        "DRAM·NAND 메모리 제조 공정 기초",
+        "반도체 생산 장비의 역할과 유지보수 기초",
+        "공급망 리스크와 대체 조달 검토 기초",
+        "수출통제 규정 및 관련 문서 확인 능력"
+      ],
+      "terms": [
+        {
+          "term": "메모리 반도체",
+          "explanation": "데이터를 저장하는 반도체입니다. 대표적으로 DRAM과 NAND 플래시가 있습니다."
+        },
+        {
+          "term": "반도체 장비 수출통제",
+          "explanation": "특정 반도체 제조 장비를 특정 국가나 기업에 판매·수출하지 못하도록 제한하는 조치입니다."
+        },
+        {
+          "term": "장비 조달",
+          "explanation": "생산에 필요한 장비를 선정하고 구매해 공장에 설치·운영할 수 있도록 준비하는 과정입니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-27",
+      "aiAnalyzedAt": "2026-12-26T17:03:23.757Z"
+    },
+    {
+      "id": 842,
+      "title": "중국 반도체 '합종연횡' 속도전…올해 M&A 187건·28조원 규모로 팽창 - 더구루",
+      "category": "장비",
+      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
+      "publishedAt": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSEdnUHU5SkZOblJibFB3SHk0ZDh2M1BhcldpWkEwSGlFWWw1X0VLSTZPZUdnWGVTemh5bUw3M3dpX1YxdklVLTNfLS12TER3ZVh0RHNOYjhjSTNmRlE?oc=5",
+      "summary": "중국 반도체 '합종연횡' 속도전…올해 M&A 187건·28조원 규모로 팽창  더구루",
+      "technicalSignificance": "기사 제목에 따르면 중국 반도체 업계에서 올해 인수·합병이 187건, 약 28조원 규모로 확대됐습니다. 기업 간 결합은 장비·소재·설계 등 관련 역량과 자본을 모으는 계기가 될 수 있지만, 실제 거래 분야와 기술 성과는 제목만으로 확인할 수 없습니다.",
+      "careerRelevance": "중국 반도체 기업의 통합이 이어지면 장비와 공정 기술을 이해하면서 기업 전략이나 공급망 변화를 분석하는 역량의 중요성이 커질 수 있습니다. 다만 구체적인 채용 수요나 거래 분야는 정보가 부족합니다.",
+      "relatedJobs": [
+        "반도체 장비 엔지니어",
+        "반도체 공정 엔지니어",
+        "반도체 시장·산업 분석가",
+        "기술전략 및 인수·합병 분석 담당자"
+      ],
+      "skillsToLearn": [
+        "반도체 제조 공정과 장비의 기본 원리",
+        "반도체 산업의 기업·공급망 구조 분석",
+        "인수·합병 및 기업 재무 기초",
+        "중국 반도체 산업과 기술 규제 동향 파악"
+      ],
+      "terms": [
+        {
+          "term": "인수·합병(M&A)",
+          "explanation": "기업이 다른 기업을 사들이거나 두 기업이 하나로 합쳐지는 거래입니다. 기술, 인력, 고객 기반을 확보하는 데 활용될 수 있습니다."
+        },
+        {
+          "term": "반도체 제조 장비",
+          "explanation": "웨이퍼에 회로를 만들고 검사하는 데 쓰이는 장비입니다. 노광, 식각, 증착, 세정, 검사 장비 등이 포함됩니다."
+        },
+        {
+          "term": "산업 통합",
+          "explanation": "여러 기업이 합병이나 투자 등을 통해 더 적은 수의 큰 기업 또는 긴밀한 기업 집단으로 재편되는 현상입니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-25",
+      "aiAnalyzedAt": "2026-12-24T18:00:19.240Z"
+    },
+    {
+      "id": 885,
+      "title": "日, 피지컬 AI에 7조원 편성…AI·반도체 예산의 43% - 글로벌이코노믹",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOXk2Z1pSZzd3QkJvU0JaN0VrT0hpR1dDS04zNnctYVF2WnlLNnA1QnpjRzFWZVhSTWt4OHBvSnR4UnNOTElSaVh0T0JtZ0Jkc1l0UE9QdWY3QWZoa1FjWFoxU1ZDbF96OWJfS0FPb05saGt2Si1QV3RseGVyWnVTSzJn?oc=5",
+      "summary": "日, 피지컬 AI에 7조원 편성…AI·반도체 예산의 43%  글로벌이코노믹",
+      "technicalSignificance": "제목상 일본이 피지컬 AI에 7조원을 편성하고, 이것이 AI·반도체 예산의 43%를 차지한다는 내용입니다. 피지컬 AI는 AI가 로봇이나 기계 등 물리적 시스템의 인식·판단·동작에 활용되는 분야를 가리킵니다. 예산의 범위와 실제 반도체 투자 비중은 기사 본문이 없어 확인할 수 없습니다.",
+      "careerRelevance": "AI가 탑재되는 로봇·기계의 컴퓨팅과 반도체 수요가 어떻게 연결되는지 살펴볼 수 있는 주제입니다. 반도체 설계뿐 아니라 임베디드 시스템과 로봇 제어 직무에도 연관될 수 있습니다.",
+      "relatedJobs": [
+        "AI 반도체 설계 엔지니어",
+        "임베디드 시스템 엔지니어",
+        "로봇 제어·소프트웨어 엔지니어",
+        "AI 시스템 검증 엔지니어"
+      ],
+      "skillsToLearn": [
+        "AI 가속기와 엣지 컴퓨팅 기초",
+        "임베디드 시스템 및 마이크로컨트롤러 기초",
+        "센서 데이터 처리와 로봇 제어 기초",
+        "AI 모델의 추론·성능·전력 효율 이해"
+      ],
+      "terms": [
+        {
+          "term": "피지컬 AI",
+          "explanation": "현실 세계의 센서 정보를 바탕으로 판단하고 로봇이나 기계의 동작을 제어하는 AI를 가리키는 말입니다."
+        },
+        {
+          "term": "엣지 컴퓨팅",
+          "explanation": "데이터를 먼 클라우드 서버로 보내기보다 기기나 가까운 장치에서 처리하는 방식입니다. 반응 속도와 통신 부담을 줄이는 데 도움이 될 수 있습니다."
+        },
+        {
+          "term": "AI 반도체",
+          "explanation": "AI의 학습이나 추론에 필요한 계산을 효율적으로 수행하도록 설계된 반도체를 뜻합니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-27",
+      "aiAnalyzedAt": "2026-12-26T17:03:23.757Z"
+    },
+    {
+      "id": 886,
+      "title": "美, 새로운 대중 반도체 규제 성공하면 AI 격차 2개월 이상 더 벌릴 수 있어 - 조선일보",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZEVVTFNsN1ZBN3NwNGxZc0tiRjl3cEhYSlBNZjltMUtMVGR4V2ZaemVLdGZMR1FhTEF2UzFiRzNHbzRjczJJdGtsOTJFazdJYnkyeTdTQVE4ZndXcTFQQXhuUjNJUnB6SU5tZERWWFFBajJidGI5N1VNQjZwaHRselNfMA?oc=5",
+      "summary": "美, 새로운 대중 반도체 규제 성공하면 AI 격차 2개월 이상 더 벌릴 수 있어  조선일보",
+      "technicalSignificance": "미국의 대중 반도체 규제가 성공할 경우 중국의 AI 반도체 개발·확보 속도를 늦춰 기술 격차가 2개월 이상 벌어질 수 있다는 취지의 제목입니다. 규제 대상 제품이나 기술, 격차 산정 기준은 제공된 내용만으로 확인할 수 없어 구체적인 기술적 영향은 판단하기 어렵습니다.",
+      "careerRelevance": "수출 통제와 국가별 공급망 변화는 AI 반도체 기업의 제품 기획, 조달, 해외 사업 및 규제 준수 업무에 영향을 줄 수 있습니다. 다만 기사 내용만으로 특정 기업이나 직무에 미치는 영향의 정도를 판단하기는 어렵습니다.",
+      "relatedJobs": [
+        "AI 반도체 제품·사업 기획",
+        "반도체 공급망·조달 관리",
+        "수출통제·무역 규제 준수",
+        "반도체 시장·정책 분석"
+      ],
+      "skillsToLearn": [
+        "AI 반도체와 GPU의 기본 구조 및 성능 지표",
+        "반도체 공급망과 국가별 생산·조달 구조",
+        "수출통제 및 무역 규제의 기초",
+        "정책 변화가 기업 사업에 미치는 영향 분석"
+      ],
+      "terms": [
+        {
+          "term": "AI 반도체",
+          "explanation": "인공지능 모델의 학습이나 실행에 필요한 대량의 계산을 빠르게 처리하도록 설계된 반도체입니다."
+        },
         {
           "term": "수출 규제",
-          "explanation": "특정 국가나 기업에 제품·기술을 판매하거나 이전하는 것을 제한하는 조치다. 반도체 장비의 판매와 유지보수에도 영향을 줄 수 있다."
+          "explanation": "특정 국가나 기업에 제품·기술을 판매하거나 이전하는 것을 제한하는 정부 조치입니다."
         },
         {
-          "term": "매출 노출",
-          "explanation": "기업 매출 중 특정 국가나 시장에서 발생하는 비중을 뜻한다. 해당 시장의 규제나 수요 변화가 기업 실적에 미치는 영향을 살펴볼 때 참고한다."
-        },
-        {
-          "term": "컴플라이언스",
-          "explanation": "기업이 법률과 규정을 지키도록 확인하고 관리하는 업무나 체계다."
+          "term": "기술 격차",
+          "explanation": "국가나 기업 사이에 제품 성능, 생산 능력, 개발 속도 등에서 나타나는 차이를 말합니다."
         }
       ],
-      "aiAnalyzedDate": "2026-12-26",
-      "aiAnalyzedAt": "2026-12-25T18:00:21.817Z"
+      "aiAnalyzedDate": "2026-12-27",
+      "aiAnalyzedAt": "2026-12-26T17:03:43.120Z"
     },
     {
-      "id": 869,
-      "title": "\"中 DUV 장비 선두업체, 부품 부족에 올해 제조량 목표치 미달\" - 연합뉴스",
-      "category": "장비",
-      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
-      "publishedAt": "2026-12-25",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pWFZRWm50WTFiRVJDbVdtMmpmTUNwRUEzTDNtOE9XdW1zOU5ybTRZME9oeERkRUJqUDhrSktsVnFEQkJWbmc5SjdRdDZJSGFncl9KR2tzT1A0YnfSAWBBVV95cUxQYV9xbjVCbWdRUnFKR3RBSUdwcm1BRFE4dmd0LWpadTdtZTByWVNER3ByMDY0RDVyQkVodEJCLWhvWVBjQ3dCbHRXd2J6bUYzRl9rWUpnaGRqUW5NWHpJbEo?oc=5",
-      "summary": "\"中 DUV 장비 선두업체, 부품 부족에 올해 제조량 목표치 미달\"  연합뉴스",
-      "technicalSignificance": "제목에 따르면 중국 DUV 장비 선두업체가 부품 부족으로 올해 제조량 목표를 달성하지 못할 가능성이 있다. 이는 장비 생산에서 핵심 부품 조달과 공급망이 중요한 변수임을 보여준다. 업체명, 부족 부품, 목표 미달 규모 및 장비 성능은 제공된 내용만으로 알 수 없다.",
-      "careerRelevance": "장비 생산 차질은 부품 조달, 생산기술, 장비 조립·검증, 공급망 관리 직무와 직접 연결될 수 있다. 실제로 어느 부품이나 공정이 병목인지 알 수 없어 구체적인 직무 수요는 판단하기 어렵다.",
+      "id": 864,
+      "title": "뇌 해마 닮은 AI 반도체…칩 안에서 학습하고 길 찾는다 - DongA Science",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PWl9PRnpBOEczT0s1Q0tZSW1HSDJuVXRLc1J4Vmd2MzFQSExDamJYTnNXZVBTWHU0YU12YU80Q3VLcEFmV0F2ZS1jeEc3bFU?oc=5",
+      "summary": "뇌 해마 닮은 AI 반도체…칩 안에서 학습하고 길 찾는다  DongA Science",
+      "technicalSignificance": "제목에 따르면 뇌 해마의 기능을 모사해 칩 내부에서 학습하고 길 찾기를 수행하는 AI 반도체를 다룹니다. 센서 입력을 바탕으로 환경을 학습하거나 위치·경로를 판단하는 저전력 지능형 칩과 관련될 가능성이 있습니다. 다만 구체적인 칩 구조, 학습 방식, 성능과 전력 효율은 제공된 내용만으로 확인할 수 없습니다.",
+      "careerRelevance": "AI 연산을 하드웨어에 구현하는 설계·검증 직무와 연관될 수 있습니다. 뇌 모사 방식이 실제 제품에 적용되는지, 연구 단계인지 등은 기사 본문이 없어 판단하기 어렵습니다.",
       "relatedJobs": [
-        "반도체 장비 생산기술 엔지니어",
-        "장비 조립·검증 엔지니어",
-        "부품 구매·조달 담당자",
-        "공급망 관리 담당자",
-        "장비 유지보수 엔지니어"
+        "AI 반도체 아키텍트",
+        "디지털 회로 설계 엔지니어",
+        "뉴로모픽 컴퓨팅 연구원",
+        "반도체 검증 엔지니어"
       ],
       "skillsToLearn": [
-        "노광 장비와 DUV의 기본 원리",
-        "장비 구성품 및 조립·검증 절차",
-        "생산계획과 병목 분석의 기초",
-        "부품 조달 및 공급망 리스크 관리",
-        "장비 고장 진단과 유지보수 기초"
+        "디지털 논리회로와 컴퓨터 아키텍처",
+        "머신러닝 및 강화학습 기초",
+        "뉴로모픽 컴퓨팅과 생물학적 신경망 개념",
+        "RTL 설계 및 기능 검증"
       ],
       "terms": [
         {
-          "term": "DUV(Deep Ultraviolet)",
-          "explanation": "깊은 자외선 파장의 빛을 이용해 웨이퍼에 회로 패턴을 만드는 노광 기술이다."
+          "term": "해마 모사",
+          "explanation": "뇌에서 기억과 공간 정보를 처리하는 해마의 기능이나 처리 원리를 컴퓨터 시스템에 참고하는 접근입니다."
         },
         {
-          "term": "노광 장비",
-          "explanation": "웨이퍼 위에 회로 모양을 옮기는 장비다. 반도체 제조의 핵심 공정 중 하나인 포토 공정에서 사용된다."
+          "term": "온칩 학습",
+          "explanation": "데이터를 외부 컴퓨터로 보내 학습시키는 대신, 반도체 칩 안에서 학습 연산을 수행하는 방식입니다."
         },
         {
-          "term": "부품 병목",
-          "explanation": "필요한 부품의 공급이 부족해 장비 생산이나 출하가 계획보다 늦어지는 상황을 말한다."
+          "term": "뉴로모픽 반도체",
+          "explanation": "뇌 신경망의 정보 처리 방식을 본떠 연산과 기억을 수행하도록 설계하는 반도체를 말합니다."
         }
       ],
       "aiAnalyzedDate": "2026-12-26",
-      "aiAnalyzedAt": "2026-12-25T18:00:21.817Z"
-    },
-    {
-      "id": 879,
-      "title": "[딜터뷰] [영상] AI·반도체 여전히 증시 핵심…글로벌 유동성이 관건 - 딜사이트",
-      "category": "AI 반도체",
-      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
-      "publishedAt": "2026-12-26",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14MWsxRzc4TVVmSGlNbmJEUG9YM1hRbkdRLXlzdm9CMnVhRVVYWFZEYmxwQ01ld1BaSV84VGo5bEpDRXduZkNYdl9NTjdSdjg?oc=5",
-      "summary": "[딜터뷰] [영상] AI·반도체 여전히 증시 핵심…글로벌 유동성이 관건  딜사이트",
-      "technicalSignificance": "",
-      "careerRelevance": "",
-      "relatedJobs": [],
-      "skillsToLearn": [],
-      "terms": []
-    },
-    {
-      "id": 880,
-      "title": "\"속도만으론 부족해\"…AI 반도체, '저전력'으로 전선 확장[칩톡] - 아시아경제",
-      "category": "AI 반도체",
-      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
-      "publishedAt": "2026-12-26",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UbnhXY1dKUm9nemtiNzVzRENZanVkdlRhekVXd0FIQTJwenc1cFFsZFFvb2VLTGVBcnZWRUUxRy1vU21uUHdLYktPYUMyM2lneUZuNWxXaWY2RGRmcDZhVg?oc=5",
-      "summary": "\"속도만으론 부족해\"…AI 반도체, '저전력'으로 전선 확장[칩톡]  아시아경제",
-      "technicalSignificance": "",
-      "careerRelevance": "",
-      "relatedJobs": [],
-      "skillsToLearn": [],
-      "terms": []
-    },
-    {
-      "id": 881,
-      "title": "[위클리 PICK 3] 美 AI반도체 수출규제 강화부터 소비심리 3개월 연속 후퇴까지 - 오피니언뉴스",
-      "category": "AI 반도체",
-      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
-      "publishedAt": "2026-12-26",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGVW4zWWw3VWIwSmtUYnREc1VjMHJmU0ZyOHRUWGJQb3lELWZ0TUoxU25yTm5ZRHk0MlFvUXdyMF9ackJnMWMtSlUybUZUNUp2T1RwcW8wcm1paF9HNy1QUG13OE4xZzBRMzZ1LVhiXzMxZw?oc=5",
-      "summary": "[위클리 PICK 3] 美 AI반도체 수출규제 강화부터 소비심리 3개월 연속 후퇴까지  오피니언뉴스",
-      "technicalSignificance": "",
-      "careerRelevance": "",
-      "relatedJobs": [],
-      "skillsToLearn": [],
-      "terms": []
-    },
-    {
-      "id": 882,
-      "title": "트럼프, 중국 AI 반도체 수출통제법 서명 예고…중국 “단호한 대응” - 디지털데일리",
-      "category": "AI 반도체",
-      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
-      "publishedAt": "2026-12-25",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ITWlta0g3Z0w5em91WFFzTld4TUNsVUhMTlh0cDczbG83WkZGQ3hfUE5JNHZPMlJsRVZrM3kyeVIwVVBrYlRObWN6SWRNajdZZVJKVTFhZXoyRkZ3b1RmWkF0Vng?oc=5",
-      "summary": "트럼프, 중국 AI 반도체 수출통제법 서명 예고…중국 “단호한 대응”  디지털데일리",
-      "technicalSignificance": "",
-      "careerRelevance": "",
-      "relatedJobs": [],
-      "skillsToLearn": [],
-      "terms": []
+      "aiAnalyzedAt": "2026-12-25T18:00:40.596Z"
     },
     {
       "id": 871,
@@ -888,6 +1097,396 @@
       "aiAnalyzedAt": "2026-12-18T17:01:18.776Z"
     },
     {
+      "id": 791,
+      "title": "네패스, AI 반도체 대형화 대응…PLP 기반 2.5D 패키징 사업 확대 - 뉴스핌",
+      "category": "패키징",
+      "source": "\"반도체 첨단 패키징 OR HBM 패키징\" - Google 뉴스",
+      "publishedAt": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05YmNHaTF0aklHZDFiZVlFQlZWNnBONWl1UlpfWHp4U3hTUkluMUtTcVZCQWxGdFpRSWdhbjc2QmVodTNMcEcxLVZpb1RzMFBZRVBWenRRVnRlS25s?oc=5",
+      "summary": "네패스, AI 반도체 대형화 대응…PLP 기반 2.5D 패키징 사업 확대  뉴스핌",
+      "technicalSignificance": "네패스가 AI 반도체의 대형화에 대응해 패널레벨패키징(PLP) 기반 2.5D 패키징 사업을 확대한다는 내용입니다. 대형화된 반도체를 패키징하는 기술과 사업 역량에 주목한 소식이지만, 투자 규모·양산 일정·고객사·수율 등은 제공된 내용에 없어 구체적인 사업 성과는 판단하기 어렵습니다.",
+      "careerRelevance": "첨단 패키징 사업 확대는 패키지 공정 개발, 공정 통합, 수율 개선, 품질 및 장비 운영 직무와 관련될 수 있습니다. 실제 채용 계획이나 필요한 세부 역량은 기사 내용만으로 확인할 수 없습니다.",
+      "relatedJobs": [
+        "첨단 패키징 공정 엔지니어",
+        "패키지 설계·공정 통합 엔지니어",
+        "패키징 수율·품질 엔지니어",
+        "패키징 장비 엔지니어"
+      ],
+      "skillsToLearn": [
+        "반도체 패키징 공정과 패키지 구조의 기초",
+        "2.5D 패키징 및 칩 간 연결 방식",
+        "패널레벨 공정과 웨이퍼레벨 공정의 차이",
+        "공정 조건 관리, 결함 분석 및 수율 개선",
+        "패키지 열·기계적 신뢰성의 기초"
+      ],
+      "terms": [
+        {
+          "term": "PLP",
+          "explanation": "패널레벨패키징의 약자로, 웨이퍼 대신 더 큰 사각형 패널을 기반으로 여러 반도체를 패키징하는 방식입니다. 일반적으로 생산 면적 활용과 대형 패키지 대응이 관심사입니다."
+        },
+        {
+          "term": "2.5D 패키징",
+          "explanation": "여러 반도체 칩을 하나의 패키지 안에서 나란히 배치하고, 중간 연결 구조를 이용해 칩끼리 빠르게 통신하도록 하는 패키징 방식입니다."
+        },
+        {
+          "term": "수율",
+          "explanation": "생산한 제품 가운데 정해진 품질 기준을 통과해 정상 제품으로 판정된 비율입니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-27",
+      "aiAnalyzedAt": "2026-12-26T17:03:43.120Z"
+    },
+    {
+      "id": 875,
+      "title": "미래에셋, ‘TIGER 글로벌메모리반도체TOP10 ETF’ 신규 상장 - SWTV",
+      "category": "메모리",
+      "source": "\"반도체 메모리 OR HBM DRAM NAND\" - Google 뉴스",
+      "publishedAt": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10UVBBbnRyWGR3N2VTWU1wcENIWjRWb0pnczlBTWt1bUJkamFyMW1YSFBmOWNjdjlyd01PNFdYVzc1c213MzhNdTBMN2VHVHQ4bkwxZW9jXzZteS1oRWFWb0lqVHFLanRZOXJXVEVR0gFrQVVfeXFMUHJQUUViUjYyTnYzVFZYc3FYWlZlam1Pc0NEdlQ5elloai04MjBOUmgzc3RNZmEwel9CTnA3Z0xuODVVdS1DVTNLTXRtbnVfVmdRMzA0RkpfMWo5WnZFRjJWUklEVTNWVnBmb00?oc=5",
+      "summary": "미래에셋, ‘TIGER 글로벌메모리반도체TOP10 ETF’ 신규 상장  SWTV",
+      "technicalSignificance": "미래에셋이 글로벌 메모리 반도체 기업 10곳을 대상으로 하는 ETF를 신규 상장한다는 내용입니다. 메모리 반도체 산업에 대한 투자 접근성을 높이는 금융 상품 소식이며, 실제 편입 종목과 비중, 지수 산정 방식은 제공된 내용만으로 확인할 수 없습니다. 따라서 특정 메모리 기술이나 기업에 대한 투자 방향을 단정할 수 없습니다.",
+      "careerRelevance": "반도체 제조 직무와 직접 연결되는 기술 뉴스는 아니지만, 메모리 산업과 기업을 분석하는 시장 조사·투자 분석 업무와 관련이 있습니다. 반도체 기업의 기술·사업 동향을 이해하려는 취업 준비생에게 산업 구조를 살펴보는 참고 자료가 될 수 있습니다.",
+      "relatedJobs": [
+        "반도체 시장 조사·산업 분석",
+        "반도체 기업·주식 리서치",
+        "자산운용 상품 기획·운용 지원",
+        "메모리 반도체 사업 전략"
+      ],
+      "skillsToLearn": [
+        "DRAM과 NAND의 기본 구조 및 용도",
+        "메모리 반도체 시장의 수요·공급 구조",
+        "기업 실적과 반도체 업황 지표 해석",
+        "ETF의 구성 종목·추종 지수·비용 구조 이해",
+        "산업 자료를 바탕으로 한 데이터 분석"
+      ],
+      "terms": [
+        {
+          "term": "ETF",
+          "explanation": "여러 자산을 묶어 만든 상품으로, 주식처럼 거래소에서 사고팔 수 있는 상장지수펀드입니다."
+        },
+        {
+          "term": "메모리 반도체",
+          "explanation": "데이터를 저장하는 반도체입니다. 대표적으로 작업 중인 데이터를 다루는 DRAM과 데이터를 장기간 저장하는 NAND 플래시가 있습니다."
+        },
+        {
+          "term": "편입 종목",
+          "explanation": "ETF가 실제로 투자하는 기업이나 자산을 말합니다. 이 뉴스의 제목만으로는 구체적인 편입 기업을 알 수 없습니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-27",
+      "aiAnalyzedAt": "2026-12-26T17:03:43.120Z"
+    },
+    {
+      "id": 876,
+      "title": "美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대응 나서 - 뉴스핌",
+      "category": "장비",
+      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
+      "publishedAt": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrVHlYeG1zb3RSMDBHTGxIR281elhuZWJhVzR1R2x4T1FhVjlPa3R5eDFoeWJaQWtrSkFkR2NpWU1BZlczQV80T2JIX3prMVp2WGVhblA3WDlYOUI5?oc=5",
+      "summary": "美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대응 나서  뉴스핌",
+      "technicalSignificance": "미국의 대중 반도체 수출 규제와 관련해 한국 산업 당국이 긴급 대응에 나섰다는 내용입니다. 규제의 구체적인 대상과 범위, 한국 기업에 미치는 영향, 정부 대응책은 제공된 내용만으로 확인할 수 없어 기술적·사업적 영향을 구체적으로 판단하기 어렵습니다.",
+      "careerRelevance": "반도체 장비·부품의 수출입이나 중국 사업을 담당하는 기업은 규제 변화에 대응할 필요가 있을 수 있습니다. 이에 따라 공급망 관리, 해외 사업, 통상·규제 준수 직무와 연관되지만 실제 영향 여부는 규제 세부 내용에 달려 있습니다.",
+      "relatedJobs": [
+        "반도체 장비 해외 사업·영업",
+        "글로벌 공급망·조달 관리",
+        "통상·수출통제 준수",
+        "정부 정책·산업 동향 분석"
+      ],
+      "skillsToLearn": [
+        "반도체 제조 장비와 주요 공정의 기초",
+        "반도체 장비·부품 공급망 이해",
+        "수출통제 및 무역 규제 기초",
+        "국가별 규제 변화 모니터링과 영향 분석",
+        "기술·사업 정보를 바탕으로 한 리스크 평가"
+      ],
+      "terms": [
+        {
+          "term": "반도체 수출 규제",
+          "explanation": "반도체 제품, 제조 장비 또는 관련 기술의 해외 이전·판매를 정부가 제한하는 조치입니다. 이 기사에서 구체적으로 무엇이 규제되는지는 제공된 내용만으로 확인할 수 없습니다."
+        },
+        {
+          "term": "반도체 제조 장비",
+          "explanation": "웨이퍼에 회로를 만들고 반도체를 검사·조립하는 데 사용하는 장비입니다. 노광, 식각, 증착, 검사 장비 등이 포함됩니다."
+        },
+        {
+          "term": "공급망",
+          "explanation": "원료·부품·장비가 공급업체에서 제조사를 거쳐 고객에게 전달되는 생산·유통 연결 구조입니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-27",
+      "aiAnalyzedAt": "2026-12-26T17:03:43.120Z"
+    },
+    {
+      "id": 878,
+      "title": "광주대 대학원, 반도체안전·품질공학과 신설…내년 1월 11~14일 석사과정 모집 - 전자신문",
+      "category": "장비",
+      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
+      "publishedAt": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xZ2hEM3laRU1pVmZRaFFGdDlLNDJjTTRrSlBqLWNyZmxqdThtYVBhVEVkYkNWc0RfVGNHRGIxZDNaZ0JudWM3SmFHbm1MZw?oc=5",
+      "summary": "광주대 대학원, 반도체안전·품질공학과 신설…내년 1월 11~14일 석사과정 모집  전자신문",
+      "technicalSignificance": "광주대 대학원이 반도체안전·품질공학과를 신설하고 석사과정 모집 일정을 안내했다는 교육·인력 양성 소식입니다. 반도체 안전과 품질을 다루는 전문 교육의 확대라는 의미가 있지만, 교육 과정의 세부 과목이나 실습 내용, 산학 협력 여부는 제공된 내용만으로 확인할 수 없습니다.",
+      "careerRelevance": "반도체 생산 현장의 안전 관리와 제품·공정 품질 관리 직무와 직접 관련될 수 있습니다. 학과 신설만으로 해당 과정의 취업 성과나 기업 연계 수준을 판단할 수는 없습니다.",
+      "relatedJobs": [
+        "반도체 제조 현장 안전·환경 관리",
+        "반도체 공정·제품 품질 엔지니어",
+        "품질 시스템·협력사 품질 관리",
+        "공정 위험성 평가·개선 담당"
+      ],
+      "skillsToLearn": [
+        "반도체 제조 공정과 클린룸 운영의 기초",
+        "산업안전 및 유해화학물질 관리 기초",
+        "품질 관리 도구와 통계적 공정 관리",
+        "불량 원인 분석 및 재발 방지",
+        "안전·품질 관련 문서화와 감사 대응"
+      ],
+      "terms": [
+        {
+          "term": "반도체 안전",
+          "explanation": "반도체 제조 현장에서 장비, 전기, 가스, 화학물질 등으로 인한 위험을 파악하고 사고를 예방하는 활동입니다."
+        },
+        {
+          "term": "품질공학",
+          "explanation": "제품과 공정의 품질을 측정·분석하고, 불량과 변동을 줄이기 위한 방법을 연구하고 적용하는 분야입니다."
+        },
+        {
+          "term": "통계적 공정 관리",
+          "explanation": "공정 데이터를 통계적으로 살펴 공정이 안정적으로 운영되는지 확인하고 이상 징후를 조기에 찾는 방법입니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-27",
+      "aiAnalyzedAt": "2026-12-26T17:03:43.120Z"
+    },
+    {
+      "id": 868,
+      "title": "도쿄일렉트론, 미국발 반도체 규제에 비상…중국 매출 36.4% 노출 - 제민일보",
+      "category": "장비",
+      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
+      "publishedAt": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MbXp0VDY0ZlpGaG12eWFBZEJ5aEI3T1EwRC11dEhwc1RTWUl4QWMxcEY2Y1FjUjRfRTAxOVJzU1RLcjRoOHAyRDRHQWFiNGRya2JzY2U4OFBFbVJFMVFlai1McEdkSE0?oc=5",
+      "summary": "도쿄일렉트론, 미국발 반도체 규제에 비상…중국 매출 36.4% 노출  제민일보",
+      "technicalSignificance": "제목은 도쿄일렉트론의 매출 중 중국 비중이 36.4%이며 미국발 반도체 규제가 사업에 부담이 될 수 있음을 시사한다. 장비 기술 자체의 변화보다는 수출 규제와 지역별 매출 노출이 핵심이다. 규제 대상 장비와 실제 영향 규모는 제공된 내용만으로 확인할 수 없다.",
+      "careerRelevance": "반도체 장비 기업에서는 수출 규제와 고객·지역별 사업 환경이 영업, 법무·컴플라이언스, 공급망 및 사업 전략 업무에 영향을 줄 수 있다. 특정 직무의 채용이나 규제의 구체적 영향은 추가 정보가 필요하다.",
+      "relatedJobs": [
+        "반도체 장비 기술영업",
+        "수출통제·컴플라이언스 담당자",
+        "글로벌 공급망 관리 담당자",
+        "장비 사업기획·시장분석 담당자"
+      ],
+      "skillsToLearn": [
+        "반도체 제조 장비와 공정의 기본 구조",
+        "수출통제·무역 컴플라이언스의 기초",
+        "지역별 매출 및 고객 의존도 분석",
+        "공급망 리스크와 사업 영향 분석"
+      ],
+      "terms": [
+        {
+          "term": "수출 규제",
+          "explanation": "특정 국가나 기업에 제품·기술을 판매하거나 이전하는 것을 제한하는 조치다. 반도체 장비의 판매와 유지보수에도 영향을 줄 수 있다."
+        },
+        {
+          "term": "매출 노출",
+          "explanation": "기업 매출 중 특정 국가나 시장에서 발생하는 비중을 뜻한다. 해당 시장의 규제나 수요 변화가 기업 실적에 미치는 영향을 살펴볼 때 참고한다."
+        },
+        {
+          "term": "컴플라이언스",
+          "explanation": "기업이 법률과 규정을 지키도록 확인하고 관리하는 업무나 체계다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-26",
+      "aiAnalyzedAt": "2026-12-25T18:00:21.817Z"
+    },
+    {
+      "id": 869,
+      "title": "\"中 DUV 장비 선두업체, 부품 부족에 올해 제조량 목표치 미달\" - 연합뉴스",
+      "category": "장비",
+      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
+      "publishedAt": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pWFZRWm50WTFiRVJDbVdtMmpmTUNwRUEzTDNtOE9XdW1zOU5ybTRZME9oeERkRUJqUDhrSktsVnFEQkJWbmc5SjdRdDZJSGFncl9KR2tzT1A0YnfSAWBBVV95cUxQYV9xbjVCbWdRUnFKR3RBSUdwcm1BRFE4dmd0LWpadTdtZTByWVNER3ByMDY0RDVyQkVodEJCLWhvWVBjQ3dCbHRXd2J6bUYzRl9rWUpnaGRqUW5NWHpJbEo?oc=5",
+      "summary": "\"中 DUV 장비 선두업체, 부품 부족에 올해 제조량 목표치 미달\"  연합뉴스",
+      "technicalSignificance": "제목에 따르면 중국 DUV 장비 선두업체가 부품 부족으로 올해 제조량 목표를 달성하지 못할 가능성이 있다. 이는 장비 생산에서 핵심 부품 조달과 공급망이 중요한 변수임을 보여준다. 업체명, 부족 부품, 목표 미달 규모 및 장비 성능은 제공된 내용만으로 알 수 없다.",
+      "careerRelevance": "장비 생산 차질은 부품 조달, 생산기술, 장비 조립·검증, 공급망 관리 직무와 직접 연결될 수 있다. 실제로 어느 부품이나 공정이 병목인지 알 수 없어 구체적인 직무 수요는 판단하기 어렵다.",
+      "relatedJobs": [
+        "반도체 장비 생산기술 엔지니어",
+        "장비 조립·검증 엔지니어",
+        "부품 구매·조달 담당자",
+        "공급망 관리 담당자",
+        "장비 유지보수 엔지니어"
+      ],
+      "skillsToLearn": [
+        "노광 장비와 DUV의 기본 원리",
+        "장비 구성품 및 조립·검증 절차",
+        "생산계획과 병목 분석의 기초",
+        "부품 조달 및 공급망 리스크 관리",
+        "장비 고장 진단과 유지보수 기초"
+      ],
+      "terms": [
+        {
+          "term": "DUV(Deep Ultraviolet)",
+          "explanation": "깊은 자외선 파장의 빛을 이용해 웨이퍼에 회로 패턴을 만드는 노광 기술이다."
+        },
+        {
+          "term": "노광 장비",
+          "explanation": "웨이퍼 위에 회로 모양을 옮기는 장비다. 반도체 제조의 핵심 공정 중 하나인 포토 공정에서 사용된다."
+        },
+        {
+          "term": "부품 병목",
+          "explanation": "필요한 부품의 공급이 부족해 장비 생산이나 출하가 계획보다 늦어지는 상황을 말한다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-26",
+      "aiAnalyzedAt": "2026-12-25T18:00:21.817Z"
+    },
+    {
+      "id": 879,
+      "title": "[딜터뷰] [영상] AI·반도체 여전히 증시 핵심…글로벌 유동성이 관건 - 딜사이트",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14MWsxRzc4TVVmSGlNbmJEUG9YM1hRbkdRLXlzdm9CMnVhRVVYWFZEYmxwQ01ld1BaSV84VGo5bEpDRXduZkNYdl9NTjdSdjg?oc=5",
+      "summary": "[딜터뷰] [영상] AI·반도체 여전히 증시 핵심…글로벌 유동성이 관건  딜사이트",
+      "technicalSignificance": "제목은 AI·반도체가 증시의 핵심 분야라는 관점과 글로벌 유동성의 중요성을 다룹니다. 구체적인 기술이나 제품은 제시되지 않아 기술적 중요성을 판단하기에는 정보가 부족합니다.",
+      "careerRelevance": "반도체 기술 자체보다 시장 분위기와 자금 흐름에 관한 내용입니다. 반도체 기업의 사업·투자 환경을 이해하는 데 참고할 수 있지만, 특정 직무나 채용 수요와의 직접적인 연관성은 기사 내용만으로 판단하기 어렵습니다.",
+      "relatedJobs": [
+        "반도체 사업전략·시장분석",
+        "반도체 기업 IR·재무",
+        "산업 리서치 애널리스트"
+      ],
+      "skillsToLearn": [
+        "반도체 산업 및 기업의 사업 구조 이해",
+        "시장·거시경제 지표 해석",
+        "기업 실적과 투자 동향 분석"
+      ],
+      "terms": [
+        {
+          "term": "글로벌 유동성",
+          "explanation": "전 세계 금융시장에 투자나 대출에 활용될 수 있는 자금이 얼마나 공급되어 있는지를 뜻합니다."
+        },
+        {
+          "term": "AI 반도체",
+          "explanation": "인공지능의 학습이나 추론에 필요한 계산을 빠르고 효율적으로 수행하도록 만든 반도체를 말합니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-27",
+      "aiAnalyzedAt": "2026-12-26T17:04:00.772Z"
+    },
+    {
+      "id": 880,
+      "title": "\"속도만으론 부족해\"…AI 반도체, '저전력'으로 전선 확장[칩톡] - 아시아경제",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UbnhXY1dKUm9nemtiNzVzRENZanVkdlRhekVXd0FIQTJwenc1cFFsZFFvb2VLTGVBcnZWRUUxRy1vU21uUHdLYktPYUMyM2lneUZuNWxXaWY2RGRmcDZhVg?oc=5",
+      "summary": "\"속도만으론 부족해\"…AI 반도체, '저전력'으로 전선 확장[칩톡]  아시아경제",
+      "technicalSignificance": "제목에 따르면 AI 반도체의 경쟁 기준이 연산 속도뿐 아니라 전력 소비를 줄이는 방향으로 넓어지고 있습니다. 다만 어떤 칩이나 저전력 기술을 다루는지, 성능·전력 수치가 무엇인지는 제공된 내용만으로 알 수 없습니다.",
+      "careerRelevance": "전력 효율은 AI 칩 설계와 데이터센터 운영 비용에 영향을 줄 수 있어 반도체 설계, 검증, 전력·열 관리 관련 직무와 연결됩니다. 기사에 구체적인 제품이나 구현 방식은 없어 세부 기술의 연관성은 제한적으로 판단해야 합니다.",
+      "relatedJobs": [
+        "AI 반도체 회로·아키텍처 설계 엔지니어",
+        "저전력 설계 및 전력 무결성 엔지니어",
+        "반도체 검증 엔지니어",
+        "열·패키지 설계 엔지니어"
+      ],
+      "skillsToLearn": [
+        "디지털 회로와 컴퓨터 아키텍처 기초",
+        "전력·성능·면적(PPA) 분석",
+        "저전력 설계 기법과 전력 무결성 기초",
+        "칩의 발열 및 열 관리 기초"
+      ],
+      "terms": [
+        {
+          "term": "저전력 설계",
+          "explanation": "칩의 기능이나 성능을 유지하면서 전력 소비를 줄이도록 회로나 동작 방식을 설계하는 것입니다."
+        },
+        {
+          "term": "전력 효율",
+          "explanation": "사용하는 전력에 비해 얼마나 많은 연산이나 작업을 수행하는지를 나타내는 개념입니다."
+        },
+        {
+          "term": "AI 반도체",
+          "explanation": "인공지능 연산을 효율적으로 수행하기 위해 설계된 프로세서나 가속기 등을 말합니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-27",
+      "aiAnalyzedAt": "2026-12-26T17:04:00.772Z"
+    },
+    {
+      "id": 881,
+      "title": "[위클리 PICK 3] 美 AI반도체 수출규제 강화부터 소비심리 3개월 연속 후퇴까지 - 오피니언뉴스",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGVW4zWWw3VWIwSmtUYnREc1VjMHJmU0ZyOHRUWGJQb3lELWZ0TUoxU25yTm5ZRHk0MlFvUXdyMF9ackJnMWMtSlUybUZUNUp2T1RwcW8wcm1paF9HNy1QUG13OE4xZzBRMzZ1LVhiXzMxZw?oc=5",
+      "summary": "[위클리 PICK 3] 美 AI반도체 수출규제 강화부터 소비심리 3개월 연속 후퇴까지  오피니언뉴스",
+      "technicalSignificance": "제목은 미국의 AI 반도체 수출규제 강화와 소비심리 후퇴를 함께 언급합니다. 이는 기술 자체보다는 규제와 시장 여건에 관한 이슈입니다. 규제의 대상·범위와 소비심리 지표의 구체적 내용은 제공된 정보만으로 확인할 수 없습니다.",
+      "careerRelevance": "수출규제가 강화되면 기업의 해외 사업, 고객 대응, 공급망 및 제품 판매 전략에 영향을 줄 수 있습니다. 따라서 반도체 기술 직무뿐 아니라 통상·규제 대응, 공급망 관리, 사업전략 직무와도 관련될 수 있으나 실제 영향의 정도는 기사 내용만으로 판단하기 어렵습니다.",
+      "relatedJobs": [
+        "반도체 글로벌 사업전략",
+        "수출통제·통상 규제 대응",
+        "반도체 공급망 관리",
+        "시장·정책 리서치"
+      ],
+      "skillsToLearn": [
+        "반도체 수출통제 및 무역 규제의 기본 개념",
+        "글로벌 반도체 공급망 구조",
+        "시장·소비 관련 지표 해석",
+        "정책 변화가 기업 사업에 미치는 영향 분석"
+      ],
+      "terms": [
+        {
+          "term": "수출규제",
+          "explanation": "특정 제품이나 기술을 다른 나라에 판매하거나 이전하는 것을 제한하는 제도나 조치입니다."
+        },
+        {
+          "term": "AI 반도체",
+          "explanation": "인공지능 연산을 위해 사용되는 반도체로, 성능이나 용도에 따라 수출 관련 규제의 대상이 될 수 있습니다."
+        },
+        {
+          "term": "소비심리",
+          "explanation": "사람들이 앞으로의 경제 상황이나 소득을 어떻게 예상하고 소비하려는지를 나타내는 심리입니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-27",
+      "aiAnalyzedAt": "2026-12-26T17:04:00.772Z"
+    },
+    {
+      "id": 882,
+      "title": "트럼프, 중국 AI 반도체 수출통제법 서명 예고…중국 “단호한 대응” - 디지털데일리",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ITWlta0g3Z0w5em91WFFzTld4TUNsVUhMTlh0cDczbG83WkZGQ3hfUE5JNHZPMlJsRVZrM3kyeVIwVVBrYlRObWN6SWRNajdZZVJKVTFhZXoyRkZ3b1RmWkF0Vng?oc=5",
+      "summary": "트럼프, 중국 AI 반도체 수출통제법 서명 예고…중국 “단호한 대응”  디지털데일리",
+      "technicalSignificance": "제목은 트럼프의 중국 AI 반도체 수출통제법 서명 예고와 중국의 대응 입장을 다룹니다. 핵심은 기술 개발보다 정책·무역 갈등입니다. 법안의 세부 조항과 실제 서명·시행 여부는 제목만으로 확인할 수 없으므로 확정된 규제로 단정할 수 없습니다.",
+      "careerRelevance": "수출통제의 대상과 시행 방식에 따라 반도체 기업의 중국 사업, 제품 공급, 고객 관리와 규제 준수 업무가 영향을 받을 수 있습니다. 관련 직무를 준비한다면 정책 발표와 실제 법률·시행 규정을 구분해 파악하는 역량이 유용합니다.",
+      "relatedJobs": [
+        "반도체 수출통제·컴플라이언스 담당자",
+        "글로벌 영업·사업개발",
+        "반도체 공급망 및 조달 담당자",
+        "대외정책·산업 리서치"
+      ],
+      "skillsToLearn": [
+        "미국 및 주요국 수출통제 제도의 기초",
+        "법안 발표·서명·시행 단계의 차이 이해",
+        "국가별 고객·공급망 리스크 분석",
+        "규제 정보를 사업 영향과 연결하는 능력"
+      ],
+      "terms": [
+        {
+          "term": "수출통제",
+          "explanation": "국가 안보나 외교 정책 등을 이유로 특정 제품·기술의 해외 이전이나 판매를 제한하거나 허가제로 관리하는 것입니다."
+        },
+        {
+          "term": "AI 반도체",
+          "explanation": "인공지능 연산에 쓰이는 반도체를 말하며, 국가별 정책에 따라 거래나 기술 이전에 제한이 생길 수 있습니다."
+        },
+        {
+          "term": "법안 서명 예고",
+          "explanation": "정치 지도자가 법안에 서명할 계획을 밝힌 상태를 뜻합니다. 예고만으로 서명이나 실제 시행이 완료됐다고 볼 수는 없습니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-27",
+      "aiAnalyzedAt": "2026-12-26T17:04:00.772Z"
+    },
+    {
       "id": 788,
       "title": "반도체 기판 위 초미세먼지, 원하는 입자만 골라 뗀다 - 한국대학신문",
       "category": "공정",
@@ -966,45 +1565,6 @@
       "aiAnalyzedAt": "2026-12-22T18:26:44.378Z"
     },
     {
-      "id": 294,
-      "title": "\"韓 반도체 호황에도 中 추격 등 대비 골든타임 1~3년 불과\" - DongA Science",
-      "category": "메모리",
-      "source": "\"반도체 메모리 OR HBM DRAM NAND\" - Google 뉴스",
-      "publishedAt": "2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DZXgyNXRBemhSbEpHSVJORjlzLXhua3RRUHpiNFQ3bjNYSUt0MVlFR2ZWYTc2cm1lWW9icTUzZTVIOVpxR0hHbXFaUzNUUjZTTGgzVA?oc=5",
-      "summary": "\"韓 반도체 호황에도 中 추격 등 대비 골든타임 1~3년 불과\"  DongA Science",
-      "technicalSignificance": "제목은 한국 반도체 산업의 호황에도 중국의 추격에 대비할 시간이 1~3년뿐이라는 경고를 담고 있습니다. 이는 경쟁력 유지와 기술·생산 역량 강화의 시급성을 강조하지만, 어떤 기술 분야에서 어떤 근거로 해당 기간을 제시했는지는 기사 본문이 없어 확인할 수 없습니다.",
-      "careerRelevance": "산업 경쟁력 강화는 연구개발, 공정·패키징 기술, 제조 생산성, 공급망 대응 등 다양한 분야와 관련될 수 있습니다. 다만 제목만으로 특정 직무의 채용 전망이나 중국과의 기술 격차를 판단하기는 어렵습니다.",
-      "relatedJobs": [
-        "반도체 공정·소자 연구개발 엔지니어",
-        "첨단 패키징 엔지니어",
-        "반도체 제조 생산성·수율 개선 엔지니어",
-        "기술전략·산업분석 직무"
-      ],
-      "skillsToLearn": [
-        "반도체 제조와 패키징 공정의 기본 원리",
-        "기술 경쟁력과 생산성 지표를 해석하는 능력",
-        "국내외 반도체 산업 및 공급망 동향 분석",
-        "객관적 자료에 기반한 기술·시장 비교"
-      ],
-      "terms": [
-        {
-          "term": "골든타임",
-          "explanation": "경쟁력 확보를 위해 중요한 조치를 취할 수 있는 제한된 기간을 뜻하는 표현입니다. 이 뉴스에서는 구체적인 산정 근거를 확인할 수 없습니다."
-        },
-        {
-          "term": "기술 격차",
-          "explanation": "기업이나 국가 간에 기술 성능, 생산 경험, 수율 또는 양산 능력에서 나타나는 차이입니다."
-        },
-        {
-          "term": "양산 경쟁력",
-          "explanation": "기술을 실제 제품으로 안정적으로 대량 생산하면서 품질과 비용을 관리하는 능력입니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-01",
-      "aiAnalyzedAt": "2026-12-01T01:03:25.262Z"
-    },
-    {
       "id": 870,
       "title": "[단독] \"반도체는 성과급 13배라는데\"… 공채 10명중 3명이 중고신입 - 매일경제 마켓",
       "category": "장비",
@@ -1041,84 +1601,6 @@
       ],
       "aiAnalyzedDate": "2026-12-26",
       "aiAnalyzedAt": "2026-12-25T18:00:21.817Z"
-    },
-    {
-      "id": 807,
-      "title": "미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향 - VOA 한국어 홈페이지",
-      "category": "장비",
-      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
-      "publishedAt": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zLUlfSjBGWHo3X3NnMzYxakRtanowQmR1dkUxZUpMa2ktdy1peFVYY2xqWUFuZWZrZUJ0WC1yYjgzSVVRWTUtbFBxNWRMXzF30gFTQVVfeXFMUGVmSXlFMU1STGZFZTk4d0FzVWhXVGxuQUJjR3hyOUNRY2xjandvb2dfZXVmT3NJcFV5UW5DUFNuWWJZa2RHSmVsb0xva2k4Q2g4OE0?oc=5",
-      "summary": "미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향  VOA 한국어 홈페이지",
-      "technicalSignificance": "제목에 따르면 미 의회가 인공지능 반도체 등을 대상으로 한 수출통제 강화 법안을 통과시켰습니다. 통제 대상 제품과 시행 시점, 한국 기업에 적용되는 구체적 조건은 제공된 내용에 없어 확인할 수 없습니다. 기술 측면에서는 반도체 성능 자체보다 제품·기술의 해외 공급 가능성이 쟁점입니다.",
-      "careerRelevance": "AI 반도체와 장비를 개발·판매하는 기업에서는 제품 사양과 수출 규제 요건을 함께 검토하는 역량이 중요해질 수 있습니다. 법안의 구체적 범위가 확인되지 않아 직무별 영향 정도는 단정할 수 없습니다.",
-      "relatedJobs": [
-        "AI 반도체 제품·사업 기획",
-        "반도체 수출통제·법무 담당자",
-        "반도체 기술영업 및 해외사업 담당자",
-        "반도체 제품 규제·인증 담당자"
-      ],
-      "skillsToLearn": [
-        "AI 반도체의 주요 성능 지표와 제품 분류 이해",
-        "수출통제 법령 및 규제 대상 판정의 기초",
-        "제품 사양·고객·최종 용도 정보를 검토하는 역량",
-        "해외사업 관련 문서 작성과 부서 간 협업"
-      ],
-      "terms": [
-        {
-          "term": "AI 반도체",
-          "explanation": "인공지능의 학습이나 추론에 필요한 대량의 계산을 효율적으로 처리하도록 설계되거나 활용되는 반도체를 말합니다."
-        },
-        {
-          "term": "수출통제",
-          "explanation": "국가 안보나 정책상의 이유로 특정 제품·기술의 수출, 재수출 또는 이전을 허가제로 관리하거나 제한하는 제도입니다."
-        },
-        {
-          "term": "최종 사용자",
-          "explanation": "제품을 구매한 중간 업체가 아니라 실제로 제품을 사용하거나 통제하는 주체를 뜻합니다. 수출 규제 검토에서 중요한 확인 대상입니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-23",
-      "aiAnalyzedAt": "2026-12-22T18:27:00.031Z"
-    },
-    {
-      "id": 864,
-      "title": "뇌 해마 닮은 AI 반도체…칩 안에서 학습하고 길 찾는다 - DongA Science",
-      "category": "AI 반도체",
-      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
-      "publishedAt": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PWl9PRnpBOEczT0s1Q0tZSW1HSDJuVXRLc1J4Vmd2MzFQSExDamJYTnNXZVBTWHU0YU12YU80Q3VLcEFmV0F2ZS1jeEc3bFU?oc=5",
-      "summary": "뇌 해마 닮은 AI 반도체…칩 안에서 학습하고 길 찾는다  DongA Science",
-      "technicalSignificance": "제목에 따르면 뇌 해마의 기능을 모사해 칩 내부에서 학습하고 길 찾기를 수행하는 AI 반도체를 다룹니다. 센서 입력을 바탕으로 환경을 학습하거나 위치·경로를 판단하는 저전력 지능형 칩과 관련될 가능성이 있습니다. 다만 구체적인 칩 구조, 학습 방식, 성능과 전력 효율은 제공된 내용만으로 확인할 수 없습니다.",
-      "careerRelevance": "AI 연산을 하드웨어에 구현하는 설계·검증 직무와 연관될 수 있습니다. 뇌 모사 방식이 실제 제품에 적용되는지, 연구 단계인지 등은 기사 본문이 없어 판단하기 어렵습니다.",
-      "relatedJobs": [
-        "AI 반도체 아키텍트",
-        "디지털 회로 설계 엔지니어",
-        "뉴로모픽 컴퓨팅 연구원",
-        "반도체 검증 엔지니어"
-      ],
-      "skillsToLearn": [
-        "디지털 논리회로와 컴퓨터 아키텍처",
-        "머신러닝 및 강화학습 기초",
-        "뉴로모픽 컴퓨팅과 생물학적 신경망 개념",
-        "RTL 설계 및 기능 검증"
-      ],
-      "terms": [
-        {
-          "term": "해마 모사",
-          "explanation": "뇌에서 기억과 공간 정보를 처리하는 해마의 기능이나 처리 원리를 컴퓨터 시스템에 참고하는 접근입니다."
-        },
-        {
-          "term": "온칩 학습",
-          "explanation": "데이터를 외부 컴퓨터로 보내 학습시키는 대신, 반도체 칩 안에서 학습 연산을 수행하는 방식입니다."
-        },
-        {
-          "term": "뉴로모픽 반도체",
-          "explanation": "뇌 신경망의 정보 처리 방식을 본떠 연산과 기억을 수행하도록 설계하는 반도체를 말합니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-26",
-      "aiAnalyzedAt": "2026-12-25T18:00:40.596Z"
     },
     {
       "id": 872,
@@ -1434,45 +1916,6 @@
         {
           "term": "인터커넥트",
           "explanation": "칩 내부나 칩 사이에서 신호와 데이터를 전달하는 연결 구조 또는 기술입니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-25",
-      "aiAnalyzedAt": "2026-12-24T18:00:19.240Z"
-    },
-    {
-      "id": 842,
-      "title": "중국 반도체 '합종연횡' 속도전…올해 M&A 187건·28조원 규모로 팽창 - 더구루",
-      "category": "장비",
-      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
-      "publishedAt": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBSEdnUHU5SkZOblJibFB3SHk0ZDh2M1BhcldpWkEwSGlFWWw1X0VLSTZPZUdnWGVTemh5bUw3M3dpX1YxdklVLTNfLS12TER3ZVh0RHNOYjhjSTNmRlE?oc=5",
-      "summary": "중국 반도체 '합종연횡' 속도전…올해 M&A 187건·28조원 규모로 팽창  더구루",
-      "technicalSignificance": "기사 제목에 따르면 중국 반도체 업계에서 올해 인수·합병이 187건, 약 28조원 규모로 확대됐습니다. 기업 간 결합은 장비·소재·설계 등 관련 역량과 자본을 모으는 계기가 될 수 있지만, 실제 거래 분야와 기술 성과는 제목만으로 확인할 수 없습니다.",
-      "careerRelevance": "중국 반도체 기업의 통합이 이어지면 장비와 공정 기술을 이해하면서 기업 전략이나 공급망 변화를 분석하는 역량의 중요성이 커질 수 있습니다. 다만 구체적인 채용 수요나 거래 분야는 정보가 부족합니다.",
-      "relatedJobs": [
-        "반도체 장비 엔지니어",
-        "반도체 공정 엔지니어",
-        "반도체 시장·산업 분석가",
-        "기술전략 및 인수·합병 분석 담당자"
-      ],
-      "skillsToLearn": [
-        "반도체 제조 공정과 장비의 기본 원리",
-        "반도체 산업의 기업·공급망 구조 분석",
-        "인수·합병 및 기업 재무 기초",
-        "중국 반도체 산업과 기술 규제 동향 파악"
-      ],
-      "terms": [
-        {
-          "term": "인수·합병(M&A)",
-          "explanation": "기업이 다른 기업을 사들이거나 두 기업이 하나로 합쳐지는 거래입니다. 기술, 인력, 고객 기반을 확보하는 데 활용될 수 있습니다."
-        },
-        {
-          "term": "반도체 제조 장비",
-          "explanation": "웨이퍼에 회로를 만들고 검사하는 데 쓰이는 장비입니다. 노광, 식각, 증착, 세정, 검사 장비 등이 포함됩니다."
-        },
-        {
-          "term": "산업 통합",
-          "explanation": "여러 기업이 합병이나 투자 등을 통해 더 적은 수의 큰 기업 또는 긴밀한 기업 집단으로 재편되는 현상입니다."
         }
       ],
       "aiAnalyzedDate": "2026-12-25",
@@ -2124,11 +2567,38 @@
       "publishedAt": "2026-12-23",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yOUdTY0xNNVFMWTN5OWExTXhjczRhUzVWV24tcFJsZ0hDTUszc0VENHhQVm1XRlZ1UzBUOU8tSXQxUWVWS2QzOXYtTlhnUUtiUmZMdDZfeFh3dzVBbFBnZ3ZFWQ?oc=5",
       "summary": "구미시, 비메모리반도체 생산기지 도약…최대 5000억원 투자 추진  에너지경제신문",
-      "technicalSignificance": "",
-      "careerRelevance": "",
-      "relatedJobs": [],
-      "skillsToLearn": [],
-      "terms": []
+      "technicalSignificance": "제목은 구미시가 비메모리 반도체 생산기지로 도약하기 위해 최대 5000억원 규모의 투자를 추진한다는 내용입니다. 투자 추진 단계와 생산기지 조성 계획은 확인되지만, 투자 주체·대상 시설·공정·장비와 실제 확정 여부는 제공된 정보만으로 판단할 수 없습니다.",
+      "careerRelevance": "투자가 실제 생산시설 구축으로 이어진다면 공정·설비·장비·시설 운영 분야의 인력 수요와 연결될 수 있습니다. 다만 구체적인 투자 계획이나 채용 규모가 제시되지 않아 직무 수요를 확정적으로 말하기는 어렵습니다.",
+      "relatedJobs": [
+        "반도체 공정 엔지니어",
+        "반도체 장비 엔지니어",
+        "생산기술·제조 엔지니어",
+        "공장 시설·유틸리티 엔지니어",
+        "반도체 사업개발·투자기획"
+      ],
+      "skillsToLearn": [
+        "반도체 제조 공정의 기초",
+        "생산 장비의 구성과 유지보수 기초",
+        "제조라인의 안전·품질·생산성 관리",
+        "공장 시설 및 유틸리티 기초",
+        "산업 투자사업의 추진 단계 이해"
+      ],
+      "terms": [
+        {
+          "term": "비메모리 반도체",
+          "explanation": "메모리 반도체처럼 데이터를 저장하는 것이 주된 목적이 아니라, 연산·제어·신호처리 등 다양한 기능을 수행하는 반도체를 폭넓게 가리킵니다."
+        },
+        {
+          "term": "반도체 생산기지",
+          "explanation": "반도체를 제조하거나 생산 관련 활동을 수행하는 공장과 그 주변 산업 기반을 뜻합니다. 구체적인 시설 범위는 계획에 따라 달라집니다."
+        },
+        {
+          "term": "투자 추진",
+          "explanation": "투자 계획을 진행하려는 단계라는 뜻입니다. 실제 투자 확정이나 공장 가동이 완료됐다는 의미와는 구분해야 합니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-27",
+      "aiAnalyzedAt": "2026-12-26T17:04:00.772Z"
     },
     {
       "id": 847,
@@ -2237,45 +2707,6 @@
       ],
       "aiAnalyzedDate": "2026-12-24",
       "aiAnalyzedAt": "2026-12-23T18:20:30.436Z"
-    },
-    {
-      "id": 827,
-      "title": "전영현 삼성전자 반도체 '턴키' 전략 시험대, 브로드컴 AI 칩 패키징 검증 통과가 관건 - 비즈니스포스트",
-      "category": "패키징",
-      "source": "\"반도체 첨단 패키징 OR HBM 패키징\" - Google 뉴스",
-      "publishedAt": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OX2t3UFZzTDJTRmhPSEs1c0pOYUNDRUZLeTZhU0g3eTByRllRUzFBN1Zvb2N4Znp4bkhVOWZ2aHF5SlRma1FfNmFUZ2U3SEJnbjBncDBZRVVOajQ0UHRzOU5WTjh2OEloQnZuOGdjelFDN0U?oc=5",
-      "summary": "전영현 삼성전자 반도체 '턴키' 전략 시험대, 브로드컴 AI 칩 패키징 검증 통과가 관건  비즈니스포스트",
-      "technicalSignificance": "제목은 삼성전자의 반도체 턴키 전략이 브로드컴 AI 칩의 패키징 검증을 통과할 수 있는지에 달려 있다고 전합니다. 설계·제조·패키징을 연계해 고객 요구를 충족하는 역량과 고객 검증이 중요하다는 점을 시사합니다. 다만 실제 검증 결과, 패키지 구조, 생산 물량 및 계약 여부는 제공된 내용만으로 확인할 수 없습니다.",
-      "careerRelevance": "첨단 패키징 공정, 제품 통합, 고객 품질 및 검증 직무와 직접 관련될 수 있습니다. 고객사 요구조건에 맞춰 패키지 성능과 신뢰성을 확인하는 업무의 중요성을 보여주지만, 구체적인 기술 사양은 확인되지 않습니다.",
-      "relatedJobs": [
-        "반도체 패키징 공정 엔지니어",
-        "첨단 패키지 제품·공정 통합 엔지니어",
-        "패키지 신뢰성 및 품질 평가",
-        "고객 기술 지원 및 제품 검증"
-      ],
-      "skillsToLearn": [
-        "반도체 패키징 공정과 패키지 구조 기초",
-        "칩·패키지 통합 및 열·전기적 특성 이해",
-        "신뢰성 시험과 검증 데이터 분석",
-        "고객 요구사항 및 품질 기준 관리"
-      ],
-      "terms": [
-        {
-          "term": "턴키 전략",
-          "explanation": "고객에게 필요한 여러 단계의 서비스를 한 회사가 묶어서 제공하는 방식입니다. 반도체에서는 설계 지원, 제조, 패키징 등을 연계하는 전략을 가리킬 수 있습니다."
-        },
-        {
-          "term": "첨단 패키징",
-          "explanation": "칩을 보호하는 데 그치지 않고 여러 칩이나 구성 요소를 연결해 성능과 기능을 높이는 패키징 기술입니다."
-        },
-        {
-          "term": "고객 검증",
-          "explanation": "고객이 제품이나 공정이 요구한 성능과 품질 기준을 만족하는지 확인하는 절차입니다. 제목만으로는 검증 결과를 알 수 없습니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-24",
-      "aiAnalyzedAt": "2026-12-23T18:20:30.437Z"
     },
     {
       "id": 816,
