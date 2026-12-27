@@ -630,3 +630,71 @@ body {
     font-size: 15px;
     line-height: 1.65;
 }
+
+/* 지난 브리핑 아카이브 (접힘) */
+.briefing-archive {
+    margin-top: 18px;
+    border-top: 1px solid rgba(148, 163, 184, 0.22);
+    padding-top: 14px;
+}
+
+.briefing-archive summary {
+    cursor: pointer;
+    color: #93c5fd;
+    font-size: 14px;
+    font-weight: 600;
+    user-select: none;
+    list-style-position: inside;
+}
+
+.briefing-archive summary:hover {
+    color: #bfdbfe;
+}
+
+.briefing-archive-list {
+    margin-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.briefing-archive-item {
+    padding: 14px 16px;
+    background: rgba(15, 23, 42, 0.45);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 10px;
+}
+
+.briefing-archive-head {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: baseline;
+    margin-bottom: 10px;
+}
+
+.briefing-archive-date {
+    color: #94a3b8;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.briefing-archive-title {
+    color: #e2e8f0;
+    font-size: 14px;
+}
+
+.briefing-archive-points {
+    gap: 8px;
+}
+
+.briefing-archive-points .briefing-point {
+    font-size: 14px;
+}
+
+.briefing-archive-note {
+    margin: 10px 0 0;
+    color: #cbd5e1;
+    font-size: 13px;
+    line-height: 1.6;
+}

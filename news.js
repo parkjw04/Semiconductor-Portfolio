@@ -332,7 +332,7 @@ categoryButtons.forEach(button => {
 loadNews();
 
 
-// 핵심 3줄 요약 + 내 한 줄 정리 불러오기 (data/my-briefing.json)
+// 핵심 3줄 요약 + 내 한 줄 정리 아카이브 불러오기 (data/my-briefing.json)
 async function loadMyBriefing(fallbackText) {
     const headlineEl = document.getElementById("briefing-headline");
     const dateEl = document.getElementById("briefing-date");
@@ -340,54 +340,91 @@ async function loadMyBriefing(fallbackText) {
     const noteBoxEl = document.getElementById("briefing-note");
     const noteLabelEl = document.getElementById("briefing-note-label");
     const noteTextEl = document.getElementById("briefing-note-text");
+    const archiveEl = document.getElementById("briefing-archive");
+    const archiveSummaryEl = document.getElementById("briefing-archive-summary");
+    const archiveListEl = document.getElementById("briefing-archive-list");
 
     if (!headlineEl) return;
+
+    const renderPoints = (container, points) => {
+        container.replaceChildren();
+        (Array.isArray(points) ? points : []).forEach(item => {
+            const li = document.createElement("li");
+            li.className = "briefing-point";
+
+            if (item.category) {
+                li.appendChild(createElement("span", "briefing-tag", item.category));
+            }
+            li.appendChild(createElement("span", "briefing-point-text", item.text || ""));
+
+            if (item.url) {
+                const link = document.createElement("a");
+                link.className = "briefing-source-link";
+                link.href = item.url;
+                link.target = "_blank";
+                link.rel = "noopener noreferrer";
+                link.textContent = "원문 →";
+                li.appendChild(link);
+            }
+            container.appendChild(li);
+        });
+    };
 
     try {
         const res = await fetch("./data/my-briefing.json", { cache: "no-store" });
         if (!res.ok) throw new Error("briefing fetch failed: " + res.status);
-        const briefing = await res.json();
+        const raw = await res.json();
 
-        if (dateEl && briefing.updatedAt) {
-            dateEl.textContent = briefing.updatedAt + " 기준";
+        const entries = Array.isArray(raw.entries) && raw.entries.length > 0
+            ? raw.entries
+            : [raw];
+        const latest = entries[0];
+        const previous = entries.slice(1);
+
+        const latestDate = latest.date || latest.updatedAt;
+        if (dateEl && latestDate) {
+            dateEl.textContent = latestDate + " 기준";
         }
-        headlineEl.textContent = briefing.headline || fallbackText || "오늘의 브리핑이 없습니다.";
+        headlineEl.textContent = latest.headline || fallbackText || "오늘의 브리핑이 없습니다.";
 
         if (pointsEl) {
-            pointsEl.replaceChildren();
-            const points = Array.isArray(briefing.points) ? briefing.points : [];
-            points.forEach(item => {
-                const li = document.createElement("li");
-                li.className = "briefing-point";
-
-                if (item.category) {
-                    const tag = createElement("span", "briefing-tag", item.category);
-                    li.appendChild(tag);
-                }
-
-                const text = createElement("span", "briefing-point-text", item.text || "");
-                li.appendChild(text);
-
-                if (item.url) {
-                    const link = document.createElement("a");
-                    link.className = "briefing-source-link";
-                    link.href = item.url;
-                    link.target = "_blank";
-                    link.rel = "noopener noreferrer";
-                    link.textContent = "원문 →";
-                    li.appendChild(link);
-                }
-
-                pointsEl.appendChild(li);
-            });
+            renderPoints(pointsEl, latest.points);
         }
 
-        if (noteBoxEl && noteTextEl && briefing.myNote) {
-            if (noteLabelEl && briefing.myNoteLabel) {
-                noteLabelEl.textContent = briefing.myNoteLabel;
+        if (noteBoxEl && noteTextEl && latest.myNote) {
+            if (noteLabelEl && latest.myNoteLabel) {
+                noteLabelEl.textContent = latest.myNoteLabel;
             }
-            noteTextEl.textContent = briefing.myNote;
+            noteTextEl.textContent = latest.myNote;
             noteBoxEl.hidden = false;
+        }
+
+        if (archiveEl && archiveListEl && previous.length > 0) {
+            if (archiveSummaryEl) {
+                archiveSummaryEl.textContent = `지난 브리핑 보기 (${previous.length}건)`;
+            }
+            archiveListEl.replaceChildren();
+            previous.forEach(entry => {
+                const card = createElement("div", "briefing-archive-item");
+                const head = createElement("div", "briefing-archive-head");
+                head.appendChild(createElement("span", "briefing-archive-date", entry.date || entry.updatedAt || ""));
+                head.appendChild(createElement("strong", "briefing-archive-title", entry.headline || ""));
+                card.appendChild(head);
+
+                if (Array.isArray(entry.points) && entry.points.length > 0) {
+                    const ol = document.createElement("ol");
+                    ol.className = "briefing-points briefing-archive-points";
+                    renderPoints(ol, entry.points);
+                    card.appendChild(ol);
+                }
+
+                if (entry.myNote) {
+                    const note = createElement("p", "briefing-archive-note", `${entry.myNoteLabel || "내 한 줄 정리"}: ${entry.myNote}`);
+                    card.appendChild(note);
+                }
+                archiveListEl.appendChild(card);
+            });
+            archiveEl.hidden = false;
         }
     } catch (err) {
         console.warn("my-briefing.json 로딩 실패, 기본 문구 사용:", err);
