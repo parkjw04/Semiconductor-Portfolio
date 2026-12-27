@@ -1,0 +1,23 @@
+{
+  "updatedAt": "2026-12-28",
+  "headline": "HBM 수요 다변화(비엔비디아 ASIC↑)와 美 수출통제 강화",
+  "points": [
+    {
+      "category": "AI 반도체 · HBM",
+      "text": "옴디아 전망 기준 글로벌 HBM 수요 내 엔비디아 비중이 71%(2025) → 57%(2026) → 43%(2027)로 낮아질 전망. 구글·아마존·MS 자체 칩(ASIC) 수요가 급증하고 내년 HBM 가격은 50~90% 상승 전망.",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EVlNjYTdyMW94b0w3RlgzdHhmSVNIZjFjdkdUcEtXSnJKamFnZUNkV25wS0R0WWZZdlB3V0JMWXVjeksxRWFBZm5XOUdnVFZxWmhtYXRsdG1Jb1NtWWRKRkVaQ3Q4dkc4OXhmT2FSTQ?oc=5"
+    },
+    {
+      "category": "장비 · 공급망",
+      "text": "미 의회가 통과시킨 반도체 수출통제법 서명 예고. 칩 추적 의무와 동맹국 중국행 장비 규제 강화가 국내 메모리(우시·다롄)·장비사 공급망 변수로 부상.",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTGlsUHVXTTZQV1YxVk1HNVcySnhTdVZnV0RlN2NDUWtGNFpBV19QaUxEcG9Edk56dV9SbDJPbE1SZnBPSVNsUFNuRDdOckVmYVE?oc=5"
+    },
+    {
+      "category": "AI 반도체",
+      "text": "엔비디아 중국 출하 중단 틈을 타 인텔 '크레슨트 아일랜드' 칩이 중국 빅테크와 2027년 2분기 양산·구매 약정 논의 중(확정 주문 아님).",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zcm54SFFFX0ZiQ1pxelFYYXJQOFlxdU1nSFVFN1B1MGFlcHh2QUxrUzYzeDJTeE9OMTFuM3QxVVpqaVVLTGxrZW5PX1dubmF1bVAtOURvVHNUUUVCOThFbVZ4eFZOYUU?oc=5"
+    }
+  ],
+  "myNoteLabel": "내 한 줄 정리",
+  "myNote": "범용 HBM보다 고객별 맞춤형 베이스다이(Base Die)·하이브리드 본딩·CMP 평탄화 공정의 중요도가 더 커질 것. 패키징 학습 우선순위를 여기로 잡자."
+}

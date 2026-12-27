@@ -35,12 +35,18 @@
 
         <!-- 오늘의 AI 브리핑 -->
         <section class="news-briefing">
-            <h2>Today's AI Briefing</h2>
-
-            <p>
-                AI가 분석한 오늘의 반도체 산업 핵심 이슈를
-                이곳에서 확인할 수 있습니다.
+            <div class="briefing-header">
+                <h2>Today's Key Briefing</h2>
+                <span id="briefing-date" class="briefing-date"></span>
+            </div>
+            <p id="briefing-headline" class="briefing-headline">
+                오늘의 반도체 산업 핵심 이슈를 불러오는 중입니다.
             </p>
+            <ol id="briefing-points" class="briefing-points"></ol>
+            <div id="briefing-note" class="briefing-note" hidden>
+                <strong id="briefing-note-label">내 한 줄 정리</strong>
+                <p id="briefing-note-text"></p>
+            </div>
         </section>
 
 

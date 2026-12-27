@@ -547,3 +547,86 @@ body {
         font-size: 11px;
     }
 }
+
+/* 핵심 3줄 요약 + 내 한 줄 정리 */
+.briefing-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.briefing-date {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.briefing-headline {
+    color: #e2e8f0;
+    font-size: 17px;
+    font-weight: 600;
+    margin: 8px 0 18px;
+}
+
+.briefing-points {
+    margin: 0;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.briefing-point {
+    color: #cbd5e1;
+    line-height: 1.65;
+    font-size: 15px;
+}
+
+.briefing-tag {
+    display: inline-block;
+    margin-right: 8px;
+    padding: 2px 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #93c5fd;
+    background: rgba(59, 130, 246, 0.16);
+    border: 1px solid rgba(147, 197, 253, 0.35);
+    border-radius: 999px;
+    vertical-align: middle;
+}
+
+.briefing-source-link {
+    display: inline-block;
+    margin-left: 8px;
+    color: #60a5fa;
+    font-size: 13px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.briefing-source-link:hover {
+    text-decoration: underline;
+}
+
+.briefing-note {
+    margin-top: 20px;
+    padding: 16px 18px;
+    background: rgba(15, 23, 42, 0.55);
+    border-left: 3px solid #60a5fa;
+    border-radius: 8px;
+}
+
+.briefing-note strong {
+    display: block;
+    color: #93c5fd;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.briefing-note p {
+    margin: 0;
+    color: #f1f5f9;
+    font-size: 15px;
+    line-height: 1.65;
+}

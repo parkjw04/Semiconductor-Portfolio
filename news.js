@@ -155,12 +155,7 @@ async function loadNews() {
             ? data.articles
             : [];
 
-        const briefing = document.querySelector(".news-briefing p");
-
-        if (briefing) {
-            briefing.textContent =
-                data.dailyBriefing || "오늘의 브리핑이 없습니다.";
-        }
+        await loadMyBriefing(data.dailyBriefing);
 
         const generatedAt = document.getElementById("newsUpdated");
 
@@ -335,3 +330,67 @@ categoryButtons.forEach(button => {
 
 // 페이지 실행
 loadNews();
+
+
+// 핵심 3줄 요약 + 내 한 줄 정리 불러오기 (data/my-briefing.json)
+async function loadMyBriefing(fallbackText) {
+    const headlineEl = document.getElementById("briefing-headline");
+    const dateEl = document.getElementById("briefing-date");
+    const pointsEl = document.getElementById("briefing-points");
+    const noteBoxEl = document.getElementById("briefing-note");
+    const noteLabelEl = document.getElementById("briefing-note-label");
+    const noteTextEl = document.getElementById("briefing-note-text");
+
+    if (!headlineEl) return;
+
+    try {
+        const res = await fetch("./data/my-briefing.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("briefing fetch failed: " + res.status);
+        const briefing = await res.json();
+
+        if (dateEl && briefing.updatedAt) {
+            dateEl.textContent = briefing.updatedAt + " 기준";
+        }
+        headlineEl.textContent = briefing.headline || fallbackText || "오늘의 브리핑이 없습니다.";
+
+        if (pointsEl) {
+            pointsEl.replaceChildren();
+            const points = Array.isArray(briefing.points) ? briefing.points : [];
+            points.forEach(item => {
+                const li = document.createElement("li");
+                li.className = "briefing-point";
+
+                if (item.category) {
+                    const tag = createElement("span", "briefing-tag", item.category);
+                    li.appendChild(tag);
+                }
+
+                const text = createElement("span", "briefing-point-text", item.text || "");
+                li.appendChild(text);
+
+                if (item.url) {
+                    const link = document.createElement("a");
+                    link.className = "briefing-source-link";
+                    link.href = item.url;
+                    link.target = "_blank";
+                    link.rel = "noopener noreferrer";
+                    link.textContent = "원문 →";
+                    li.appendChild(link);
+                }
+
+                pointsEl.appendChild(li);
+            });
+        }
+
+        if (noteBoxEl && noteTextEl && briefing.myNote) {
+            if (noteLabelEl && briefing.myNoteLabel) {
+                noteLabelEl.textContent = briefing.myNoteLabel;
+            }
+            noteTextEl.textContent = briefing.myNote;
+            noteBoxEl.hidden = false;
+        }
+    } catch (err) {
+        console.warn("my-briefing.json 로딩 실패, 기본 문구 사용:", err);
+        headlineEl.textContent = fallbackText || "오늘의 브리핑이 없습니다.";
+    }
+}
