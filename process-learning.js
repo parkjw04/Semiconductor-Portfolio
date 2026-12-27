@@ -25,7 +25,7 @@ keyTech: "산화 온도 및 시간 제어, 산화막 두께 균일도 관리",
 equipmentDetails: [
   {
     name: "열산화로 (Thermal Oxidation Furnace)",
-    image: "oxidation-furnace.jpg",
+    image: "furnace.jpg",
     principle: "웨이퍼를 석영 튜브 내부에 배치하고 고온으로 가열합니다. 산소(O₂) 또는 수증기(H₂O)를 공급하면 실리콘 표면에서 화학 반응이 일어나 SiO₂ 산화막이 형성됩니다.",
     control: "공정 온도, 산화 시간, 산소 및 수증기 공급량, 온도 균일도"
   }

@@ -3,3 +3,10 @@ node_modules/
 .env
 .env.*
 !.env.example
+
+# Local backups & temporary files
+*.backup
+*.backup.*
+*.backup-*
+*.bak
+*.before-*
