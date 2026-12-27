@@ -1,0 +1,981 @@
+.learning-intro {
+    color: #64748b;
+    line-height: 1.8;
+}
+
+#learning-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 32px;
+    align-items: start;
+}
+
+.learning-card {
+    background: white;
+    border: 1px solid #e1e6ed;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.learning-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.learning-body {
+    padding: 24px;
+}
+
+.learning-number {
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.learning-body h3 {
+    color: #10243e;
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.learning-body p {
+    color: #475569;
+    line-height: 1.8;
+}
+
+.learning-body details {
+    margin-top: 20px;
+    border-top: 1px solid #e1e6ed;
+    padding-top: 15px;
+}
+
+.learning-body summary {
+    cursor: pointer;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+.learning-body h4 {
+    color: #10243e;
+    margin: 22px 0 8px;
+}
+
+.learning-flow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.learning-flow span {
+    background: #eaf2ff;
+    color: #1e40af;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    #learning-list {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-card img {
+        height: 180px;
+    }
+}
+.oxidation-diagram {
+  margin: 16px 0;
+  padding: 16px;
+  border: 1px solid #d7dfe8;
+  border-radius: 12px;
+  background: #f5f8fc;
+  color: #243247;
+}
+
+.oxidation-diagram figcaption {
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.oxidation-stages {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.oxidation-stage {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+
+.oxidation-stage span {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.oxidation-si,
+.oxidation-oxide {
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.oxidation-si {
+  height: 56px;
+  background: #9aacc2;
+  color: #172536;
+  border-radius: 0 0 4px 4px;
+}
+
+.oxidation-oxide {
+  height: 24px;
+  background: #a9ddf5;
+  color: #16445c;
+  border-radius: 4px 4px 0 0;
+}
+
+.oxidation-arrow {
+  padding-bottom: 16px;
+  font-size: 24px;
+}
+
+.oxidation-diagram p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+.photo-diagram {
+  margin: 16px 0;
+  padding: 16px;
+  background: #f5f8fc;
+  color: #243247;
+  border: 1px solid #d7dfe8;
+  border-radius: 12px;
+}
+
+.photo-diagram figcaption {
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.photo-stages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.photo-stage {
+  text-align: center;
+  font-size: 13px;
+}
+
+.photo-space {
+  height: 48px;
+  position: relative;
+}
+
+.photo-mask {
+  position: absolute;
+  top: 8px;
+  width: 100%;
+  height: 7px;
+  background: linear-gradient(to right,
+    #475569 0 30%, transparent 30% 70%, #475569 70% 100%);
+}
+
+.photo-light {
+  position: absolute;
+  top: 12px;
+  left: 35%;
+  width: 30%;
+  color: #b77900;
+  font-size: 26px;
+}
+
+.photo-pr {
+  height: 28px;
+  background: #b6a1e8;
+  color: #302052;
+}
+
+.photo-pr.exposed {
+  background: linear-gradient(to right,
+    #b6a1e8 0 30%, #f4d17b 30% 70%, #b6a1e8 70% 100%);
+}
+
+.photo-pr.patterned {
+  background: linear-gradient(to right,
+    #b6a1e8 0 30%, transparent 30% 70%, #b6a1e8 70% 100%);
+}
+
+.photo-si {
+  height: 36px;
+  display: grid;
+  place-items: center;
+  background: #9aacc2;
+  color: #172536;
+}
+
+.photo-diagram p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+.etch-stages {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.etch-stages .photo-stage strong {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.etch-film {
+  height: 24px;
+  background: #a9ddf5;
+}
+
+.etch-film.etched {
+  background: linear-gradient(to right,
+    #a9ddf5 0 30%,
+    transparent 30% 70%,
+    #a9ddf5 70% 100%);
+}
+.deposition-diagram {
+  margin: 16px 0;
+  padding: 16px;
+  background: #f5f8fc;
+  color: #243247;
+  border: 1px solid #d7dfe8;
+  border-radius: 12px;
+}
+
+.deposition-diagram figcaption {
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.deposition-stages {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.deposition-stage {
+  flex: 1;
+  text-align: center;
+  font-size: 13px;
+}
+
+.deposition-space {
+  height: 28px;
+}
+
+.deposition-film {
+  height: 28px;
+  display: grid;
+  place-items: center;
+  background: #a9ddf5;
+  color: #16445c;
+  font-weight: 700;
+}
+
+.deposition-si {
+  height: 55px;
+  display: grid;
+  place-items: center;
+  background: #9aacc2;
+  color: #172536;
+}
+
+.deposition-arrow {
+  padding-bottom: 14px;
+  font-size: 24px;
+}
+
+.implant-stage {
+  max-width: 360px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.implant-arrows {
+  color: #b77900;
+  font-size: 25px;
+  letter-spacing: 5px;
+  margin-bottom: 5px;
+}
+
+.implant-si {
+  position: relative;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  background: #9aacc2;
+  color: #172536;
+}
+
+.implant-ion {
+  position: absolute;
+  top: 20px;
+  color: #8b3db5;
+  font-size: 17px;
+}
+
+.implant-ion:nth-child(1) { left: 20%; }
+.implant-ion:nth-child(2) { left: 38%; top: 45px; }
+.implant-ion:nth-child(3) { left: 58%; }
+.implant-ion:nth-child(4) { left: 76%; top: 45px; }
+
+.deposition-diagram p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+.metal-diagram {
+  margin: 16px 0;
+  padding: 16px;
+  background: #f5f8fc;
+  color: #243247;
+  border: 1px solid #d7dfe8;
+  border-radius: 12px;
+}
+
+.metal-diagram figcaption {
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.metal-stages {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.metal-stage {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+  font-size: 12px;
+}
+
+.metal-stage strong {
+  display: block;
+  min-height: 36px;
+}
+
+.metal-insulator {
+  height: 70px;
+  position: relative;
+  background: #b6a1e8;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.metal-base {
+  height: 30px;
+  display: grid;
+  place-items: center;
+  background: #9aacc2;
+}
+
+.metal-arrow {
+  padding-bottom: 10px;
+  font-size: 20px;
+}
+
+.metal-groove {
+  width: 42%;
+  height: 35px;
+  background: #f5f8fc;
+}
+
+.metal-insulator.filled {
+  background: #b6a1e8;
+}
+
+.metal-copper {
+  width: 42%;
+  height: 35px;
+  background: #c77b45;
+}
+
+.metal-diagram p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+.eds-diagram {
+  margin: 16px 0;
+  padding: 16px;
+  background: #f5f8fc;
+  color: #243247;
+  border: 1px solid #d7dfe8;
+  border-radius: 12px;
+}
+
+.eds-diagram figcaption {
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.eds-probe {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.eds-needle {
+  font-size: 30px;
+  color: #64748b;
+}
+
+.eds-wafer {
+  width: min(100%, 240px);
+  aspect-ratio: 1;
+  padding: 22px;
+  border-radius: 50%;
+  background: #dce5ef;
+  border: 2px solid #8799ad;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+
+.eds-die {
+  border-radius: 4px;
+  border: 1px solid #fff;
+}
+
+.eds-die.good {
+  background: #69b98a;
+}
+
+.eds-die.bad {
+  background: #df7777;
+}
+
+.eds-label {
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+.eds-legend {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin: 14px 0;
+  font-size: 13px;
+}
+
+.eds-legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.eds-good,
+.eds-bad {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+}
+
+.eds-good {
+  background: #69b98a;
+}
+
+.eds-bad {
+  background: #df7777;
+}
+
+.eds-diagram p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+.package-diagram {
+  margin: 16px 0;
+  padding: 16px;
+  background: #f5f8fc;
+  color: #243247;
+  border: 1px solid #d7dfe8;
+  border-radius: 12px;
+}
+
+.package-diagram figcaption {
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.package-structure {
+  width: min(100%, 300px);
+  margin: 35px auto 20px;
+  position: relative;
+  text-align: center;
+}
+
+.package-die {
+  width: 42%;
+  height: 55px;
+  margin: auto;
+  display: grid;
+  place-items: center;
+  background: #687b99;
+  color: white;
+  font-size: 12px;
+  position: relative;
+  z-index: 2;
+}
+
+.package-wire {
+  width: 65%;
+  height: 30px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  border-top: 3px solid #c77b45;
+  border-radius: 50% 50% 0 0;
+}
+
+.package-wire span {
+  width: 3px;
+  height: 30px;
+  background: #c77b45;
+}
+
+.package-substrate {
+  height: 25px;
+  display: grid;
+  place-items: center;
+  background: #b6a1e8;
+  color: #302052;
+  font-size: 12px;
+}
+
+.package-balls {
+  display: flex;
+  justify-content: space-around;
+  padding: 7px 15px 0;
+}
+
+.package-balls i {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #c77b45;
+}
+
+.package-legend {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  font-size: 12px;
+  margin-top: 18px;
+}
+
+.package-diagram p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+.learning-card details h4 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.learning-card details .learning-flow span {
+  display: inline-block;
+  padding: 8px 12px;
+  margin: 3px;
+  border-radius: 8px;
+  background: #edf2f8;
+  color: #34465c;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.learning-card details .learning-flow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.learning-card details .learning-flow span {
+  padding: 9px 12px;
+  background: #edf2f8;
+  color: #34465c;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.learning-terms {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.learning-term {
+  padding: 13px;
+  background: #f5f8fc;
+  border: 1px solid #dce5ef;
+  border-radius: 10px;
+}
+
+.learning-term strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #344f70;
+  font-size: 14px;
+}
+
+.learning-term p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .learning-terms {
+    grid-template-columns: 1fr;
+  }
+}
+/* 대표 장비 사진 */
+.equipment-image {
+  width: 100%;
+  max-width: 520px;
+  margin: 18px 0 24px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #f3f5f7;
+}
+/* 장비 구조 및 작동 원리 */
+.equipment-detail {
+  margin: 24px 0 32px;
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.equipment-detail h4 {
+  margin: 0 0 20px;
+  color: #24364b;
+}
+
+.equipment-detail h5 {
+  margin: 22px 0 12px;
+  color: #334155;
+  font-size: 15px;
+}
+
+.equipment-detail > p {
+  color: #52677d;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.equipment-component-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.equipment-component {
+  padding: 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: #ffffff;
+}
+
+.equipment-component strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #24364b;
+  font-size: 14px;
+}
+
+.equipment-component p {
+  margin: 0;
+  color: #52677d;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.equipment-operation-flow {
+  padding: 16px;
+  border-radius: 9px;
+  background: #eaf1f7;
+  color: #24364b;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.8;
+}
+
+@media (max-width: 640px) {
+  .equipment-component-list {
+    grid-template-columns: 1fr;
+  }
+
+  .equipment-detail {
+    padding: 16px;
+  }
+}
+/* 장비 구성 요소 개념 구조도 */
+.equipment-structure-diagram {
+  margin: 20px 0 26px;
+  padding: 20px;
+  border: 1px solid #dce5ee;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.equipment-structure-core {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 90px;
+  padding: 16px;
+  border: 2px solid #8ba7c2;
+  border-radius: 10px;
+  background: #edf4fa;
+  text-align: center;
+}
+
+.equipment-structure-core span {
+  color: #71869b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.equipment-structure-core strong {
+  color: #24364b;
+  font-size: 16px;
+}
+
+.equipment-structure-parts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.equipment-structure-part {
+  position: relative;
+  padding: 16px;
+  border: 1px solid #dce5ee;
+  border-radius: 9px;
+  background: #f8fafc;
+}
+
+.equipment-part-number {
+  display: inline-block;
+  margin-bottom: 9px;
+  color: #8299af;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.equipment-structure-part strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #24364b;
+  font-size: 14px;
+}
+
+.equipment-structure-part p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.equipment-diagram-caption {
+  margin: 16px 0 0;
+  color: #8794a3;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+@media (max-width: 640px) {
+  .equipment-structure-parts {
+    grid-template-columns: 1fr;
+  }
+
+  .equipment-structure-diagram {
+    padding: 14px;
+  }
+}
+/* 개별 장비 단면도 */
+.equipment-cutaway {
+  margin: 22px 0;
+  padding: 20px;
+  border: 1px solid #dce5ee;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.equipment-cutaway h5 {
+  margin: 0 0 15px;
+  color: #24364b;
+  font-size: 16px;
+}
+
+.equipment-cutaway svg {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.equipment-cutaway .equipment-diagram-caption {
+  margin-top: 15px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.equipment-image img {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  padding: 10px;
+}
+/* 공정 원리 개념도 */
+.principle-diagram {
+  margin: 24px 0;
+  padding: 20px;
+  border: 1px solid #dce3eb;
+  border-radius: 14px;
+  background: #f8fafc;
+}
+
+.principle-diagram h4 {
+  margin-bottom: 16px;
+}
+
+.principle-diagram svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+/* 핵심 공정 변수 분석 표 */
+.variable-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 18px 0 28px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.variable-table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  background: #ffffff;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.variable-table th {
+  padding: 14px 12px;
+  background: #edf3f8;
+  color: #24364b;
+  font-weight: 700;
+  text-align: left;
+  border-bottom: 1px solid #d8e1eb;
+}
+
+.variable-table td {
+  padding: 13px 12px;
+  color: #475569;
+  border-bottom: 1px solid #e8edf2;
+  vertical-align: top;
+}
+
+.variable-table tr:last-child td {
+  border-bottom: none;
+}
+
+.variable-table td:first-child {
+  width: 19%;
+  color: #24364b;
+  font-weight: 600;
+}
+
+.variable-table td:nth-child(2) {
+  width: 25%;
+  color: #52677d;
+}
+
+.variable-table th:last-child,
+.variable-table td:last-child {
+  width: 56%;
+}
+
+.variable-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+@media (max-width: 640px) {
+  .variable-table {
+    font-size: 13px;
+  }
+
+  .variable-table th,
+  .variable-table td {
+    padding: 10px;
+  }
+}
+/* 공정별 주요 불량 원인 및 분석 */
+.defect-analysis-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 18px 0 28px;
+}
+
+.defect-analysis-item {
+  padding: 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.defect-analysis-item h5 {
+  margin: 0 0 14px;
+  color: #24364b;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.defect-analysis-item p {
+  margin: 5px 0;
+  color: #52677d;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.defect-analysis-item p strong {
+  color: #334155;
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .defect-analysis-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+.diagram-caption {
+  margin-top: 14px;
+  color: #536273;
+  font-size: 14px;
+  line-height: 1.7;
+}
