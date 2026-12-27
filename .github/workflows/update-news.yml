@@ -2,8 +2,8 @@
 
 on:
   schedule:
-    - cron: "0 0 * * *"
-    - cron: "0 12 * * *"
+    - cron: "13 0 * * *"
+    - cron: "13 12 * * *"
 
   workflow_dispatch:
 
