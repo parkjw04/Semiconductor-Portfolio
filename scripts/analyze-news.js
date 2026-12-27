@@ -712,7 +712,7 @@ async function analyzeNews() {
             );
         }
 
-        if (failed || remaining > 0) {
+        if (failed) {
             process.exitCode = 1;
         } else {
             console.log(
