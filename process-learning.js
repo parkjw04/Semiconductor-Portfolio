@@ -1215,10 +1215,10 @@ const topicDeepDive = {
       <svg viewBox="0 0 680 300" role="img" aria-label="ArF·KrF와 EUV의 광자 밀도 차이와 LWR에 의한 브릿지·단선 원리 개념도">
         <!-- 좌측 패널: 광자 밀도 비교 -->
         <rect x="10" y="10" width="320" height="280" rx="12" fill="#f8fafc" stroke="#dce5ee" stroke-width="1.5"/>
-        <text x="24" y="34" font-size="13.5" font-weight="bold" fill="#1e293b">① 광자 밀도 비교 · Shot Noise</text>
+        <text x="24" y="34" font-size="15" font-weight="bold" fill="#1e293b">① 광자 밀도 비교 · Shot Noise</text>
 
-        <text x="24" y="62" font-size="12" font-weight="bold" fill="#334155">ArF / KrF  (&lt; 10 eV)</text>
-        <text x="316" y="62" font-size="10.5" fill="#64748b" text-anchor="end">광자 밀도 높음</text>
+        <text x="24" y="62" font-size="13.5" font-weight="bold" fill="#334155">ArF / KrF  (&lt; 10 eV)</text>
+        <text x="316" y="62" font-size="11.5" fill="#64748b" text-anchor="end">광자 밀도 높음</text>
         <rect x="24" y="70" width="292" height="44" rx="6" fill="#fff9e8" stroke="#f0d27b" stroke-width="1"/>
         <g fill="#f59e0b">
           <circle cx="34" cy="81" r="2.6"/><circle cx="53" cy="81" r="2.6"/><circle cx="72" cy="81" r="2.6"/><circle cx="91" cy="81" r="2.6"/><circle cx="110" cy="81" r="2.6"/><circle cx="129" cy="81" r="2.6"/><circle cx="148" cy="81" r="2.6"/><circle cx="167" cy="81" r="2.6"/><circle cx="186" cy="81" r="2.6"/><circle cx="205" cy="81" r="2.6"/><circle cx="224" cy="81" r="2.6"/><circle cx="243" cy="81" r="2.6"/><circle cx="262" cy="81" r="2.6"/><circle cx="281" cy="81" r="2.6"/><circle cx="300" cy="81" r="2.6"/>
@@ -1226,10 +1226,10 @@ const topicDeepDive = {
           <circle cx="37" cy="103" r="2.6"/><circle cx="56" cy="103" r="2.6"/><circle cx="75" cy="103" r="2.6"/><circle cx="94" cy="103" r="2.6"/><circle cx="113" cy="103" r="2.6"/><circle cx="132" cy="103" r="2.6"/><circle cx="151" cy="103" r="2.6"/><circle cx="170" cy="103" r="2.6"/><circle cx="189" cy="103" r="2.6"/><circle cx="208" cy="103" r="2.6"/><circle cx="227" cy="103" r="2.6"/><circle cx="246" cy="103" r="2.6"/><circle cx="265" cy="103" r="2.6"/><circle cx="284" cy="103" r="2.6"/><circle cx="303" cy="103" r="2.6"/>
         </g>
         <rect x="24" y="120" width="292" height="14" rx="3" fill="#b6a1e8" stroke="#7c5fd3" stroke-width="1.2"/>
-        <text x="170" y="152" font-size="10.5" fill="#475569" text-anchor="middle">많은 광자가 균일하게 도달 → 선폭 산포 ↓</text>
+        <text x="170" y="152" font-size="11.5" fill="#475569" text-anchor="middle">많은 광자가 균일하게 도달 → 선폭 산포 ↓</text>
 
-        <text x="24" y="188" font-size="12" font-weight="bold" fill="#334155">EUV  (13.5 nm, 92 eV)</text>
-        <text x="316" y="188" font-size="10.5" font-weight="bold" fill="#b45309" text-anchor="end">광자 14×↓ (1/14)</text>
+        <text x="24" y="188" font-size="13.5" font-weight="bold" fill="#334155">EUV  (13.5 nm, 92 eV)</text>
+        <text x="316" y="188" font-size="11.5" font-weight="bold" fill="#b45309" text-anchor="end">광자 14×↓ (1/14)</text>
         <rect x="24" y="196" width="292" height="32" rx="6" fill="#fff9e8" stroke="#f0d27b" stroke-width="1"/>
         <g fill="#f59e0b">
           <circle cx="64" cy="208" r="3.8"/>
@@ -1237,38 +1237,38 @@ const topicDeepDive = {
           <circle cx="262" cy="206" r="3.8"/>
         </g>
         <rect x="24" y="234" width="292" height="14" rx="3" fill="#b6a1e8" stroke="#7c5fd3" stroke-width="1.2"/>
-        <text x="170" y="266" font-size="10.5" fill="#b45309" text-anchor="middle">도달 위치·개수의 편차 → Shot Noise → LWR ↑</text>
+        <text x="170" y="266" font-size="11.5" fill="#b45309" text-anchor="middle">도달 위치·개수의 편차 → Shot Noise → LWR ↑</text>
 
         <!-- 우측 패널: LWR / 브릿지·단선 -->
         <rect x="350" y="10" width="320" height="280" rx="12" fill="#f8fafc" stroke="#dce5ee" stroke-width="1.5"/>
-        <text x="364" y="34" font-size="13.5" font-weight="bold" fill="#1e293b">② LWR · 브릿지 / 단선(Break)</text>
+        <text x="364" y="34" font-size="15" font-weight="bold" fill="#1e293b">② LWR · 브릿지 / 단선(Break)</text>
 
-        <text x="364" y="58" font-size="11.5" font-weight="bold" fill="#334155">Ideal · 균일한 선폭</text>
-        <text x="654" y="58" font-size="9.5" fill="#64748b" text-anchor="end">깨끗한 에지 · 일정한 CD</text>
+        <text x="364" y="58" font-size="13" font-weight="bold" fill="#334155">Ideal · 균일한 선폭</text>
+        <text x="654" y="58" font-size="11" fill="#64748b" text-anchor="end">깨끗한 에지 · 일정한 CD</text>
         <rect x="364" y="106" width="292" height="9" fill="#9aacc2"/>
         <rect x="432" y="66" width="50" height="40" fill="#b6a1e8" stroke="#7c5fd3" stroke-width="1.5"/>
         <rect x="528" y="66" width="50" height="40" fill="#b6a1e8" stroke="#7c5fd3" stroke-width="1.5"/>
-        <text x="457" y="90" font-size="9.5" fill="#2e1a5e" text-anchor="middle">PR</text>
-        <text x="553" y="90" font-size="9.5" fill="#2e1a5e" text-anchor="middle">PR</text>
+        <text x="457" y="91" font-size="11" fill="#2e1a5e" text-anchor="middle">PR</text>
+        <text x="553" y="91" font-size="11" fill="#2e1a5e" text-anchor="middle">PR</text>
 
-        <text x="364" y="145" font-size="11.5" font-weight="bold" fill="#b45309">LWR · 거친 에지</text>
+        <text x="364" y="145" font-size="13" font-weight="bold" fill="#b45309">LWR · 거친 에지</text>
         <rect x="364" y="214" width="292" height="9" fill="#9aacc2"/>
         <path d="M432 154 L424 164 L430 174 L422 184 L428 194 L420 204 L426 214 L478 214 L486 204 L476 194 L494 184 L484 174 L490 164 L482 154 Z" fill="#b6a1e8" stroke="#7c5fd3" stroke-width="1.5" stroke-linejoin="round"/>
         <path d="M528 154 L540 164 L518 174 L544 184 L520 194 L546 204 L522 214 L574 214 L584 204 L566 194 L582 184 L570 174 L576 164 L570 154 Z" fill="#b6a1e8" stroke="#7c5fd3" stroke-width="1.5" stroke-linejoin="round"/>
         <!-- 브릿지: 인접 선 연결 -->
         <rect x="480" y="164" width="62" height="12" rx="5" fill="#c9b6f0" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="4 2"/>
-        <text x="508" y="151" font-size="10" font-weight="bold" fill="#b91c1c" text-anchor="middle">브릿지</text>
+        <text x="508" y="151" font-size="11.5" font-weight="bold" fill="#b91c1c" text-anchor="middle">브릿지</text>
         <path d="M508 154 V162" stroke="#b91c1c" stroke-width="1.2"/>
         <!-- 단선: 패턴 일부 끊김 -->
         <rect x="408" y="195" width="90" height="11" fill="#f8fafc"/>
-        <text x="366" y="200" font-size="10.5" font-weight="bold" fill="#b91c1c">단선</text>
-        <text x="366" y="211" font-size="8.5" fill="#b91c1c">(Break)</text>
+        <text x="366" y="200" font-size="11.5" font-weight="bold" fill="#b91c1c">단선</text>
+        <text x="366" y="212" font-size="10" fill="#b91c1c">(Break)</text>
         <path d="M392 200 H410" stroke="#b91c1c" stroke-width="1.2"/>
         <path d="M414 200 L406 196 L406 204 Z" fill="#b91c1c"/>
 
         <rect x="364" y="232" width="292" height="50" rx="8" fill="#eef4fb" stroke="#d3e0ee" stroke-width="1"/>
-        <text x="510" y="254" font-size="13" font-weight="bold" fill="#1e3a8a" text-anchor="middle">LWR ∝ k₄ / (NILS × Dose)</text>
-        <text x="510" y="273" font-size="11.5" fill="#334155" text-anchor="middle">CD = k₁ · λ / NA  (Rayleigh 한계)</text>
+        <text x="510" y="254" font-size="14.5" font-weight="bold" fill="#1e3a8a" text-anchor="middle">LWR ∝ k₄ / (NILS × Dose)</text>
+        <text x="510" y="273" font-size="12.5" fill="#334155" text-anchor="middle">CD = k₁ · λ / NA  (Rayleigh 한계)</text>
       </svg>
     `,
     tradeoff: "Dose를 높이면 photon shot noise(PSN)와 LWR은 줄어들지만, 노광 시간이 길어져 처리량(Throughput)이 떨어지고 EUV 전력·장비 비용이 상승한다. 또한 목표 CD와 패턴 마진이 흔들릴 수 있어 Dose·NILS·PR 소재를 함께 최적화해야 한다.",
