@@ -979,3 +979,165 @@
   font-size: 14px;
   line-height: 1.7;
 }
+/* 공정 심화 (Engineering Deep Dive) */
+.deep-dive-card {
+  margin: 26px 0 10px;
+  padding: 22px;
+  border: 1px solid #dce5ee;
+  border-left: 4px solid #2563eb;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.deep-dive-kicker {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #2563eb;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.deep-dive-card h4.deep-dive-title {
+  margin: 0 0 14px;
+  color: #10243e;
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+.deep-dive-svg {
+  margin: 0 0 18px;
+  padding: 12px;
+  border: 1px solid #dce5ee;
+  border-radius: 10px;
+  background: #f8fafc;
+  overflow: hidden;
+}
+
+.deep-dive-svg svg {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.deep-dive-tradeoff {
+  margin: 0 0 14px;
+  padding: 14px 16px;
+  border: 1px solid #f0d9a8;
+  border-radius: 10px;
+  background: #fff8e8;
+}
+
+.deep-dive-tradeoff strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #92400e;
+  font-size: 12.5px;
+}
+
+.deep-dive-tradeoff p {
+  margin: 0;
+  color: #5b4a2e;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.deep-dive-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0 0 14px;
+}
+
+.deep-dive-metric {
+  padding: 12px 14px;
+  border: 1px solid #dce5ee;
+  border-radius: 9px;
+  background: #f5f8fc;
+}
+
+.deep-dive-metric span {
+  display: block;
+  margin-bottom: 6px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.deep-dive-metric strong {
+  display: block;
+  color: #1e40af;
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.deep-dive-paper {
+  padding: 14px 16px;
+  border: 1px solid #dce5ee;
+  border-radius: 10px;
+  background: #f8fafc;
+}
+
+.deep-dive-paper p {
+  margin: 0;
+}
+
+.deep-dive-paper .deep-dive-paper-note {
+  margin-bottom: 10px;
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.deep-dive-paper .deep-dive-paper-title {
+  color: #10243e;
+  font-size: 13px;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.deep-dive-paper .deep-dive-paper-meta {
+  margin: 4px 0 10px;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.deep-dive-paper-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.deep-dive-paper-links a {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 7px;
+  background: #eaf2ff;
+  color: #1e40af;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.deep-dive-paper-links a:hover {
+  background: #dbeafe;
+}
+
+@media (max-width: 600px) {
+  .deep-dive-card {
+    padding: 16px;
+  }
+
+  .deep-dive-svg {
+    padding: 8px;
+  }
+
+  .deep-dive-metrics {
+    grid-template-columns: 1fr;
+  }
+}
