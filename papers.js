@@ -87,11 +87,11 @@ function renderPaperCards() {
 
     return `
       <article class="paper-card" id="paper-${slug}" data-slug="${slug}" data-process="${key}">
-        <header class="paper-card-header">
+        <div class="paper-card-header">
           <span class="paper-badge">${meta.badge}</span>
           <span class="paper-process-name">${meta.short}</span>
           <h2 class="paper-subtitle">${dive.subtitle}</h2>
-        </header>
+        </div>
         <div class="paper-figure">
           ${dive.svg}
         </div>
@@ -106,14 +106,14 @@ function renderPaperCards() {
           <strong>논문 핵심 요약</strong>
           <p>${dive.paperNote}</p>
         </div>
-        <footer class="paper-source">
+        <div class="paper-source">
           <p class="paper-source-kicker">출처 &amp; 원문 보기</p>
           <p class="paper-title">${dive.paper.title}</p>
           <p class="paper-meta">${dive.paper.meta}</p>
           <div class="paper-links">
             ${links}
           </div>
-        </footer>
+        </div>
       </article>
     `;
   }).join("");
