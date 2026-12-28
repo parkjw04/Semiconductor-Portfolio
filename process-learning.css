@@ -980,164 +980,107 @@
   line-height: 1.7;
 }
 /* 공정 심화 (Engineering Deep Dive) */
-.deep-dive-card {
-  margin: 26px 0 10px;
-  padding: 22px;
-  border: 1px solid #dce5ee;
-  border-left: 4px solid #2563eb;
-  border-radius: 12px;
-  background: #ffffff;
-}
 
-.deep-dive-kicker {
-  display: inline-block;
-  margin-bottom: 8px;
-  color: #2563eb;
-  font-size: 10.5px;
-  font-weight: 700;
-  letter-spacing: 1.2px;
-}
-
-.deep-dive-card h4.deep-dive-title {
-  margin: 0 0 14px;
-  color: #10243e;
-  font-size: 17px;
-  line-height: 1.45;
-}
-
-.deep-dive-svg {
-  margin: 0 0 18px;
-  padding: 12px;
-  border: 1px solid #dce5ee;
-  border-radius: 10px;
-  background: #f8fafc;
-  overflow: hidden;
-}
-
-.deep-dive-svg svg {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-}
-
-.deep-dive-tradeoff {
-  margin: 0 0 14px;
-  padding: 14px 16px;
-  border: 1px solid #f0d9a8;
-  border-radius: 10px;
-  background: #fff8e8;
-}
-
-.deep-dive-tradeoff strong {
-  display: block;
-  margin-bottom: 6px;
-  color: #92400e;
-  font-size: 12.5px;
-}
-
-.deep-dive-tradeoff p {
-  margin: 0;
-  color: #5b4a2e;
-  font-size: 13px;
-  line-height: 1.7;
-}
-
-.deep-dive-metrics {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
-  margin: 0 0 14px;
-}
-
-.deep-dive-metric {
-  padding: 12px 14px;
-  border: 1px solid #dce5ee;
+.paper-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 14px 0 2px;
+  padding: 8px 13px;
+  border: 1px solid #cfe0ff;
   border-radius: 9px;
+  background: #f2f7ff;
+  color: #1e40af;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+  transition: background 0.15s, border-color 0.15s, transform 0.15s;
+}
+
+.paper-cta:hover {
+  background: #e3efff;
+  border-color: #93c5fd;
+  transform: translateY(-1px);
+}
+
+.paper-cta:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.paper-cta-icon,
+.paper-cta-arrow {
+  font-size: 14px;
+}
+
+.learning-tabs {
+  margin-top: 8px;
+}
+
+.learning-tablist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-width: 100%;
+  padding: 4px;
+  border: 1px solid #dce5ee;
+  border-radius: 10px;
   background: #f5f8fc;
 }
 
-.deep-dive-metric span {
-  display: block;
-  margin-bottom: 6px;
-  color: #64748b;
-  font-size: 12px;
-  line-height: 1.4;
-}
-
-.deep-dive-metric strong {
-  display: block;
-  color: #1e40af;
-  font-size: 18px;
-  line-height: 1.3;
-}
-
-.deep-dive-paper {
-  padding: 14px 16px;
-  border: 1px solid #dce5ee;
-  border-radius: 10px;
-  background: #f8fafc;
-}
-
-.deep-dive-paper p {
-  margin: 0;
-}
-
-.deep-dive-paper .deep-dive-paper-note {
-  margin-bottom: 10px;
+.learning-tab {
+  flex: 0 0 auto;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
   color: #475569;
-  font-size: 13px;
-  line-height: 1.7;
-}
-
-.deep-dive-paper .deep-dive-paper-title {
-  color: #10243e;
+  padding: 8px 14px;
   font-size: 13px;
   font-weight: 700;
-  font-style: italic;
-  line-height: 1.5;
+  font-family: inherit;
+  line-height: 1.2;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s;
 }
 
-.deep-dive-paper .deep-dive-paper-meta {
-  margin: 4px 0 10px;
-  color: #64748b;
-  font-size: 12px;
-  line-height: 1.5;
+.learning-tab:hover {
+  color: #2563eb;
 }
 
-.deep-dive-paper-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+.learning-tab:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
 }
 
-.deep-dive-paper-links a {
-  display: inline-block;
-  padding: 6px 11px;
-  border-radius: 7px;
-  background: #eaf2ff;
+.learning-tab.is-active {
+  background: #ffffff;
   color: #1e40af;
-  font-size: 12px;
-  font-weight: 600;
-  line-height: 1.4;
-  text-decoration: none;
-  word-break: break-all;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.12);
 }
 
-.deep-dive-paper-links a:hover {
-  background: #dbeafe;
+.learning-tabpanel {
+  padding-top: 4px;
+}
+
+.learning-tabpanel[hidden] {
+  display: none;
+}
+
+.learning-tabpanel > h4:first-child {
+  margin-top: 16px;
 }
 
 @media (max-width: 600px) {
-  .deep-dive-card {
-    padding: 16px;
+  .learning-tablist {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
   }
 
-  .deep-dive-svg {
-    padding: 8px;
-  }
-
-  .deep-dive-metrics {
-    grid-template-columns: 1fr;
+  .learning-tab {
+    padding: 8px 12px;
+    font-size: 12.5px;
   }
 }

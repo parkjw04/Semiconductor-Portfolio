@@ -1207,93 +1207,23 @@ const topicDefects = {
   ]
 };
 
-
-const topicDeepDive = {
-  "Photolithography": {
-    subtitle: "Rayleigh 한계 & EUV 확률론적 효과 (Stochastic Effect)",
-    svg: `
-      <svg viewBox="0 0 680 300" role="img" aria-label="ArF·KrF와 EUV의 광자 밀도 차이와 LWR에 의한 브릿지·단선 원리 개념도">
-        <!-- 좌측 패널: 광자 밀도 비교 -->
-        <rect x="10" y="10" width="320" height="280" rx="12" fill="#f8fafc" stroke="#dce5ee" stroke-width="1.5"/>
-        <text x="24" y="34" font-size="15" font-weight="bold" fill="#1e293b">① 광자 밀도 비교 · Shot Noise</text>
-
-        <text x="24" y="62" font-size="13.5" font-weight="bold" fill="#334155">ArF / KrF  (&lt; 10 eV)</text>
-        <text x="316" y="62" font-size="11.5" fill="#64748b" text-anchor="end">광자 밀도 높음</text>
-        <rect x="24" y="70" width="292" height="44" rx="6" fill="#fff9e8" stroke="#f0d27b" stroke-width="1"/>
-        <g fill="#f59e0b">
-          <circle cx="34" cy="81" r="2.6"/><circle cx="53" cy="81" r="2.6"/><circle cx="72" cy="81" r="2.6"/><circle cx="91" cy="81" r="2.6"/><circle cx="110" cy="81" r="2.6"/><circle cx="129" cy="81" r="2.6"/><circle cx="148" cy="81" r="2.6"/><circle cx="167" cy="81" r="2.6"/><circle cx="186" cy="81" r="2.6"/><circle cx="205" cy="81" r="2.6"/><circle cx="224" cy="81" r="2.6"/><circle cx="243" cy="81" r="2.6"/><circle cx="262" cy="81" r="2.6"/><circle cx="281" cy="81" r="2.6"/><circle cx="300" cy="81" r="2.6"/>
-          <circle cx="40" cy="92" r="2.6"/><circle cx="59" cy="92" r="2.6"/><circle cx="78" cy="92" r="2.6"/><circle cx="97" cy="92" r="2.6"/><circle cx="116" cy="92" r="2.6"/><circle cx="135" cy="92" r="2.6"/><circle cx="154" cy="92" r="2.6"/><circle cx="173" cy="92" r="2.6"/><circle cx="192" cy="92" r="2.6"/><circle cx="211" cy="92" r="2.6"/><circle cx="230" cy="92" r="2.6"/><circle cx="249" cy="92" r="2.6"/><circle cx="268" cy="92" r="2.6"/><circle cx="287" cy="92" r="2.6"/><circle cx="306" cy="92" r="2.6"/>
-          <circle cx="37" cy="103" r="2.6"/><circle cx="56" cy="103" r="2.6"/><circle cx="75" cy="103" r="2.6"/><circle cx="94" cy="103" r="2.6"/><circle cx="113" cy="103" r="2.6"/><circle cx="132" cy="103" r="2.6"/><circle cx="151" cy="103" r="2.6"/><circle cx="170" cy="103" r="2.6"/><circle cx="189" cy="103" r="2.6"/><circle cx="208" cy="103" r="2.6"/><circle cx="227" cy="103" r="2.6"/><circle cx="246" cy="103" r="2.6"/><circle cx="265" cy="103" r="2.6"/><circle cx="284" cy="103" r="2.6"/><circle cx="303" cy="103" r="2.6"/>
-        </g>
-        <rect x="24" y="120" width="292" height="14" rx="3" fill="#b6a1e8" stroke="#7c5fd3" stroke-width="1.2"/>
-        <text x="170" y="152" font-size="11.5" fill="#475569" text-anchor="middle">많은 광자가 균일하게 도달 → 선폭 산포 ↓</text>
-
-        <text x="24" y="188" font-size="13.5" font-weight="bold" fill="#334155">EUV  (13.5 nm, 92 eV)</text>
-        <text x="316" y="188" font-size="11.5" font-weight="bold" fill="#b45309" text-anchor="end">광자 14×↓ (1/14)</text>
-        <rect x="24" y="196" width="292" height="32" rx="6" fill="#fff9e8" stroke="#f0d27b" stroke-width="1"/>
-        <g fill="#f59e0b">
-          <circle cx="64" cy="208" r="3.8"/>
-          <circle cx="158" cy="218" r="3.8"/>
-          <circle cx="262" cy="206" r="3.8"/>
-        </g>
-        <rect x="24" y="234" width="292" height="14" rx="3" fill="#b6a1e8" stroke="#7c5fd3" stroke-width="1.2"/>
-        <text x="170" y="266" font-size="11.5" fill="#b45309" text-anchor="middle">도달 위치·개수의 편차 → Shot Noise → LWR ↑</text>
-
-        <!-- 우측 패널: LWR / 브릿지·단선 -->
-        <rect x="350" y="10" width="320" height="280" rx="12" fill="#f8fafc" stroke="#dce5ee" stroke-width="1.5"/>
-        <text x="364" y="34" font-size="15" font-weight="bold" fill="#1e293b">② LWR · 브릿지 / 단선(Break)</text>
-
-        <text x="364" y="58" font-size="13" font-weight="bold" fill="#334155">Ideal · 균일한 선폭</text>
-        <text x="654" y="58" font-size="11" fill="#64748b" text-anchor="end">깨끗한 에지 · 일정한 CD</text>
-        <rect x="364" y="106" width="292" height="9" fill="#9aacc2"/>
-        <rect x="432" y="66" width="50" height="40" fill="#b6a1e8" stroke="#7c5fd3" stroke-width="1.5"/>
-        <rect x="528" y="66" width="50" height="40" fill="#b6a1e8" stroke="#7c5fd3" stroke-width="1.5"/>
-        <text x="457" y="91" font-size="11" fill="#2e1a5e" text-anchor="middle">PR</text>
-        <text x="553" y="91" font-size="11" fill="#2e1a5e" text-anchor="middle">PR</text>
-
-        <text x="364" y="145" font-size="13" font-weight="bold" fill="#b45309">LWR · 거친 에지</text>
-        <rect x="364" y="214" width="292" height="9" fill="#9aacc2"/>
-        <path d="M432 154 L424 164 L430 174 L422 184 L428 194 L420 204 L426 214 L478 214 L486 204 L476 194 L494 184 L484 174 L490 164 L482 154 Z" fill="#b6a1e8" stroke="#7c5fd3" stroke-width="1.5" stroke-linejoin="round"/>
-        <path d="M528 154 L540 164 L518 174 L544 184 L520 194 L546 204 L522 214 L574 214 L584 204 L566 194 L582 184 L570 174 L576 164 L570 154 Z" fill="#b6a1e8" stroke="#7c5fd3" stroke-width="1.5" stroke-linejoin="round"/>
-        <!-- 브릿지: 인접 선 연결 -->
-        <rect x="480" y="164" width="62" height="12" rx="5" fill="#c9b6f0" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="4 2"/>
-        <text x="508" y="151" font-size="11.5" font-weight="bold" fill="#b91c1c" text-anchor="middle">브릿지</text>
-        <path d="M508 154 V162" stroke="#b91c1c" stroke-width="1.2"/>
-        <!-- 단선: 패턴 일부 끊김 -->
-        <rect x="408" y="195" width="90" height="11" fill="#f8fafc"/>
-        <text x="366" y="200" font-size="11.5" font-weight="bold" fill="#b91c1c">단선</text>
-        <text x="366" y="212" font-size="10" fill="#b91c1c">(Break)</text>
-        <path d="M392 200 H410" stroke="#b91c1c" stroke-width="1.2"/>
-        <path d="M414 200 L406 196 L406 204 Z" fill="#b91c1c"/>
-
-        <rect x="364" y="232" width="292" height="50" rx="8" fill="#eef4fb" stroke="#d3e0ee" stroke-width="1"/>
-        <text x="510" y="254" font-size="14.5" font-weight="bold" fill="#1e3a8a" text-anchor="middle">LWR ∝ k₄ / (NILS × Dose)</text>
-        <text x="510" y="273" font-size="12.5" fill="#334155" text-anchor="middle">CD = k₁ · λ / NA  (Rayleigh 한계)</text>
-      </svg>
-    `,
-    tradeoff: "Dose를 높이면 photon shot noise(PSN)와 LWR은 줄어들지만, 노광 시간이 길어져 처리량(Throughput)이 떨어지고 EUV 전력·장비 비용이 상승한다. 또한 목표 CD와 패턴 마진이 흔들릴 수 있어 Dose·NILS·PR 소재를 함께 최적화해야 한다.",
-    metrics: [
-      { label: "EUV 파장", value: "13.5 nm" },
-      { label: "광자 에너지", value: "92 eV" },
-      { label: "ArF·KrF 대비 광자 밀도", value: "1/14 수준" },
-      { label: "PR 소재 개선 무결함 마진", value: "+2.5 nm 확대" }
-    ],
-    paperNote: "삼성전자 반도체연구소의 2025년 시뮬레이션 연구는 마스크 거칠기·광학·PR 소재 확률론(Stochastic) 중 PR 소재 확률론이 패턴 단선(Break) 위험에 가장 큰 영향을 주며, PR 소재 개선으로 무결함(failure-free) 마진이 2.5 nm 넓어졌다고 보고했다. 광학 확률론이나 마스크 거칠기에서 비롯된 광자 분산은 소재 열화에 의한 패턴 열화를 일부 상쇄할 수 있다.",
-    paper: {
-      title: "Unraveling the relative impact of material and optical stochastic effects on EUV LWR",
-      meta: "Ji Young Park et al., Samsung Electronics Semiconductor R&D Center · Scientific Reports 15:43476 · 2025.12.09 · Open Access",
-      doiUrl: "https://doi.org/10.1038/s41598-025-29021-2",
-      pmcUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12695894/"
-    }
-  }
-};
-
 const list = document.querySelector("#learning-list");
 
 if (list) {
   processTopics.forEach((topic, index) => {
     const article = document.createElement("article");
     article.className = "learning-card";
+
+    const slug = paperSlugs[topic.en] || "";
+    const tabBase = `topic-${index}`;
+    const principle = topicPrinciples[topic.en] || null;
+    const variables = topicVariables[topic.en] || null;
+    const defects = topicDefects[topic.en] || null;
+    const terms = topicTerms[topic.en] || [];
+    const jobs = topicJobs[topic.en] || [];
+    const equipImg = equipmentImages[topic.en] || null;
+    const equipDetail = equipmentDetails[topic.en] || null;
+    const equipDiagram = equipmentDiagrams[topic.en] || "";
 
     article.innerHTML = `
       <img src="images/${topic.image}" alt="${topic.en}">
@@ -1303,356 +1233,400 @@ if (list) {
         </span>
         <h3>${topic.title}</h3>
         <p>${topic.purpose}</p>
+        <a class="paper-cta" href="papers.html#${slug}">
+          <span class="paper-cta-icon" aria-hidden="true">📄</span>
+          그림·논문 분석 보기
+          <span class="paper-cta-arrow" aria-hidden="true">→</span>
+        </a>
         <details>
           <summary>상세 학습 보기</summary>
-          <h4>쉽게 이해하기</h4>
-          <p>${topic.explanation}</p>
-          ${topicPrinciples[topic.en] ? `
-  <section class="topic-principles">
-  ${topicPrinciples[topic.en].diagram || ""}
-    <h4>전공 핵심 원리</h4>
-    <p>${topicPrinciples[topic.en].mechanism}</p>
-    ${topicPrinciples[topic.en].reactions
-      ? `<ul>${topicPrinciples[topic.en].reactions
-          .map(reaction => `<li>${reaction}</li>`).join("")}</ul>`
-      : ""}
-    <h4>핵심 모델</h4>
-    <p>${topicPrinciples[topic.en].model}</p>
-    <h4>모델의 의미</h4>
-    <p>${topicPrinciples[topic.en].interpretation}</p>
-    <h4>공정 조건과 결과</h4>
-    <p>${topicPrinciples[topic.en].control}</p>
-        ${topicVariables[topic.en] ? `
-      <h4>핵심 공정 변수 분석</h4>
-      <div class="variable-table-wrap">
-        <table class="variable-table">
-          <thead>
-            <tr>
-              <th>핵심 변수</th>
-              <th>조건 변화</th>
-              <th>공정 결과 및 영향</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${topicVariables[topic.en].map(([variable, change, effect]) => `
-              <tr>
-                <td>${variable}</td>
-                <td>${change}</td>
-                <td>${effect}</td>
-              </tr>
-            `).join("")}
-          </tbody>
-        </table>
-      </div>
-    ` : ""}
-  </section>
-` : ""}
-${topic.en === "Oxidation" ? `
-  <figure class="oxidation-diagram">
-    <figcaption>산화 공정 전후 단면도</figcaption>
-    <div class="oxidation-stages">
-      <div class="oxidation-stage">
-        <span>산화 전</span>
-        <div class="oxidation-si">Si</div>
-      </div>
-      <div class="oxidation-arrow">→</div>
-      <div class="oxidation-stage">
-        <span>산화 후</span>
-        <div class="oxidation-oxide">SiO₂</div>
-        <div class="oxidation-si">Si</div>
-      </div>
-    </div>
-    <p>실리콘 표면이 산소 또는 수증기와 반응해 산화막이 형성됩니다. 실제로는 실리콘 일부가 소모됩니다.</p>
-  </figure>
-` : ""}
-${topic.en === "Photolithography" ? `
-  <figure class="photo-diagram">
-    <figcaption>포토 공정 단계별 단면도 · 양성 PR 기준</figcaption>
-    <div class="photo-stages">
-      <div class="photo-stage">
-        <strong>① PR 도포</strong>
-        <div class="photo-space"></div>
-        <div class="photo-pr">PR</div>
-        <div class="photo-si">기판</div>
-      </div>
-      <div class="photo-stage">
-        <strong>② 노광</strong>
-        <div class="photo-space">
-          <div class="photo-mask"></div>
-          <div class="photo-light">↓</div>
-        </div>
-        <div class="photo-pr exposed">PR</div>
-        <div class="photo-si">기판</div>
-      </div>
-      <div class="photo-stage">
-        <strong>③ 현상</strong>
-        <div class="photo-space"></div>
-        <div class="photo-pr patterned"></div>
-        <div class="photo-si">기판</div>
-      </div>
-    </div>
-    <p>노광된 PR이 현상액에 녹으면서 기판 일부가 드러납니다.</p>
-  </figure>
-` : ""}
-${topic.en === "Etching" ? `
-  <figure class="photo-diagram">
-    <figcaption>식각 전후 단면도 · 건식 식각 예시</figcaption>
-    <div class="photo-stages etch-stages">
-      <div class="photo-stage">
-        <strong>① 식각 전</strong>
-        <div class="photo-pr patterned"></div>
-        <div class="etch-film"></div>
-        <div class="photo-si">기판</div>
-      </div>
-      <div class="photo-stage">
-        <strong>② 식각 후</strong>
-        <div class="photo-pr patterned"></div>
-        <div class="etch-film etched"></div>
-        <div class="photo-si">기판</div>
-      </div>
-    </div>
-    <p>PR로 덮이지 않은 가운데 막이 제거되고, PR 아래의 막은 남습니다.</p>
-  </figure>
-` : ""}
-${topic.en === "Deposition & Ion Implantation" ? `
-  <figure class="deposition-diagram">
-    <figcaption>증착 공정 전후 단면도</figcaption>
-    <div class="deposition-stages">
-      <div class="deposition-stage">
-        <strong>① 증착 전</strong>
-        <div class="deposition-space"></div>
-        <div class="deposition-si">실리콘 기판</div>
-      </div>
-      <div class="deposition-arrow">→</div>
-      <div class="deposition-stage">
-        <strong>② 증착 후</strong>
-        <div class="deposition-film">박막</div>
-        <div class="deposition-si">실리콘 기판</div>
-      </div>
-    </div>
-    <p>증착 장비를 이용해 웨이퍼 표면에 필요한 물질을 얇은 막 형태로 형성합니다.</p>
-  </figure>
-
-  <figure class="deposition-diagram">
-    <figcaption>이온 주입 원리</figcaption>
-    <div class="implant-stage">
-      <div class="implant-arrows">↓　↓　↓　↓</div>
-      <div class="implant-si">
-        <span class="implant-ion">●</span>
-        <span class="implant-ion">●</span>
-        <span class="implant-ion">●</span>
-        <span class="implant-ion">●</span>
-        실리콘 기판
-      </div>
-    </div>
-    <p>도펀트 이온을 실리콘 내부에 주입하여 반도체의 전기적 특성을 조절합니다. 이후 활성화를 위한 열처리가 진행될 수 있습니다.</p>
-  </figure>
-` : ""}
-${topic.en === "Metallization" ? `
-  <figure class="metal-diagram">
-    <figcaption>금속 배선 형성 과정 · 다마신 공정 예시</figcaption>
-    <div class="metal-stages">
-      <div class="metal-stage">
-        <strong>① 절연막 형성</strong>
-        <div class="metal-insulator">절연막</div>
-        <div class="metal-base">기판</div>
-      </div>
-      <div class="metal-arrow">→</div>
-      <div class="metal-stage">
-        <strong>② 홈 형성</strong>
-        <div class="metal-insulator grooved">
-          <div class="metal-groove"></div>
-        </div>
-        <div class="metal-base">기판</div>
-      </div>
-      <div class="metal-arrow">→</div>
-      <div class="metal-stage">
-        <strong>③ 금속 채움</strong>
-        <div class="metal-insulator filled">
-          <div class="metal-copper"></div>
-        </div>
-        <div class="metal-base">기판</div>
-      </div>
-    </div>
-    <p>절연막에 배선 홈을 만든 뒤 구리 등의 금속을 채우고, CMP로 표면을 평탄화하여 배선을 형성합니다.</p>
-  </figure>
-` : ""}
-${topic.en === "Electrical Die Sorting" ? `
-  <figure class="eds-diagram">
-    <figcaption>EDS 검사 및 웨이퍼 맵</figcaption>
-    <div class="eds-probe">
-      <div class="eds-needle">↓</div>
-      <div class="eds-wafer">
-        <span class="eds-die good"></span>
-        <span class="eds-die good"></span>
-        <span class="eds-die bad"></span>
-        <span class="eds-die good"></span>
-        <span class="eds-die good"></span>
-        <span class="eds-die good"></span>
-        <span class="eds-die bad"></span>
-        <span class="eds-die good"></span>
-        <span class="eds-die good"></span>
-      </div>
-      <span class="eds-label">프로브를 이용한 전기적 검사</span>
-    </div>
-    <div class="eds-legend">
-      <span><i class="eds-good"></i> 양품</span>
-      <span><i class="eds-bad"></i> 불량</span>
-    </div>
-    <p>프로브 카드로 각 다이에 전기 신호를 인가하고 측정 결과를 분석하여 양품과 불량품을 구분합니다.</p>
-  </figure>
-` : ""}
-${topic.en === "Packaging" ? `
-  <figure class="package-diagram">
-    <figcaption>반도체 패키징 기본 구조</figcaption>
-    <div class="package-structure">
-      <div class="package-wire">
-        <span></span>
-        <span></span>
-      </div>
-      <div class="package-die">반도체 다이</div>
-      <div class="package-substrate">패키지 기판</div>
-      <div class="package-balls">
-        <i></i><i></i><i></i><i></i><i></i>
-      </div>
-    </div>
-    <div class="package-legend">
-      <span>① 반도체 다이</span>
-      <span>② 전기적 연결</span>
-      <span>③ 패키지 기판</span>
-      <span>④ 외부 연결 단자</span>
-    </div>
-    <p>다이를 기판에 부착하고 와이어 본딩 또는 플립칩 등의 방식으로 전기적으로 연결한 뒤 보호 구조를 형성합니다.</p>
-  </figure>
-` : ""}
-          <h4>대표적인 흐름</h4>
-          <div class="learning-flow">
-            ${topic.steps.map(step => `<span>${step}</span>`).join("")}
-          </div>
-          <h4>주요 변수</h4>
-          <p>${topic.variables}</p>
-          <h4>대표 불량 및 확인 사항</h4>
-          <p>${topic.defects}</p>
-                    ${topicDefects[topic.en] ? `
-            <h4>주요 불량 유형 및 원인 분석</h4>
-            <div class="defect-analysis-list">
-              ${topicDefects[topic.en].map(([name, cause, inspection]) => `
-                <div class="defect-analysis-item">
-                  <h5>${name}</h5>
-                  <p><strong>발생 원인</strong></p>
-                  <p>${cause}</p>
-                  <p><strong>검사 및 분석 방법</strong></p>
-                  <p>${inspection}</p>
-                </div>
-              `).join("")}
+          <div class="learning-tabs">
+            <div class="learning-tablist" role="tablist" aria-label="${topic.title} 상세 학습 탭">
+              <button type="button" class="learning-tab is-active" role="tab" id="${tabBase}-tab-0" aria-controls="${tabBase}-panel-0" aria-selected="true" data-tab="0">핵심 원리</button>
+              <button type="button" class="learning-tab" role="tab" id="${tabBase}-tab-1" aria-controls="${tabBase}-panel-1" aria-selected="false" tabindex="-1" data-tab="1">장비·구조</button>
+              <button type="button" class="learning-tab" role="tab" id="${tabBase}-tab-2" aria-controls="${tabBase}-panel-2" aria-selected="false" tabindex="-1" data-tab="2">불량·용어</button>
             </div>
-          ` : ""}
-          <h4>대표 장비</h4>
-<div class="learning-flow">
-  ${topic.equipment.map(item => `<span>${item}</span>`).join("")}
-</div>
-${equipmentImages[topic.en] ? `
-  <div class="equipment-image">
-    <img
-      src="${equipmentImages[topic.en].src}"
-      alt="${equipmentImages[topic.en].alt}"
-      loading="lazy"
-    >
-  </div>
-` : ""}
-${equipmentDetails[topic.en] ? `
-  <section class="equipment-detail">
-    <h4>장비 작동 원리 및 구조</h4>
-    <h5>${equipmentDetails[topic.en].title}</h5>
-    ${equipmentDiagrams[topic.en] || ""}
-    <div class="equipment-structure-diagram">
-  <div class="equipment-structure-core">
-    <span>SEMICONDUCTOR EQUIPMENT</span>
-    <strong>${equipmentDetails[topic.en].title}</strong>
-  </div>
 
-  <div class="equipment-structure-parts">
-    ${equipmentDetails[topic.en].components.map(([name, role], index) => `
-      <div class="equipment-structure-part">
-        <span class="equipment-part-number">${String(index + 1).padStart(2, "0")}</span>
-        <strong>${name}</strong>
-        <p>${role}</p>
-      </div>
-    `).join("")}
-  </div>
+            <div class="learning-tabpanel is-active" role="tabpanel" id="${tabBase}-panel-0" aria-labelledby="${tabBase}-tab-0" data-panel="0">
+              <h4>쉽게 이해하기</h4>
+              <p>${topic.explanation}</p>
+              ${principle ? `
+                <section class="topic-principles">
+                  ${principle.diagram || ""}
+                  <h4>전공 핵심 원리</h4>
+                  <p>${principle.mechanism}</p>
+                  ${principle.reactions
+                    ? `<ul>${principle.reactions.map(reaction => `<li>${reaction}</li>`).join("")}</ul>`
+                    : ""}
+                  <h4>핵심 모델</h4>
+                  <p>${principle.model}</p>
+                  <h4>모델의 의미</h4>
+                  <p>${principle.interpretation}</p>
+                  <h4>공정 조건과 결과</h4>
+                  <p>${principle.control}</p>
+                  ${variables ? `
+                    <h4>핵심 공정 변수 분석</h4>
+                    <div class="variable-table-wrap">
+                      <table class="variable-table">
+                        <thead>
+                          <tr>
+                            <th>핵심 변수</th>
+                            <th>조건 변화</th>
+                            <th>공정 결과 및 영향</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          ${variables.map(([variable, change, effect]) => `
+                            <tr>
+                              <td>${variable}</td>
+                              <td>${change}</td>
+                              <td>${effect}</td>
+                            </tr>
+                          `).join("")}
+                        </tbody>
+                      </table>
+                    </div>
+                  ` : ""}
+                </section>
+              ` : ""}
+              ${topic.en === "Oxidation" ? `
+                <figure class="oxidation-diagram">
+                  <figcaption>산화 공정 전후 단면도</figcaption>
+                  <div class="oxidation-stages">
+                    <div class="oxidation-stage">
+                      <span>산화 전</span>
+                      <div class="oxidation-si">Si</div>
+                    </div>
+                    <div class="oxidation-arrow">→</div>
+                    <div class="oxidation-stage">
+                      <span>산화 후</span>
+                      <div class="oxidation-oxide">SiO₂</div>
+                      <div class="oxidation-si">Si</div>
+                    </div>
+                  </div>
+                  <p>실리콘 표면이 산소 또는 수증기와 반응해 산화막이 형성됩니다. 실제로는 실리콘 일부가 소모됩니다.</p>
+                </figure>
+              ` : ""}
+              ${topic.en === "Photolithography" ? `
+                <figure class="photo-diagram">
+                  <figcaption>포토 공정 단계별 단면도 · 양성 PR 기준</figcaption>
+                  <div class="photo-stages">
+                    <div class="photo-stage">
+                      <strong>① PR 도포</strong>
+                      <div class="photo-space"></div>
+                      <div class="photo-pr">PR</div>
+                      <div class="photo-si">기판</div>
+                    </div>
+                    <div class="photo-stage">
+                      <strong>② 노광</strong>
+                      <div class="photo-space">
+                        <div class="photo-mask"></div>
+                        <div class="photo-light">↓</div>
+                      </div>
+                      <div class="photo-pr exposed">PR</div>
+                      <div class="photo-si">기판</div>
+                    </div>
+                    <div class="photo-stage">
+                      <strong>③ 현상</strong>
+                      <div class="photo-space"></div>
+                      <div class="photo-pr patterned"></div>
+                      <div class="photo-si">기판</div>
+                    </div>
+                  </div>
+                  <p>노광된 PR이 현상액에 녹으면서 기판 일부가 드러납니다.</p>
+                </figure>
+              ` : ""}
+              ${topic.en === "Etching" ? `
+                <figure class="photo-diagram">
+                  <figcaption>식각 전후 단면도 · 건식 식각 예시</figcaption>
+                  <div class="photo-stages etch-stages">
+                    <div class="photo-stage">
+                      <strong>① 식각 전</strong>
+                      <div class="photo-pr patterned"></div>
+                      <div class="etch-film"></div>
+                      <div class="photo-si">기판</div>
+                    </div>
+                    <div class="photo-stage">
+                      <strong>② 식각 후</strong>
+                      <div class="photo-pr patterned"></div>
+                      <div class="etch-film etched"></div>
+                      <div class="photo-si">기판</div>
+                    </div>
+                  </div>
+                  <p>PR로 덮이지 않은 가운데 막이 제거되고, PR 아래의 막은 남습니다.</p>
+                </figure>
+              ` : ""}
+              ${topic.en === "Deposition & Ion Implantation" ? `
+                <figure class="deposition-diagram">
+                  <figcaption>증착 공정 전후 단면도</figcaption>
+                  <div class="deposition-stages">
+                    <div class="deposition-stage">
+                      <strong>① 증착 전</strong>
+                      <div class="deposition-space"></div>
+                      <div class="deposition-si">실리콘 기판</div>
+                    </div>
+                    <div class="deposition-arrow">→</div>
+                    <div class="deposition-stage">
+                      <strong>② 증착 후</strong>
+                      <div class="deposition-film">박막</div>
+                      <div class="deposition-si">실리콘 기판</div>
+                    </div>
+                  </div>
+                  <p>증착 장비를 이용해 웨이퍼 표면에 필요한 물질을 얇은 막 형태로 형성합니다.</p>
+                </figure>
 
-  <p class="equipment-diagram-caption">
-    ※ 장비의 주요 구성 요소와 기능적 관계를 이해하기 위한 개념 구조도입니다.
-    실제 장비의 배치와 구조는 장비 종류 및 제조사에 따라 다를 수 있습니다.
-  </p>
-</div>
-    <p>${equipmentDetails[topic.en].operation}</p>
+                <figure class="deposition-diagram">
+                  <figcaption>이온 주입 원리</figcaption>
+                  <div class="implant-stage">
+                    <div class="implant-arrows">↓　↓　↓　↓</div>
+                    <div class="implant-si">
+                      <span class="implant-ion">●</span>
+                      <span class="implant-ion">●</span>
+                      <span class="implant-ion">●</span>
+                      <span class="implant-ion">●</span>
+                      실리콘 기판
+                    </div>
+                  </div>
+                  <p>도펀트 이온을 실리콘 내부에 주입하여 반도체의 전기적 특성을 조절합니다. 이후 활성화를 위한 열처리가 진행될 수 있습니다.</p>
+                </figure>
+              ` : ""}
+              ${topic.en === "Metallization" ? `
+                <figure class="metal-diagram">
+                  <figcaption>금속 배선 형성 과정 · 다마신 공정 예시</figcaption>
+                  <div class="metal-stages">
+                    <div class="metal-stage">
+                      <strong>① 절연막 형성</strong>
+                      <div class="metal-insulator">절연막</div>
+                      <div class="metal-base">기판</div>
+                    </div>
+                    <div class="metal-arrow">→</div>
+                    <div class="metal-stage">
+                      <strong>② 홈 형성</strong>
+                      <div class="metal-insulator grooved">
+                        <div class="metal-groove"></div>
+                      </div>
+                      <div class="metal-base">기판</div>
+                    </div>
+                    <div class="metal-arrow">→</div>
+                    <div class="metal-stage">
+                      <strong>③ 금속 채움</strong>
+                      <div class="metal-insulator filled">
+                        <div class="metal-copper"></div>
+                      </div>
+                      <div class="metal-base">기판</div>
+                    </div>
+                  </div>
+                  <p>절연막에 배선 홈을 만든 뒤 구리 등의 금속을 채우고, CMP로 표면을 평탄화하여 배선을 형성합니다.</p>
+                </figure>
+              ` : ""}
+              ${topic.en === "Electrical Die Sorting" ? `
+                <figure class="eds-diagram">
+                  <figcaption>EDS 검사 및 웨이퍼 맵</figcaption>
+                  <div class="eds-probe">
+                    <div class="eds-needle">↓</div>
+                    <div class="eds-wafer">
+                      <span class="eds-die good"></span>
+                      <span class="eds-die good"></span>
+                      <span class="eds-die bad"></span>
+                      <span class="eds-die good"></span>
+                      <span class="eds-die good"></span>
+                      <span class="eds-die good"></span>
+                      <span class="eds-die bad"></span>
+                      <span class="eds-die good"></span>
+                      <span class="eds-die good"></span>
+                    </div>
+                    <span class="eds-label">프로브를 이용한 전기적 검사</span>
+                  </div>
+                  <div class="eds-legend">
+                    <span><i class="eds-good"></i> 양품</span>
+                    <span><i class="eds-bad"></i> 불량</span>
+                  </div>
+                  <p>프로브 카드로 각 다이에 전기 신호를 인가하고 측정 결과를 분석하여 양품과 불량품을 구분합니다.</p>
+                </figure>
+              ` : ""}
+              ${topic.en === "Packaging" ? `
+                <figure class="package-diagram">
+                  <figcaption>반도체 패키징 기본 구조</figcaption>
+                  <div class="package-structure">
+                    <div class="package-wire">
+                      <span></span>
+                      <span></span>
+                    </div>
+                    <div class="package-die">반도체 다이</div>
+                    <div class="package-substrate">패키지 기판</div>
+                    <div class="package-balls">
+                      <i></i><i></i><i></i><i></i><i></i>
+                    </div>
+                  </div>
+                  <div class="package-legend">
+                    <span>① 반도체 다이</span>
+                    <span>② 전기적 연결</span>
+                    <span>③ 패키지 기판</span>
+                    <span>④ 외부 연결 단자</span>
+                  </div>
+                  <p>다이를 기판에 부착하고 와이어 본딩 또는 플립칩 등의 방식으로 전기적으로 연결한 뒤 보호 구조를 형성합니다.</p>
+                </figure>
+              ` : ""}
+              <h4>대표적인 흐름</h4>
+              <div class="learning-flow">
+                ${topic.steps.map(step => `<span>${step}</span>`).join("")}
+              </div>
+              <h4>주요 변수</h4>
+              <p>${topic.variables}</p>
+              <h4>대표 불량 및 확인 사항</h4>
+              <p>${topic.defects}</p>
+              <h4>핵심 기술</h4>
+              <p>${topic.keyTech}</p>
+            </div>
 
-    <h5>주요 구성 요소와 역할</h5>
-    <div class="equipment-component-list">
-      ${equipmentDetails[topic.en].components.map(([name, role]) => `
-        <div class="equipment-component">
-          <strong>${name}</strong>
-          <p>${role}</p>
-        </div>
-      `).join("")}
-    </div>
+            <div class="learning-tabpanel" role="tabpanel" id="${tabBase}-panel-1" aria-labelledby="${tabBase}-tab-1" data-panel="1" hidden>
+              <h4>대표 장비</h4>
+              <div class="learning-flow">
+                ${topic.equipment.map(item => `<span>${item}</span>`).join("")}
+              </div>
+              ${equipImg ? `
+                <div class="equipment-image">
+                  <img
+                    src="${equipImg.src}"
+                    alt="${equipImg.alt}"
+                    loading="lazy"
+                  >
+                </div>
+              ` : ""}
+              ${equipDetail ? `
+                <section class="equipment-detail">
+                  <h4>장비 작동 원리 및 구조</h4>
+                  <h5>${equipDetail.title}</h5>
+                  ${equipDiagram}
+                  <div class="equipment-structure-diagram">
+                    <div class="equipment-structure-core">
+                      <span>SEMICONDUCTOR EQUIPMENT</span>
+                      <strong>${equipDetail.title}</strong>
+                    </div>
+                    <div class="equipment-structure-parts">
+                      ${equipDetail.components.map(([name, role], componentIndex) => `
+                        <div class="equipment-structure-part">
+                          <span class="equipment-part-number">${String(componentIndex + 1).padStart(2, "0")}</span>
+                          <strong>${name}</strong>
+                          <p>${role}</p>
+                        </div>
+                      `).join("")}
+                    </div>
+                    <p class="equipment-diagram-caption">
+                      ※ 장비의 주요 구성 요소와 기능적 관계를 이해하기 위한 개념 구조도입니다.
+                      실제 장비의 배치와 구조는 장비 종류 및 제조사에 따라 다를 수 있습니다.
+                    </p>
+                  </div>
+                  <p>${equipDetail.operation}</p>
+                  <h5>주요 구성 요소와 역할</h5>
+                  <div class="equipment-component-list">
+                    ${equipDetail.components.map(([name, role]) => `
+                      <div class="equipment-component">
+                        <strong>${name}</strong>
+                        <p>${role}</p>
+                      </div>
+                    `).join("")}
+                  </div>
+                  <h5>장비 내부 공정 흐름</h5>
+                  <div class="equipment-operation-flow">
+                    ${equipDetail.flow}
+                  </div>
+                </section>
+              ` : ""}
+            </div>
 
-    <h5>장비 내부 공정 흐름</h5>
-    <div class="equipment-operation-flow">
-      ${equipmentDetails[topic.en].flow}
-    </div>
-  </section>
-` : ""}
-<h4>핵심 기술</h4>
-<p>${topic.keyTech}</p>
-${topicDeepDive[topic.en] ? `
-  <section class="deep-dive-card">
-    <span class="deep-dive-kicker">ENGINEERING DEEP DIVE</span>
-    <h4 class="deep-dive-title">${topicDeepDive[topic.en].subtitle}</h4>
-    <div class="deep-dive-svg">
-      ${topicDeepDive[topic.en].svg}
-    </div>
-    <div class="deep-dive-tradeoff">
-      <strong>트레이드오프</strong>
-      <p>${topicDeepDive[topic.en].tradeoff}</p>
-    </div>
-    <div class="deep-dive-metrics">
-      ${topicDeepDive[topic.en].metrics.map(({ label, value }) => `
-        <div class="deep-dive-metric">
-          <span>${label}</span>
-          <strong>${value}</strong>
-        </div>
-      `).join("")}
-    </div>
-    <div class="deep-dive-paper">
-      <p class="deep-dive-paper-note">${topicDeepDive[topic.en].paperNote}</p>
-      <p class="deep-dive-paper-title">${topicDeepDive[topic.en].paper.title}</p>
-      <p class="deep-dive-paper-meta">${topicDeepDive[topic.en].paper.meta}</p>
-      <div class="deep-dive-paper-links">
-        <a href="${topicDeepDive[topic.en].paper.doiUrl}" target="_blank" rel="noopener noreferrer">DOI · 10.1038/s41598-025-29021-2</a>
-        <a href="${topicDeepDive[topic.en].paper.pmcUrl}" target="_blank" rel="noopener noreferrer">PMC Open Access ↗</a>
-      </div>
-    </div>
-  </section>
-` : ""}
-<h4>핵심 용어</h4>
-<div class="learning-terms">
-  ${(topicTerms[topic.en] || []).map(([term, meaning]) => `
-    <div class="learning-term">
-      <strong>${term}</strong>
-      <p>${meaning}</p>
-    </div>
-  `).join("")}
-</div>
-<h4>관련 직무</h4>
-<div class="learning-flow">
-  ${(topicJobs[topic.en] || []).map(job => `<span>${job}</span>`).join("")}
-</div>
+            <div class="learning-tabpanel" role="tabpanel" id="${tabBase}-panel-2" aria-labelledby="${tabBase}-tab-2" data-panel="2" hidden>
+              ${defects ? `
+                <h4>주요 불량 유형 및 원인 분석</h4>
+                <div class="defect-analysis-list">
+                  ${defects.map(([name, cause, inspection]) => `
+                    <div class="defect-analysis-item">
+                      <h5>${name}</h5>
+                      <p><strong>발생 원인</strong></p>
+                      <p>${cause}</p>
+                      <p><strong>검사 및 분석 방법</strong></p>
+                      <p>${inspection}</p>
+                    </div>
+                  `).join("")}
+                </div>
+              ` : ""}
+              <h4>핵심 용어</h4>
+              <div class="learning-terms">
+                ${terms.map(([term, meaning]) => `
+                  <div class="learning-term">
+                    <strong>${term}</strong>
+                    <p>${meaning}</p>
+                  </div>
+                `).join("")}
+              </div>
+              <h4>관련 직무</h4>
+              <div class="learning-flow">
+                ${jobs.map(job => `<span>${job}</span>`).join("")}
+              </div>
+            </div>
+          </div>
         </details>
       </div>
     `;
 
     list.appendChild(article);
   });
+
+  list.addEventListener("click", (event) => {
+    const button = event.target.closest(".learning-tab");
+    if (!button) return;
+    activateTab(button);
+  });
+
+  list.addEventListener("keydown", (event) => {
+    const button = event.target.closest(".learning-tab");
+    if (!button) return;
+    const tablist = button.closest(".learning-tablist");
+    if (!tablist) return;
+    const tabs = Array.from(tablist.querySelectorAll(".learning-tab"));
+    const currentIndex = tabs.indexOf(button);
+    let nextIndex = null;
+
+    if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+      nextIndex = (currentIndex + 1) % tabs.length;
+    } else if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+      nextIndex = (currentIndex - 1 + tabs.length) % tabs.length;
+    } else if (event.key === "Home") {
+      nextIndex = 0;
+    } else if (event.key === "End") {
+      nextIndex = tabs.length - 1;
+    }
+
+    if (nextIndex !== null) {
+      event.preventDefault();
+      const nextTab = tabs[nextIndex];
+      activateTab(nextTab);
+      nextTab.focus();
+    }
+  });
+
+  function activateTab(button) {
+    const tablist = button.closest(".learning-tablist");
+    const tabsRoot = button.closest(".learning-tabs");
+    if (!tablist || !tabsRoot) return;
+
+    const tabs = Array.from(tablist.querySelectorAll(".learning-tab"));
+    tabs.forEach((tab) => {
+      const isActive = tab === button;
+      tab.classList.toggle("is-active", isActive);
+      tab.setAttribute("aria-selected", String(isActive));
+      tab.setAttribute("tabindex", isActive ? "0" : "-1");
+    });
+
+    const panels = Array.from(tabsRoot.querySelectorAll(".learning-tabpanel"));
+    panels.forEach((panel) => {
+      const isActive = panel.dataset.panel === button.dataset.tab;
+      panel.classList.toggle("is-active", isActive);
+      if (isActive) {
+        panel.removeAttribute("hidden");
+      } else {
+        panel.setAttribute("hidden", "");
+      }
+    });
+  }
 }
