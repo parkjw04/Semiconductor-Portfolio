@@ -151,11 +151,11 @@ const topicDeepDive = {
         <text x="526" y="200" font-size="11" font-weight="bold" fill="#2563eb">Deal-Grove</text>
 
         <path d="M400 240 C414 212 432 190 460 170 S540 148 648 137" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 3"/>
-        <text x="474" y="148" font-size="10.5" font-weight="bold" fill="#b91c1c">Massoud (초박막 가속)</text>
+        <text x="648" y="112" font-size="10.5" font-weight="bold" fill="#b91c1c" text-anchor="end">Massoud (초박막 가속)</text>
 
         <path d="M400 170 H648" stroke="#f59e0b" stroke-width="1.2" stroke-dasharray="4 3"/>
-        <text x="648" y="164" font-size="10.5" fill="#b45309" text-anchor="end">≈ 250 Å (25 nm)</text>
-        <text x="408" y="226" font-size="10.5" fill="#b45309">초박막 구간: 성장 속도 ↑</text>
+        <text x="406" y="162" font-size="10.5" fill="#b45309">≈ 250 Å (25 nm)</text>
+        <text x="406" y="92" font-size="10.5" fill="#b45309">초박막 구간: 성장 속도 ↑</text>
 
         <text x="364" y="270" font-size="11" fill="#1e3a8a">EOT = d_HfO₂ · (κ_SiO₂ / κ_HfO₂)</text>
         <text x="364" y="285" font-size="10.5" fill="#334155">HfO₂: κ ≈ 22–25 (SiO₂ 3.9) · Eg ≈ 5.5–6 eV</text>
