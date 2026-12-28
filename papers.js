@@ -78,9 +78,12 @@ function renderPaperCards() {
       </div>
     `).join("");
 
-    const links = dive.paper.links.map(({ label, url }) => `
-      <a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a>
-    `).join("");
+    const links = dive.paper.links.map(({ label, url }) => {
+      const linkLabel = label.includes("↗") ? label : `${label} ↗`;
+      return `
+      <a href="${url}" target="_blank" rel="noopener noreferrer">${linkLabel}</a>
+    `;
+    }).join("");
 
     return `
       <article class="paper-card" id="paper-${slug}" data-slug="${slug}" data-process="${key}">

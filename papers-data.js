@@ -144,7 +144,7 @@ const topicDeepDive = {
 
         <path d="M400 240 V60" stroke="#94a3b8" stroke-width="1.2"/>
         <path d="M400 240 H648" stroke="#94a3b8" stroke-width="1.2"/>
-        <text x="392" y="60" font-size="10.5" fill="#64748b" text-anchor="end">x</text>
+        <text x="406" y="74" font-size="10.5" fill="#64748b">x (두께)</text>
         <text x="646" y="256" font-size="10.5" fill="#64748b" text-anchor="end">t</text>
 
         <path d="M400 240 C450 206 480 190 520 176 S600 158 648 148" fill="none" stroke="#2563eb" stroke-width="2.4"/>
