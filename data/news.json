@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:54:51.747Z",
+  "generatedAt": "2026-12-30T06:36:21.628Z",
   "dailyBriefing": "AI 브리핑은 추후 분석 기능 연결 후 제공됩니다.",
   "articles": [
     {
@@ -86,41 +86,6 @@
       "aiAnalyzedAt": "2026-12-24T17:59:58.261Z"
     },
     {
-      "id": 914,
-      "title": "[반도체 패권 中] 삼성전자·SK하이닉스 뒤엔 소부장 있었다…K반도체 숨은 주역들 - 중앙이코노미뉴스",
-      "category": "공정",
-      "source": "\"반도체 제조 공정 OR 반도체 미세공정\" - Google 뉴스",
-      "publishedAt": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKNk5oemkwUWtNUzR6NThLaFlXbzhUNmY5dVhzMWZVazlrRmdrNVNvOERQTldoZnVBanRGNmdaRFN2Mjk3TzhSTl9xTE8wa2Rxc2xEMW1TTmNCallkMzBVUUc3YkQxYUM5TFFPcEF6OGtrZw?oc=5",
-      "summary": "[반도체 패권 中] 삼성전자·SK하이닉스 뒤엔 소부장 있었다…K반도체 숨은 주역들  중앙이코노미뉴스",
-      "technicalSignificance": "제목은 삼성전자와 SK하이닉스의 반도체 경쟁력에 소재·부품·장비(소부장) 기업이 기여한다는 점을 강조합니다. 반도체 제조는 공정 장비뿐 아니라 소재와 부품의 성능·안정성에도 영향을 받습니다. 다만 구체적인 기업, 제품, 공정이나 기술 성과는 제공된 내용만으로 확인할 수 없습니다.",
-      "careerRelevance": "반도체 제조사뿐 아니라 소재·부품·장비 기업에도 다양한 취업 기회가 있음을 보여주는 주제입니다. 다만 기사에 언급된 기업이나 실제 채용 직무는 확인할 수 없어, 특정 기업의 채용 수요를 단정하기는 어렵습니다.",
-      "relatedJobs": [
-        "반도체 공정 엔지니어",
-        "반도체 장비 엔지니어",
-        "반도체 소재·부품 연구개발 엔지니어",
-        "품질·신뢰성 엔지니어"
-      ],
-      "skillsToLearn": [
-        "반도체 제조 공정의 기본 원리",
-        "장비·소재·부품이 공정 결과에 미치는 영향에 대한 이해",
-        "공정 데이터 분석 및 문제 원인 파악",
-        "품질 관리와 신뢰성 평가의 기초"
-      ],
-      "terms": [
-        {
-          "term": "소부장",
-          "explanation": "소재·부품·장비의 줄임말로, 반도체 제조에 필요한 재료와 부품, 생산 장비를 통틀어 이르는 말입니다."
-        },
-        {
-          "term": "반도체 공정",
-          "explanation": "웨이퍼 위에 회로를 만들고 가공해 반도체 칩을 생산하는 여러 단계의 작업입니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-30",
-      "aiAnalyzedAt": "2026-12-29T19:54:10.897Z"
-    },
-    {
       "id": 908,
       "title": "AI 반도체 투자 다시 살아나나…노광·식각·검사장비주 일제히 '점프' - 핀포인트뉴스",
       "category": "공정",
@@ -197,6 +162,612 @@
       ],
       "aiAnalyzedDate": "2026-12-08",
       "aiAnalyzedAt": "2026-12-08T00:48:12.931Z"
+    },
+    {
+      "id": 786,
+      "title": "반도체 불량 유발 초미세 입자, 고무도장 찍듯 골라 제거한다 - 전자신문",
+      "category": "공정",
+      "source": "\"반도체 제조 공정 OR 반도체 미세공정\" - Google 뉴스",
+      "publishedAt": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85WV9LZGZQRHFXTURJbjcyR3BTUE1HQjBlR0txdFJBLWFXakVmdW5EWHFuT29ZdmxQQlhDOTZNUkc0ZVRSdGdFd3pHWXMyQQ?oc=5",
+      "summary": "반도체 불량 유발 초미세 입자, 고무도장 찍듯 골라 제거한다  전자신문",
+      "technicalSignificance": "제목은 고무도장처럼 입자를 골라 제거하는 방식을 제시한다. 반도체 기판에서 불량을 유발하는 입자를 선택적으로 제거할 수 있다면 오염 관리에 도움이 될 수 있다. 다만 제목 외의 기술 설명이 없어 실제 제거 원리, 기판 손상 여부, 성능은 알 수 없다.",
+      "careerRelevance": "입자 결함을 줄이는 기술은 세정·결함 분석·수율 개선 업무와 연결된다. 기술의 개발 단계와 양산 적용 가능성은 제공된 정보만으로 판단하기 어렵다.",
+      "relatedJobs": [
+        "반도체 공정 엔지니어",
+        "결함 분석 엔지니어",
+        "세정 공정 엔지니어",
+        "수율 개선 엔지니어"
+      ],
+      "skillsToLearn": [
+        "반도체 표면 결함의 종류와 발생 원인",
+        "세정 공정 및 입자 제거 방식의 기초",
+        "현미경·표면 분석 등 결함 확인 방법",
+        "공정 조건 변화에 따른 결함 및 수율 데이터 해석"
+      ],
+      "terms": [
+        {
+          "term": "불량 유발 입자",
+          "explanation": "기판에 붙어 회로 형성이나 후속 공정을 방해해 제품 결함의 원인이 될 수 있는 작은 입자다."
+        },
+        {
+          "term": "고무도장 방식",
+          "explanation": "도장을 눌렀다 떼듯 표면과 접촉해 물질을 옮기거나 제거하는 방식을 비유한 표현이다. 실제 장치의 재료와 작동 조건은 제목만으로 알 수 없다."
+        },
+        {
+          "term": "결함 분석",
+          "explanation": "반도체 제조 중 생긴 이상이나 불량의 위치·종류·원인을 확인해 공정 개선에 활용하는 작업이다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-23",
+      "aiAnalyzedAt": "2026-12-22T18:26:29.097Z"
+    },
+    {
+      "id": 767,
+      "title": "HBM부터 HDD까지 한 번...'TIGER 글로벌 메모리반도체 TOP10 ETF' - CNews",
+      "category": "메모리",
+      "source": "\"반도체 메모리 OR HBM DRAM NAND\" - Google 뉴스",
+      "publishedAt": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXcnI4MUpnSXNEZGU4alkxRDc0VGNCTVFWNEFPeTdrb1puWUhOVXhhc2dDMl9Ca3pxZFRPSWVDZXptRTZOZzAwZ0RteUo2TW51ak1PbDZNOElncU5ldEM2WmFVMC01RE43SUZpeFVXd2h0RXBmalRZ?oc=5",
+      "summary": "HBM부터 HDD까지 한 번...'TIGER 글로벌 메모리반도체 TOP10 ETF'  CNews",
+      "technicalSignificance": "제목은 HBM부터 HDD까지 관련 기업이나 제품에 투자하는 글로벌 메모리 반도체 ETF를 소개합니다. 기술 뉴스라기보다는 투자 상품에 관한 내용이며, ETF의 실제 편입 종목과 비중은 본문이 없어 확인할 수 없습니다. HDD는 일반적으로 자기 디스크에 데이터를 저장하는 장치이므로 반도체 메모리와는 저장 방식이 다릅니다.",
+      "careerRelevance": "반도체 취업과 직접 연결되는 기술·채용 정보는 제목에서 확인되지 않습니다. 다만 메모리 산업의 기업과 제품군을 조사하는 과정은 산업 동향을 이해하는 데 참고가 될 수 있습니다.",
+      "relatedJobs": [
+        "메모리 반도체 시장 분석가",
+        "반도체 기업 리서치 애널리스트",
+        "메모리 제품 기획 담당자"
+      ],
+      "skillsToLearn": [
+        "DRAM·NAND·HBM의 기본 구조와 용도",
+        "메모리 반도체 기업의 사업 구조 분석",
+        "ETF의 편입 종목과 비중을 확인하는 방법",
+        "반도체 산업 지표와 투자 위험을 구분하는 능력"
+      ],
+      "terms": [
+        {
+          "term": "ETF",
+          "explanation": "여러 자산을 묶어 만든 투자 상품으로, 주식처럼 거래소에서 사고팔 수 있습니다."
+        },
+        {
+          "term": "HBM",
+          "explanation": "여러 DRAM 칩을 쌓아 높은 데이터 전송 대역폭을 제공하는 메모리입니다."
+        },
+        {
+          "term": "HDD",
+          "explanation": "회전하는 자기 디스크에 데이터를 기록하는 저장 장치로, 반도체 메모리와는 다른 방식으로 정보를 저장합니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-22",
+      "aiAnalyzedAt": "2026-12-21T20:30:46.608Z"
+    },
+    {
+      "id": 828,
+      "title": "미래에셋자산운용, 글로벌 메모리반도체 ETF 신규 상장 - intn.co.kr",
+      "category": "메모리",
+      "source": "\"반도체 메모리 OR HBM DRAM NAND\" - Google 뉴스",
+      "publishedAt": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84djRvMnJzY0NIa1FhOGVZRm1mbDVWVzViZTFuYk5TUEloeVhCUkVmRlJCa2MzX2hpX3g5bmpULV9NaHNHMEJoaHJsOHlGN0VKanlKYklhV0RzZjBWbE9JWFB2RTQ2UmFMTVE?oc=5",
+      "summary": "미래에셋자산운용, 글로벌 메모리반도체 ETF 신규 상장  intn.co.kr",
+      "technicalSignificance": "제목은 미래에셋자산운용이 글로벌 메모리반도체 ETF를 신규 상장한다고 전합니다. 이는 메모리반도체 산업에 투자하는 금융상품이 추가된다는 의미이며, 그 자체가 새로운 반도체 기술이나 생산능력의 변화를 뜻하지는 않습니다. ETF의 편입 종목, 비중, 투자 지역 및 운용 방식은 제공된 내용만으로 확인할 수 없습니다.",
+      "careerRelevance": "반도체 공학 직무보다는 반도체 산업·기업 분석, 금융상품 운용 및 투자 리서치와 관련성이 높습니다. 반도체 기술과 시장 구조를 이해하면 투자 분석에 도움이 될 수 있지만, 특정 종목이나 투자 성과를 추정할 근거는 없습니다.",
+      "relatedJobs": [
+        "반도체 산업·기업 애널리스트",
+        "ETF 및 자산운용 상품 기획",
+        "투자 리서치",
+        "반도체 시장 분석"
+      ],
+      "skillsToLearn": [
+        "DRAM·NAND 등 메모리 제품과 시장 구조 이해",
+        "반도체 기업의 실적 및 산업 지표 분석",
+        "ETF의 구성·추종 지수·운용 방식 이해",
+        "재무제표와 투자 위험 분석 기초"
+      ],
+      "terms": [
+        {
+          "term": "ETF",
+          "explanation": "여러 자산을 담아 특정 지수나 투자 주제를 따라가도록 만든 펀드로, 주식처럼 거래소에서 사고팔 수 있습니다."
+        },
+        {
+          "term": "메모리반도체",
+          "explanation": "데이터를 저장하는 반도체입니다. DRAM과 NAND 플래시 등이 대표적이며, 제품별 용도와 특성이 다릅니다."
+        },
+        {
+          "term": "편입 종목",
+          "explanation": "ETF가 실제로 보유하는 주식이나 자산입니다. 이 ETF의 구체적인 편입 종목과 비중은 제공된 내용만으로 알 수 없습니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-24",
+      "aiAnalyzedAt": "2026-12-23T18:20:30.437Z"
+    },
+    {
+      "id": 602,
+      "title": "D램 메모리 공급난, 예상보다 빨리 종료될까 - 중소기업투데이",
+      "category": "메모리",
+      "source": "\"반도체 메모리 OR HBM DRAM NAND\" - Google 뉴스",
+      "publishedAt": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xZ05LT2VObmlWVDRoTFN6aGs0aFlvampoMnc4UnBfWmwydDg5aHpOMWlqVGdKODdzODBVcEc2OVh5RkI2VlhoOFd2ZFhxeHdWZWtSOFZKempmb2NvdGNWOG1IZkl2a3Bw0gFsQVVfeXFMT2phV2I4SHJPU09RakgzN29LbndRUmVxci05cDMzZ3pFdjVISFRPM0hONmgyWDNFYzlVRmF5QWpyQzhKQXZDSG1uY2NhM2RPWXAwdXF0N3dVRUhHSEJlNm1OWWRVb1RFRThLYWhq?oc=5",
+      "summary": "D램 메모리 공급난, 예상보다 빨리 종료될까  중소기업투데이",
+      "technicalSignificance": "제목은 D램 공급난이 예상보다 빨리 끝날 가능성을 제기하지만, 공급·수요 전망이나 원인에 관한 구체적인 내용은 제공되지 않았습니다. 공급난 완화 여부는 생산능력, 재고, 고객 수요 변화에 따라 메모리 가격과 생산 계획에 영향을 줄 수 있습니다.",
+      "careerRelevance": "메모리 제조와 공급 계획, 시장 분석 직무와 관련이 있습니다. 다만 기사 본문이 없어 공급난 종료의 근거나 시점, 기업별 영향은 판단하기 어렵습니다.",
+      "relatedJobs": [
+        "D램 공정·소자 엔지니어",
+        "메모리 생산·수요 계획 담당자",
+        "반도체 시장·산업 분석가"
+      ],
+      "skillsToLearn": [
+        "D램 셀 구조와 제조 공정의 기초",
+        "메모리 수급·재고·가격 지표를 읽는 능력",
+        "생산능력과 수요 전망을 비교하는 데이터 분석"
+      ],
+      "terms": [
+        {
+          "term": "D램",
+          "explanation": "데이터를 임시로 저장하는 메모리입니다. 전원이 꺼지면 저장한 정보가 사라지며, 컴퓨터와 서버의 주기억장치로 널리 쓰입니다."
+        },
+        {
+          "term": "공급난",
+          "explanation": "제품을 원하는 수요에 비해 시장에 공급되는 물량이 부족한 상태입니다. 반도체에서는 생산능력, 재고, 수요 변화 등이 영향을 줍니다."
+        },
+        {
+          "term": "메모리 수급",
+          "explanation": "메모리 제품의 공급량과 이를 구매하려는 수요량의 관계를 뜻합니다. 수급 상황은 가격과 생산 계획에 영향을 줄 수 있습니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-14",
+      "aiAnalyzedAt": "2026-12-14T01:07:04.304Z"
+    },
+    {
+      "id": 829,
+      "title": "미래에셋, 글로벌 메모리반도체 ETF 상장 - 한국뉴스투데이",
+      "category": "메모리",
+      "source": "\"반도체 메모리 OR HBM DRAM NAND\" - Google 뉴스",
+      "publishedAt": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91ckRnci1SelpVNGxCTVFNTE93V25KRER0akYwNlA5d0l4N1VORlQ3dDNQRTdqVW55dlV5N3FZWlF0MnlIeGhjaUZTUkRJQWw3ZzRId21iMWFSNW85VVJZUUI1LTRWcWJENjdrWGNNU0tvQk40?oc=5",
+      "summary": "미래에셋, 글로벌 메모리반도체 ETF 상장  한국뉴스투데이",
+      "technicalSignificance": "제목만으로는 ETF의 구체적인 투자 대상, 편입 비중, 상장 시점 등을 확인할 수 없습니다. 기술 개발이나 공정 변화에 관한 뉴스라기보다 글로벌 메모리반도체 산업에 투자하는 금융상품의 상장 소식으로, 메모리 업황과 기업 동향에 대한 투자자 관심을 살펴보는 데 의미가 있습니다.",
+      "careerRelevance": "메모리반도체 기술 직무에 직접 영향을 준다고 보기 어렵습니다. 다만 메모리 시장과 기업의 사업·실적 흐름을 이해하는 역량은 반도체 기업의 전략, 시장 분석, 투자 분석 직무와 연결될 수 있습니다.",
+      "relatedJobs": [
+        "반도체 시장·산업 분석가",
+        "반도체 기업 전략·기획 직무",
+        "반도체 투자 리서치 애널리스트"
+      ],
+      "skillsToLearn": [
+        "DRAM·NAND 등 메모리 제품과 시장 구조 이해",
+        "반도체 기업의 실적 및 사업보고서 분석",
+        "ETF의 구성 종목과 투자 지표를 읽는 능력"
+      ],
+      "terms": [
+        {
+          "term": "ETF",
+          "explanation": "여러 주식이나 자산을 한데 묶어 만든 투자 상품으로, 주식처럼 거래소에서 사고팔 수 있습니다."
+        },
+        {
+          "term": "메모리반도체",
+          "explanation": "데이터를 저장하는 반도체입니다. 대표 제품으로 DRAM과 NAND가 있으며, 각각 주로 작업 중인 데이터와 장기 저장 데이터를 다룹니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-24",
+      "aiAnalyzedAt": "2026-12-23T18:20:47.561Z"
+    },
+    {
+      "id": 563,
+      "title": "AI 서버 수요 급증에 DRAM 가격 상승… 2027년까지 공급 부족 전망 - 올포칩",
+      "category": "메모리",
+      "source": "\"반도체 메모리 OR HBM DRAM NAND\" - Google 뉴스",
+      "publishedAt": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zbFdUZHRub2NzWkdMdW1nRDRQaWxxcFNCMHhXWkFKb2NVaWZMVzQ0T2dabTNaZ3BjUFdad3BfWThpdDFyRGFOT3pzelZ0N0h0cWVydTdXbjRxbDlUdmtpclpXcjJVdw?oc=5",
+      "summary": "AI 서버 수요 급증에 DRAM 가격 상승… 2027년까지 공급 부족 전망  올포칩",
+      "technicalSignificance": "제목은 AI 서버 수요 증가와 DRAM 가격 상승, 2027년까지의 공급 부족 전망을 연결합니다. AI 서버가 메모리 수요를 늘릴 수 있다는 점은 산업적으로 중요하지만, 부족 규모와 대상 제품(DRAM 세부 종류 등), 전망의 근거는 제공된 내용만으로 확인할 수 없습니다.",
+      "careerRelevance": "메모리 수요와 공급 변화는 제품 기획, 생산계획, 공정 운영, 시장 분석 업무와 관련됩니다. 다만 실제로 어떤 제품군의 증설이나 채용이 필요한지는 기사 본문이 없어 판단하기 어렵습니다.",
+      "relatedJobs": [
+        "DRAM 공정·소자 엔지니어",
+        "메모리 제품 기획·시장 분석",
+        "반도체 생산계획·수요예측",
+        "메모리 품질·수율 엔지니어"
+      ],
+      "skillsToLearn": [
+        "DRAM 셀 구조와 동작 원리",
+        "메모리 공정 및 수율의 기초",
+        "수요·공급과 재고 데이터를 분석하는 능력",
+        "AI 서버의 메모리 구성과 데이터 처리 흐름"
+      ],
+      "terms": [
+        {
+          "term": "DRAM",
+          "explanation": "데이터를 빠르게 읽고 쓸 수 있어 컴퓨터와 서버의 작업 공간으로 쓰이는 메모리입니다. 전원이 꺼지면 저장된 데이터가 사라집니다."
+        },
+        {
+          "term": "공급 부족",
+          "explanation": "시장에 필요한 양보다 생산·공급되는 양이 적은 상태입니다. 실제 부족 정도는 제품 종류와 시점에 따라 달라질 수 있습니다."
+        },
+        {
+          "term": "AI 서버",
+          "explanation": "인공지능 모델의 학습이나 추론을 수행하는 서버입니다. 일반적인 서버와 비교해 연산용 칩과 메모리 수요가 클 수 있습니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-12",
+      "aiAnalyzedAt": "2026-12-12T01:02:21.626Z"
+    },
+    {
+      "id": 931,
+      "title": "對中 반도체 수출통제 강화… OCI, 원료 脫中 공급망으로 공략 - 기후에너지데이터뱅크",
+      "category": "장비",
+      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43UnpPa0RLY3g0ZEhRbWpuZjk5c2tjaldhWlFFSDBlU0hRcHpjdmVxc2RWWGxpZVVyVUFrX3d2YzRqYUl5SVFZeXRYaHBIUy01N2tiNGxSSjZWQ2paUXc?oc=5",
+      "summary": "對中 반도체 수출통제 강화… OCI, 원료 脫中 공급망으로 공략  기후에너지데이터뱅크",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 932,
+      "title": "악재 잇따르는 K반도체…中 CXMT 군사기업 명단 제외 파장은? [뉴스Q] - www.newsq.co.kr",
+      "category": "장비",
+      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41TjkxajJPOXVNMk1tVWQxYm9Dd1AyTFRlWmkyWlhLbmc4bk9OR1ZZZy1rVnNaQUppUnk0RTlnc1dGVE40R0RyUTVZUlRqd1BNQzI0c09VelVFUURUeUVZa1ppM1hId3Q0Zmc?oc=5",
+      "summary": "악재 잇따르는 K반도체…中 CXMT 군사기업 명단 제외 파장은? [뉴스Q]  www.newsq.co.kr",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 888,
+      "title": "美 반도체 장비 통제 확대 추진…삼성·SK하이닉스 中 공장 예외 여지 - 글로벌이코노믹",
+      "category": "장비",
+      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
+      "publishedAt": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOXd3QVl2M2RlSTZTeUZibEZ5VVNDMExweUNTSldOb2ZiOHpwSXNGbVpOTVQwZGl1cXpkVW8ydHVWb2pXUVJxLXo2LTFKYW5mWjZFZlc1VXBsRkRPYjlHbUZ2X1FGV3F0c3BkZGZpQ3VwQVgwZHlsSEoxa0VqNWVFMA?oc=5",
+      "summary": "美 반도체 장비 통제 확대 추진…삼성·SK하이닉스 中 공장 예외 여지  글로벌이코노믹",
+      "technicalSignificance": "미국이 반도체 제조 장비 통제 확대를 추진하고, 삼성전자와 SK하이닉스의 중국 공장에는 예외 가능성이 있다는 점이 핵심입니다. 통제 대상 장비와 적용 범위, 예외 조건 및 확정 여부는 제목만으로 확인되지 않아 중국 내 생산과 장비 도입에 미칠 영향을 단정하기 어렵습니다.",
+      "careerRelevance": "장비 도입·운영뿐 아니라 글로벌 생산 거점의 규정 준수와 공급망 관리 업무에도 관련될 수 있습니다. 실제 영향은 통제 세부안과 예외 적용 여부에 따라 달라질 수 있습니다.",
+      "relatedJobs": [
+        "반도체 제조설비 엔지니어",
+        "반도체 공정 엔지니어",
+        "글로벌 반도체 공급망 관리 담당자",
+        "수출통제·규정 준수 담당자"
+      ],
+      "skillsToLearn": [
+        "반도체 제조 장비의 구성과 공정 역할",
+        "반도체 공정 및 생산 라인 기초",
+        "수출통제·공급망 규정 분석",
+        "해외 생산 거점 운영 이해"
+      ],
+      "terms": [
+        {
+          "term": "반도체 제조 장비",
+          "explanation": "웨이퍼에 회로를 만들고 검사하는 반도체 제조 과정에 사용되는 설비를 말합니다."
+        },
+        {
+          "term": "장비 통제",
+          "explanation": "특정 반도체 장비의 수출이나 이전을 제한하거나 허가 대상으로 관리하는 조치입니다. 이 뉴스에서 다루는 구체적인 장비와 조건은 제공된 내용만으로 확인할 수 없습니다."
+        },
+        {
+          "term": "예외 적용",
+          "explanation": "일반적인 규정과 달리 특정 기업이나 시설에는 제한을 달리 적용하는 것을 뜻합니다. 삼성전자와 SK하이닉스의 중국 공장에 실제로 적용될지는 제목만으로 확정할 수 없습니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-28",
+      "aiAnalyzedAt": "2026-12-28T06:39:57.425Z"
+    },
+    {
+      "id": 883,
+      "title": "ASML, 유럽 첫 시총 1조달러 기업 도전…AI 반도체 장비 독점 경쟁력 주목 - 제민일보",
+      "category": "장비",
+      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
+      "publishedAt": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nNms5QTJZMlhYam05V3VWVXFJM1MxOXdLQ0hnbDBuOFJXZ0NCR1FrWEFuaTY2aFhkOWdkU193T19HLVZPZHN2Z05zbHZ4djdSckNXY2dPNXlTb19IV0tmZW5DZXl4Nlk?oc=5",
+      "summary": "ASML, 유럽 첫 시총 1조달러 기업 도전…AI 반도체 장비 독점 경쟁력 주목  제민일보",
+      "technicalSignificance": "제목은 AI 반도체 장비 수요와 ASML의 경쟁력을 조명합니다. ASML은 노광 장비 기업으로 알려져 있으며, 특히 EUV 노광 기술은 첨단 반도체 제조와 관련이 있습니다. 다만 기사 본문이 없어 시가총액 전망의 근거와 구체적인 장비 수요는 확인할 수 없습니다.",
+      "careerRelevance": "노광 장비의 원리와 반도체 제조에서 장비사의 역할을 이해하는 데 참고할 수 있습니다. 장비 개발·설치·유지보수뿐 아니라 공정 엔지니어 직무와도 연관됩니다.",
+      "relatedJobs": [
+        "반도체 장비 개발 엔지니어",
+        "노광 공정 엔지니어",
+        "장비 필드서비스 엔지니어",
+        "반도체 장비 유지보수 엔지니어"
+      ],
+      "skillsToLearn": [
+        "반도체 노광 공정과 리소그래피 기초",
+        "광학·정밀기계·진공 시스템 기초",
+        "장비 제어 및 센서 데이터 해석",
+        "장비 트러블슈팅과 안전 절차"
+      ],
+      "terms": [
+        {
+          "term": "노광",
+          "explanation": "빛을 이용해 웨이퍼 위 감광막에 회로 모양을 옮기는 반도체 제조 공정입니다."
+        },
+        {
+          "term": "EUV",
+          "explanation": "극자외선(Extreme Ultraviolet)을 이용하는 노광 기술입니다. 매우 미세한 회로 패턴을 만드는 데 활용됩니다."
+        },
+        {
+          "term": "장비 독점 경쟁력",
+          "explanation": "특정 장비나 기술을 공급할 수 있는 기업이 제한적이어서 해당 기업의 시장 내 영향력이 커지는 상황을 뜻합니다. 실제 경쟁 구도는 기사 본문 확인이 필요합니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-27",
+      "aiAnalyzedAt": "2026-12-26T17:03:23.757Z"
+    },
+    {
+      "id": 933,
+      "title": "로봇·반도체로 사업 갈아탄다…28개 기업, 1693억원 투자 - 데일리톱텐",
+      "category": "장비",
+      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0RlZaaG95RE4xS1ctV1J5TjdwOVAwU1hlclZNcUVqSHVCWlBqZGp2a3BsNTNxTEY1Rmo0VGZzbHZSMnhNYXJhek93VUZuQmpWWDlzUUc3ekJ1eEhhWXM1Z0NvZFFnd0E?oc=5",
+      "summary": "로봇·반도체로 사업 갈아탄다…28개 기업, 1693억원 투자  데일리톱텐",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 934,
+      "title": "‘엔비디아 천하’에 균열…“내년 구글 AI 반도체 생산량 엔비디아 맞먹어” - 조선일보",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR1Jja3RtWTZvYUtxZ2dxNks4YV9hVjNVVHFDb0MzNzNjQlctdHI3b29NR1NmMU1hRmhMNnNCLXZPWXVMdzFSVWdwOGFydDl0VG9fTFRIZ2hnbjlMZTVwdUVzdmtRRWM3dFZSUlk4cGtDQ1NpclkxMUpPX1BPRVFSTTNOYw?oc=5",
+      "summary": "‘엔비디아 천하’에 균열…“내년 구글 AI 반도체 생산량 엔비디아 맞먹어”  조선일보",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 935,
+      "title": "뇌처럼 학습하고 기억하는 AI 반도체 구현 앞당긴다…전류 조절 범위 34배 넓힌 3차원 인공 시냅스 개발 - 인공지능신문",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xaUhqZm1jbTdPSVZBdzFCVUl3R2hQVm5XMnFORUF5WTNlSng1dHdfdGliY0dpMW1nN3d2aVZ6QWRDb0Z2YjhzWUtxZ015V0x6OXN5eVJxa2p3Z2dYUVJhQmZiWnMyaE0?oc=5",
+      "summary": "뇌처럼 학습하고 기억하는 AI 반도체 구현 앞당긴다…전류 조절 범위 34배 넓힌 3차원 인공 시냅스 개발  인공지능신문",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 936,
+      "title": "“없어서 못 팔았다”…AI가 바꿔놓은 반도체 산업 [2026 반도체 결산] - 매일경제",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zQjVNRmdKRHdsZTkxQkFPZkt3VndPYmtIa0lmYlNRaEsxbjhjNXpMaW5RZklSNVIyMnlWbTZpZmMwMmdIcXMyclBUWWh2T3lIWkNwUGdB?oc=5",
+      "summary": "“없어서 못 팔았다”…AI가 바꿔놓은 반도체 산업 [2026 반도체 결산]  매일경제",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 937,
+      "title": "BNK금융, 금융지주·은행권 최초 국산 AI 반도체 도입 - 전자신문",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YSEFvVk1oUDFDRjlUaXJhTXFaSzRBc0ZlMjdPeEZ2YXp3SUx1TGlvcHYzRkl2amR5OGVDc2xtLVFDdV91Sm1hRTdyLWhNUQ?oc=5",
+      "summary": "BNK금융, 금융지주·은행권 최초 국산 AI 반도체 도입  전자신문",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 938,
+      "title": "올해 마지막 거래일, AI 반도체 규제 우려 속 코스피 하락 개장 - MBC 뉴스",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5WkFHYVJ3cXVaRkRXMnY0ai1hWUhCTUFkMmxXaTZnWl80R2xrTlhaY2Y1SFptajdpMExIRWFOWlM5NVhxaXR0bVpoQTViTWlhZFZydVpuNUJrNVhmcjBObFhfYVpDV3pLZEZ2ZGFXX3d0bFY0d1HSAXZBVV95cUxNVUdJazdUeWVVenJJVnhiNG14U1dIZEhSbnhhaWNtdmJDakRnWjJHdl82MnFRdGFMZVpSSmxyZHZVVk83S0t6bU1OUFJRSk1iUVhpeTl5TEpNRFBjUFA0MWRpYW9HNWFpczZaaWhFQ2VBY21rRjJB?oc=5",
+      "summary": "올해 마지막 거래일, AI 반도체 규제 우려 속 코스피 하락 개장  MBC 뉴스",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 925,
+      "title": "서영학 여수시장, 국가산단 반도체 소재 대전환 '현장 행보' - 광주in",
+      "category": "기업·시장",
+      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
+      "publishedAt": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQU1IcFBINE9LZ3ZiWGxZYTdjUUZJX3ZkblhicnZPTXhHRmJRVzVneFFGUmhMdF95ak1kWGlqMU4tWHloSktnX0lhaUFTT0RyQmwyblFGV2gtcThEcnhVY25vaXlwTnpFZXNaVA?oc=5",
+      "summary": "서영학 여수시장, 국가산단 반도체 소재 대전환 '현장 행보'  광주in",
+      "technicalSignificance": "여수시장이 국가산업단지에서 반도체 소재 분야의 전환을 위한 현장 행보에 나섰다는 내용입니다. 지역 산업단지와 반도체 소재 산업의 연계 가능성을 시사하지만, 구체적인 소재·기업·투자 계획이 제공되지 않아 기술적 변화의 내용과 규모는 판단하기 어렵습니다.",
+      "careerRelevance": "지역 산업단지의 반도체 소재 사업이 실제 투자와 생산으로 이어진다면 소재 개발, 제조, 품질관리 분야의 기회와 관련될 수 있습니다. 다만 기사에 기업명이나 사업 계획이 없어 해당 지역의 채용 수요를 추정할 근거는 부족합니다.",
+      "relatedJobs": [
+        "반도체 소재 개발 엔지니어",
+        "소재 생산·공정 엔지니어",
+        "소재 품질관리 및 분석 엔지니어",
+        "산업단지 투자·사업 기획 담당자"
+      ],
+      "skillsToLearn": [
+        "반도체 소재와 제조 공정의 기초",
+        "재료 분석 및 품질관리 기초",
+        "화학·재료 분야의 실험 및 데이터 해석 역량",
+        "지역 산업 투자와 공급망 구조에 대한 이해"
+      ],
+      "terms": [
+        {
+          "term": "반도체 소재",
+          "explanation": "반도체를 만들거나 제조 공정에 사용하는 재료를 뜻합니다. 어떤 소재가 기사에서 다뤄졌는지는 제공된 내용만으로 확인할 수 없습니다."
+        },
+        {
+          "term": "국가산업단지",
+          "explanation": "국가 차원에서 산업시설과 기업을 집적·육성하기 위해 조성한 산업단지입니다. 해당 단지의 구체적인 반도체 소재 관련 시설이나 기업은 기사 요약에 나와 있지 않습니다."
+        },
+        {
+          "term": "대전환",
+          "explanation": "산업의 방향이나 구조를 크게 바꾸려는 것을 뜻하는 표현입니다. 이 기사에서 어떤 사업이나 기술 변화를 가리키는지는 추가 정보가 필요합니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-30",
+      "aiAnalyzedAt": "2026-12-29T19:54:51.735Z"
+    },
+    {
+      "id": 624,
+      "title": "반도체산업지원실장에 주은기 전 삼성전자 부사장 과학기술수석에 전용주 전 SK하이닉스 상무 임명 - 더코리아",
+      "category": "기업·시장",
+      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
+      "publishedAt": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qQV9FNFFfVHc4RjVTYlZuZ2ZkNmdwbDFRRDRWTHNRZDB1S3A1QTc5ZDB2SXE1TGNxV3AyM294S1J3Tmo3b1lvMjgyRQ?oc=5",
+      "summary": "반도체산업지원실장에 주은기 전 삼성전자 부사장 과학기술수석에 전용주 전 SK하이닉스 상무 임명  더코리아",
+      "technicalSignificance": "반도체 업계 경력을 가진 인사가 반도체산업지원실장과 과학기술수석에 임명됐다는 내용입니다. 산업 지원과 과학기술 정책에 업계 경험이 반영될 가능성은 있지만, 담당 업무와 구체적인 정책은 제목만으로 확인하기 어려워 정보가 부족합니다.",
+      "careerRelevance": "반도체 산업 정책, 정부 지원 사업, 산학연 협력 등 기업 외부의 산업 생태계 관련 진로와 연결됩니다. 임명 사실만으로 지원 사업의 확대나 채용 변화를 예측할 수는 없습니다.",
+      "relatedJobs": [
+        "반도체 산업·기술 정책 연구원",
+        "정부 지원 사업 기획 및 운영 담당자",
+        "반도체 기업 대외협력·정부관계 담당자",
+        "산학연 협력 및 사업개발 담당자"
+      ],
+      "skillsToLearn": [
+        "반도체 산업 구조와 공급망 이해",
+        "산업·과학기술 정책 및 지원 사업 분석",
+        "사업 기획서 작성과 이해관계자 협업",
+        "반도체 기업의 주요 공정과 기술 용어 이해"
+      ],
+      "terms": [
+        {
+          "term": "반도체산업지원실",
+          "explanation": "명칭상 반도체 산업을 지원하는 조직을 가리킵니다. 기사 제목에는 조직의 구체적인 권한이나 사업 내용이 제시되지 않았습니다."
+        },
+        {
+          "term": "과학기술수석",
+          "explanation": "정부의 과학기술 관련 정책이나 현안을 다루는 직책을 뜻합니다. 실제 담당 범위는 조직과 직무 설명을 확인해야 합니다."
+        },
+        {
+          "term": "산업 생태계",
+          "explanation": "반도체 기업뿐 아니라 소재·부품·장비 업체, 연구기관, 대학, 정부 등이 서로 연결되어 산업을 이루는 구조입니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-20",
+      "aiAnalyzedAt": "2026-12-19T16:11:40.454Z"
+    },
+    {
+      "id": 622,
+      "title": "[3대 메가프로젝트 성패 기로①] 반도체 ‘인프라 투자’·‘칩 상용화’는 기업에 맡겨야 - 시사저널e",
+      "category": "기업·시장",
+      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
+      "publishedAt": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oT3NTWlo0dUlNQnk5QWVwVmZZLUIwV2NkTzVGUjZrcmtqWGVNbFBncl92Z3BjaTJpMWxybFl0ZGhLd0owanlGNXFKbHMyalZtTkFoMWNJek9BZ2YtNllKZmN6UUkyMTBvb3VuclhBZjJfQdIBdkFVX3lxTE9qSVNwR2Ntclh3elgzZlczQmRvcWJQaVlFWVBhd2NfbGllLWw2NG1FVDgwRDFqcEpLX0dwS29NaWtfakoydUxUOTdiQ3BBRkY0Y1pXTE1keEdPTXNSZHBKNjNfNUIyVkd1RnBqV1d5WktBWHUzTHc?oc=5",
+      "summary": "[3대 메가프로젝트 성패 기로①] 반도체 ‘인프라 투자’·‘칩 상용화’는 기업에 맡겨야  시사저널e",
+      "technicalSignificance": "반도체 메가프로젝트에서 인프라 투자와 칩 상용화를 기업에 맡겨야 한다는 정책·산업 관련 주장입니다. 제목만으로는 어떤 프로젝트나 지원 방안을 다루는지 알 수 없어 기술적 세부사항이나 주장 근거를 평가하기 어렵습니다.",
+      "careerRelevance": "반도체 생산 인프라 구축, 칩 제품화, 사업화 전략과 관련된 직무를 생각해볼 수 있습니다. 정부와 기업의 역할 분담은 산업 환경에 영향을 줄 수 있지만, 기사 제목만으로 구체적인 취업 영향은 판단하기 어렵습니다.",
+      "relatedJobs": [
+        "반도체 생산·시설 인프라 엔지니어",
+        "반도체 제품기획·사업화 담당자",
+        "칩 설계·검증 엔지니어",
+        "반도체 산업·정책 분석가"
+      ],
+      "skillsToLearn": [
+        "반도체 제조 공정과 생산시설의 기본 구조",
+        "칩 설계부터 검증·양산까지의 제품화 과정",
+        "시장성·원가·수율을 고려한 사업성 분석",
+        "반도체 산업 정책과 공공·민간 투자 구조 이해"
+      ],
+      "terms": [
+        {
+          "term": "인프라 투자",
+          "explanation": "반도체 생산이나 연구를 가능하게 하는 시설·장비·전력·용수 등의 기반에 자금을 투입하는 것입니다."
+        },
+        {
+          "term": "칩 상용화",
+          "explanation": "개발된 반도체를 시험과 검증을 거쳐 실제 고객이 구매하고 사용할 수 있는 제품으로 만드는 과정입니다."
+        },
+        {
+          "term": "메가프로젝트",
+          "explanation": "대규모 자금과 여러 기관·기업의 협력이 필요한 사업을 가리키는 표현입니다. 구체적으로 어떤 사업을 뜻하는지는 제공된 내용만으로 확인할 수 없습니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-19",
+      "aiAnalyzedAt": "2026-12-18T17:01:18.776Z"
+    },
+    {
+      "id": 674,
+      "title": "[심층분석] 인도 AI 시장, 글로벌 빅테크 투자로 인프라 재편…한국 반도체·로봇·데이터센터 기업에 수출 기회 - 뉴스밸류",
+      "category": "기업·시장",
+      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
+      "publishedAt": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2N2NmNHRlVkpPbnNxQjl5WnFZakVxOEl2c1IzS0l3S1pUOTJqYUY1bmpqTXZvNzZVZ0hOSzRORkowZ2VXYXM1RVp3R1hCelZHSnpfOTNDNEkxb3dUUWxnRWUtbTdpZXZWWUE?oc=5",
+      "summary": "[심층분석] 인도 AI 시장, 글로벌 빅테크 투자로 인프라 재편…한국 반도체·로봇·데이터센터 기업에 수출 기회  뉴스밸류",
+      "technicalSignificance": "인도 AI 시장의 성장과 글로벌 기업 투자로 인프라가 재편되고, 한국 기업에 수출 기회가 있을 수 있다는 전망을 담은 제목입니다. 실제 투자 규모, 인프라 구성, 수출 대상 기업이나 제품은 제공된 내용만으로 확인할 수 없어 기회 규모를 판단하기 어렵습니다.",
+      "careerRelevance": "반도체·데이터센터·로봇 분야의 해외 사업개발과 시장분석, 제품 공급 업무와 연관될 수 있습니다. 인도 시장의 구체적인 수요와 규제에 관한 정보는 추가 확인이 필요합니다.",
+      "relatedJobs": [
+        "반도체 해외사업개발·기술영업",
+        "AI 데이터센터 인프라 엔지니어",
+        "로봇 시스템 엔지니어",
+        "해외시장·산업 분석가"
+      ],
+      "skillsToLearn": [
+        "AI 연산 및 데이터센터 인프라의 기본 구조",
+        "반도체·로봇 제품의 시장 및 경쟁 분석",
+        "수출·해외사업 실무와 국가별 규제 조사",
+        "영어를 포함한 국제 협업·기술 커뮤니케이션"
+      ],
+      "terms": [
+        {
+          "term": "AI 인프라",
+          "explanation": "AI 서비스를 학습하고 운영하는 데 필요한 컴퓨팅 장비, 네트워크, 전력, 냉각 및 데이터센터 등의 기반 시설입니다."
+        },
+        {
+          "term": "데이터센터",
+          "explanation": "서버와 네트워크 장비를 모아 데이터를 저장·처리하고 온라인 서비스를 운영하는 시설입니다."
+        },
+        {
+          "term": "수출 기회",
+          "explanation": "해외 시장의 수요에 맞춰 제품이나 서비스를 판매할 가능성을 뜻합니다. 이 뉴스 제목만으로 실제 계약이나 수출이 확정됐다고 볼 수는 없습니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-19",
+      "aiAnalyzedAt": "2026-12-18T17:01:18.776Z"
+    },
+    {
+      "id": 914,
+      "title": "[반도체 패권 中] 삼성전자·SK하이닉스 뒤엔 소부장 있었다…K반도체 숨은 주역들 - 중앙이코노미뉴스",
+      "category": "공정",
+      "source": "\"반도체 제조 공정 OR 반도체 미세공정\" - Google 뉴스",
+      "publishedAt": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKNk5oemkwUWtNUzR6NThLaFlXbzhUNmY5dVhzMWZVazlrRmdrNVNvOERQTldoZnVBanRGNmdaRFN2Mjk3TzhSTl9xTE8wa2Rxc2xEMW1TTmNCallkMzBVUUc3YkQxYUM5TFFPcEF6OGtrZw?oc=5",
+      "summary": "[반도체 패권 中] 삼성전자·SK하이닉스 뒤엔 소부장 있었다…K반도체 숨은 주역들  중앙이코노미뉴스",
+      "technicalSignificance": "제목은 삼성전자와 SK하이닉스의 반도체 경쟁력에 소재·부품·장비(소부장) 기업이 기여한다는 점을 강조합니다. 반도체 제조는 공정 장비뿐 아니라 소재와 부품의 성능·안정성에도 영향을 받습니다. 다만 구체적인 기업, 제품, 공정이나 기술 성과는 제공된 내용만으로 확인할 수 없습니다.",
+      "careerRelevance": "반도체 제조사뿐 아니라 소재·부품·장비 기업에도 다양한 취업 기회가 있음을 보여주는 주제입니다. 다만 기사에 언급된 기업이나 실제 채용 직무는 확인할 수 없어, 특정 기업의 채용 수요를 단정하기는 어렵습니다.",
+      "relatedJobs": [
+        "반도체 공정 엔지니어",
+        "반도체 장비 엔지니어",
+        "반도체 소재·부품 연구개발 엔지니어",
+        "품질·신뢰성 엔지니어"
+      ],
+      "skillsToLearn": [
+        "반도체 제조 공정의 기본 원리",
+        "장비·소재·부품이 공정 결과에 미치는 영향에 대한 이해",
+        "공정 데이터 분석 및 문제 원인 파악",
+        "품질 관리와 신뢰성 평가의 기초"
+      ],
+      "terms": [
+        {
+          "term": "소부장",
+          "explanation": "소재·부품·장비의 줄임말로, 반도체 제조에 필요한 재료와 부품, 생산 장비를 통틀어 이르는 말입니다."
+        },
+        {
+          "term": "반도체 공정",
+          "explanation": "웨이퍼 위에 회로를 만들고 가공해 반도체 칩을 생산하는 여러 단계의 작업입니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-30",
+      "aiAnalyzedAt": "2026-12-29T19:54:10.897Z"
     },
     {
       "id": 926,
@@ -386,153 +957,6 @@
       ],
       "aiAnalyzedDate": "2026-12-28",
       "aiAnalyzedAt": "2026-12-28T06:39:17.749Z"
-    },
-    {
-      "id": 828,
-      "title": "미래에셋자산운용, 글로벌 메모리반도체 ETF 신규 상장 - intn.co.kr",
-      "category": "메모리",
-      "source": "\"반도체 메모리 OR HBM DRAM NAND\" - Google 뉴스",
-      "publishedAt": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84djRvMnJzY0NIa1FhOGVZRm1mbDVWVzViZTFuYk5TUEloeVhCUkVmRlJCa2MzX2hpX3g5bmpULV9NaHNHMEJoaHJsOHlGN0VKanlKYklhV0RzZjBWbE9JWFB2RTQ2UmFMTVE?oc=5",
-      "summary": "미래에셋자산운용, 글로벌 메모리반도체 ETF 신규 상장  intn.co.kr",
-      "technicalSignificance": "제목은 미래에셋자산운용이 글로벌 메모리반도체 ETF를 신규 상장한다고 전합니다. 이는 메모리반도체 산업에 투자하는 금융상품이 추가된다는 의미이며, 그 자체가 새로운 반도체 기술이나 생산능력의 변화를 뜻하지는 않습니다. ETF의 편입 종목, 비중, 투자 지역 및 운용 방식은 제공된 내용만으로 확인할 수 없습니다.",
-      "careerRelevance": "반도체 공학 직무보다는 반도체 산업·기업 분석, 금융상품 운용 및 투자 리서치와 관련성이 높습니다. 반도체 기술과 시장 구조를 이해하면 투자 분석에 도움이 될 수 있지만, 특정 종목이나 투자 성과를 추정할 근거는 없습니다.",
-      "relatedJobs": [
-        "반도체 산업·기업 애널리스트",
-        "ETF 및 자산운용 상품 기획",
-        "투자 리서치",
-        "반도체 시장 분석"
-      ],
-      "skillsToLearn": [
-        "DRAM·NAND 등 메모리 제품과 시장 구조 이해",
-        "반도체 기업의 실적 및 산업 지표 분석",
-        "ETF의 구성·추종 지수·운용 방식 이해",
-        "재무제표와 투자 위험 분석 기초"
-      ],
-      "terms": [
-        {
-          "term": "ETF",
-          "explanation": "여러 자산을 담아 특정 지수나 투자 주제를 따라가도록 만든 펀드로, 주식처럼 거래소에서 사고팔 수 있습니다."
-        },
-        {
-          "term": "메모리반도체",
-          "explanation": "데이터를 저장하는 반도체입니다. DRAM과 NAND 플래시 등이 대표적이며, 제품별 용도와 특성이 다릅니다."
-        },
-        {
-          "term": "편입 종목",
-          "explanation": "ETF가 실제로 보유하는 주식이나 자산입니다. 이 ETF의 구체적인 편입 종목과 비중은 제공된 내용만으로 알 수 없습니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-24",
-      "aiAnalyzedAt": "2026-12-23T18:20:30.437Z"
-    },
-    {
-      "id": 767,
-      "title": "HBM부터 HDD까지 한 번...'TIGER 글로벌 메모리반도체 TOP10 ETF' - CNews",
-      "category": "메모리",
-      "source": "\"반도체 메모리 OR HBM DRAM NAND\" - Google 뉴스",
-      "publishedAt": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXcnI4MUpnSXNEZGU4alkxRDc0VGNCTVFWNEFPeTdrb1puWUhOVXhhc2dDMl9Ca3pxZFRPSWVDZXptRTZOZzAwZ0RteUo2TW51ak1PbDZNOElncU5ldEM2WmFVMC01RE43SUZpeFVXd2h0RXBmalRZ?oc=5",
-      "summary": "HBM부터 HDD까지 한 번...'TIGER 글로벌 메모리반도체 TOP10 ETF'  CNews",
-      "technicalSignificance": "제목은 HBM부터 HDD까지 관련 기업이나 제품에 투자하는 글로벌 메모리 반도체 ETF를 소개합니다. 기술 뉴스라기보다는 투자 상품에 관한 내용이며, ETF의 실제 편입 종목과 비중은 본문이 없어 확인할 수 없습니다. HDD는 일반적으로 자기 디스크에 데이터를 저장하는 장치이므로 반도체 메모리와는 저장 방식이 다릅니다.",
-      "careerRelevance": "반도체 취업과 직접 연결되는 기술·채용 정보는 제목에서 확인되지 않습니다. 다만 메모리 산업의 기업과 제품군을 조사하는 과정은 산업 동향을 이해하는 데 참고가 될 수 있습니다.",
-      "relatedJobs": [
-        "메모리 반도체 시장 분석가",
-        "반도체 기업 리서치 애널리스트",
-        "메모리 제품 기획 담당자"
-      ],
-      "skillsToLearn": [
-        "DRAM·NAND·HBM의 기본 구조와 용도",
-        "메모리 반도체 기업의 사업 구조 분석",
-        "ETF의 편입 종목과 비중을 확인하는 방법",
-        "반도체 산업 지표와 투자 위험을 구분하는 능력"
-      ],
-      "terms": [
-        {
-          "term": "ETF",
-          "explanation": "여러 자산을 묶어 만든 투자 상품으로, 주식처럼 거래소에서 사고팔 수 있습니다."
-        },
-        {
-          "term": "HBM",
-          "explanation": "여러 DRAM 칩을 쌓아 높은 데이터 전송 대역폭을 제공하는 메모리입니다."
-        },
-        {
-          "term": "HDD",
-          "explanation": "회전하는 자기 디스크에 데이터를 기록하는 저장 장치로, 반도체 메모리와는 다른 방식으로 정보를 저장합니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-22",
-      "aiAnalyzedAt": "2026-12-21T20:30:46.608Z"
-    },
-    {
-      "id": 829,
-      "title": "미래에셋, 글로벌 메모리반도체 ETF 상장 - 한국뉴스투데이",
-      "category": "메모리",
-      "source": "\"반도체 메모리 OR HBM DRAM NAND\" - Google 뉴스",
-      "publishedAt": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91ckRnci1SelpVNGxCTVFNTE93V25KRER0akYwNlA5d0l4N1VORlQ3dDNQRTdqVW55dlV5N3FZWlF0MnlIeGhjaUZTUkRJQWw3ZzRId21iMWFSNW85VVJZUUI1LTRWcWJENjdrWGNNU0tvQk40?oc=5",
-      "summary": "미래에셋, 글로벌 메모리반도체 ETF 상장  한국뉴스투데이",
-      "technicalSignificance": "제목만으로는 ETF의 구체적인 투자 대상, 편입 비중, 상장 시점 등을 확인할 수 없습니다. 기술 개발이나 공정 변화에 관한 뉴스라기보다 글로벌 메모리반도체 산업에 투자하는 금융상품의 상장 소식으로, 메모리 업황과 기업 동향에 대한 투자자 관심을 살펴보는 데 의미가 있습니다.",
-      "careerRelevance": "메모리반도체 기술 직무에 직접 영향을 준다고 보기 어렵습니다. 다만 메모리 시장과 기업의 사업·실적 흐름을 이해하는 역량은 반도체 기업의 전략, 시장 분석, 투자 분석 직무와 연결될 수 있습니다.",
-      "relatedJobs": [
-        "반도체 시장·산업 분석가",
-        "반도체 기업 전략·기획 직무",
-        "반도체 투자 리서치 애널리스트"
-      ],
-      "skillsToLearn": [
-        "DRAM·NAND 등 메모리 제품과 시장 구조 이해",
-        "반도체 기업의 실적 및 사업보고서 분석",
-        "ETF의 구성 종목과 투자 지표를 읽는 능력"
-      ],
-      "terms": [
-        {
-          "term": "ETF",
-          "explanation": "여러 주식이나 자산을 한데 묶어 만든 투자 상품으로, 주식처럼 거래소에서 사고팔 수 있습니다."
-        },
-        {
-          "term": "메모리반도체",
-          "explanation": "데이터를 저장하는 반도체입니다. 대표 제품으로 DRAM과 NAND가 있으며, 각각 주로 작업 중인 데이터와 장기 저장 데이터를 다룹니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-24",
-      "aiAnalyzedAt": "2026-12-23T18:20:47.561Z"
-    },
-    {
-      "id": 602,
-      "title": "D램 메모리 공급난, 예상보다 빨리 종료될까 - 중소기업투데이",
-      "category": "메모리",
-      "source": "\"반도체 메모리 OR HBM DRAM NAND\" - Google 뉴스",
-      "publishedAt": "2026-12-11",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xZ05LT2VObmlWVDRoTFN6aGs0aFlvampoMnc4UnBfWmwydDg5aHpOMWlqVGdKODdzODBVcEc2OVh5RkI2VlhoOFd2ZFhxeHdWZWtSOFZKempmb2NvdGNWOG1IZkl2a3Bw0gFsQVVfeXFMT2phV2I4SHJPU09RakgzN29LbndRUmVxci05cDMzZ3pFdjVISFRPM0hONmgyWDNFYzlVRmF5QWpyQzhKQXZDSG1uY2NhM2RPWXAwdXF0N3dVRUhHSEJlNm1OWWRVb1RFRThLYWhq?oc=5",
-      "summary": "D램 메모리 공급난, 예상보다 빨리 종료될까  중소기업투데이",
-      "technicalSignificance": "제목은 D램 공급난이 예상보다 빨리 끝날 가능성을 제기하지만, 공급·수요 전망이나 원인에 관한 구체적인 내용은 제공되지 않았습니다. 공급난 완화 여부는 생산능력, 재고, 고객 수요 변화에 따라 메모리 가격과 생산 계획에 영향을 줄 수 있습니다.",
-      "careerRelevance": "메모리 제조와 공급 계획, 시장 분석 직무와 관련이 있습니다. 다만 기사 본문이 없어 공급난 종료의 근거나 시점, 기업별 영향은 판단하기 어렵습니다.",
-      "relatedJobs": [
-        "D램 공정·소자 엔지니어",
-        "메모리 생산·수요 계획 담당자",
-        "반도체 시장·산업 분석가"
-      ],
-      "skillsToLearn": [
-        "D램 셀 구조와 제조 공정의 기초",
-        "메모리 수급·재고·가격 지표를 읽는 능력",
-        "생산능력과 수요 전망을 비교하는 데이터 분석"
-      ],
-      "terms": [
-        {
-          "term": "D램",
-          "explanation": "데이터를 임시로 저장하는 메모리입니다. 전원이 꺼지면 저장한 정보가 사라지며, 컴퓨터와 서버의 주기억장치로 널리 쓰입니다."
-        },
-        {
-          "term": "공급난",
-          "explanation": "제품을 원하는 수요에 비해 시장에 공급되는 물량이 부족한 상태입니다. 반도체에서는 생산능력, 재고, 수요 변화 등이 영향을 줍니다."
-        },
-        {
-          "term": "메모리 수급",
-          "explanation": "메모리 제품의 공급량과 이를 구매하려는 수요량의 관계를 뜻합니다. 수급 상황은 가격과 생산 계획에 영향을 줄 수 있습니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-14",
-      "aiAnalyzedAt": "2026-12-14T01:07:04.304Z"
     },
     {
       "id": 294,
@@ -957,162 +1381,6 @@
       "aiAnalyzedAt": "2026-12-29T19:54:51.735Z"
     },
     {
-      "id": 925,
-      "title": "서영학 여수시장, 국가산단 반도체 소재 대전환 '현장 행보' - 광주in",
-      "category": "기업·시장",
-      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
-      "publishedAt": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQU1IcFBINE9LZ3ZiWGxZYTdjUUZJX3ZkblhicnZPTXhHRmJRVzVneFFGUmhMdF95ak1kWGlqMU4tWHloSktnX0lhaUFTT0RyQmwyblFGV2gtcThEcnhVY25vaXlwTnpFZXNaVA?oc=5",
-      "summary": "서영학 여수시장, 국가산단 반도체 소재 대전환 '현장 행보'  광주in",
-      "technicalSignificance": "여수시장이 국가산업단지에서 반도체 소재 분야의 전환을 위한 현장 행보에 나섰다는 내용입니다. 지역 산업단지와 반도체 소재 산업의 연계 가능성을 시사하지만, 구체적인 소재·기업·투자 계획이 제공되지 않아 기술적 변화의 내용과 규모는 판단하기 어렵습니다.",
-      "careerRelevance": "지역 산업단지의 반도체 소재 사업이 실제 투자와 생산으로 이어진다면 소재 개발, 제조, 품질관리 분야의 기회와 관련될 수 있습니다. 다만 기사에 기업명이나 사업 계획이 없어 해당 지역의 채용 수요를 추정할 근거는 부족합니다.",
-      "relatedJobs": [
-        "반도체 소재 개발 엔지니어",
-        "소재 생산·공정 엔지니어",
-        "소재 품질관리 및 분석 엔지니어",
-        "산업단지 투자·사업 기획 담당자"
-      ],
-      "skillsToLearn": [
-        "반도체 소재와 제조 공정의 기초",
-        "재료 분석 및 품질관리 기초",
-        "화학·재료 분야의 실험 및 데이터 해석 역량",
-        "지역 산업 투자와 공급망 구조에 대한 이해"
-      ],
-      "terms": [
-        {
-          "term": "반도체 소재",
-          "explanation": "반도체를 만들거나 제조 공정에 사용하는 재료를 뜻합니다. 어떤 소재가 기사에서 다뤄졌는지는 제공된 내용만으로 확인할 수 없습니다."
-        },
-        {
-          "term": "국가산업단지",
-          "explanation": "국가 차원에서 산업시설과 기업을 집적·육성하기 위해 조성한 산업단지입니다. 해당 단지의 구체적인 반도체 소재 관련 시설이나 기업은 기사 요약에 나와 있지 않습니다."
-        },
-        {
-          "term": "대전환",
-          "explanation": "산업의 방향이나 구조를 크게 바꾸려는 것을 뜻하는 표현입니다. 이 기사에서 어떤 사업이나 기술 변화를 가리키는지는 추가 정보가 필요합니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-30",
-      "aiAnalyzedAt": "2026-12-29T19:54:51.735Z"
-    },
-    {
-      "id": 624,
-      "title": "반도체산업지원실장에 주은기 전 삼성전자 부사장 과학기술수석에 전용주 전 SK하이닉스 상무 임명 - 더코리아",
-      "category": "기업·시장",
-      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
-      "publishedAt": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qQV9FNFFfVHc4RjVTYlZuZ2ZkNmdwbDFRRDRWTHNRZDB1S3A1QTc5ZDB2SXE1TGNxV3AyM294S1J3Tmo3b1lvMjgyRQ?oc=5",
-      "summary": "반도체산업지원실장에 주은기 전 삼성전자 부사장 과학기술수석에 전용주 전 SK하이닉스 상무 임명  더코리아",
-      "technicalSignificance": "반도체 업계 경력을 가진 인사가 반도체산업지원실장과 과학기술수석에 임명됐다는 내용입니다. 산업 지원과 과학기술 정책에 업계 경험이 반영될 가능성은 있지만, 담당 업무와 구체적인 정책은 제목만으로 확인하기 어려워 정보가 부족합니다.",
-      "careerRelevance": "반도체 산업 정책, 정부 지원 사업, 산학연 협력 등 기업 외부의 산업 생태계 관련 진로와 연결됩니다. 임명 사실만으로 지원 사업의 확대나 채용 변화를 예측할 수는 없습니다.",
-      "relatedJobs": [
-        "반도체 산업·기술 정책 연구원",
-        "정부 지원 사업 기획 및 운영 담당자",
-        "반도체 기업 대외협력·정부관계 담당자",
-        "산학연 협력 및 사업개발 담당자"
-      ],
-      "skillsToLearn": [
-        "반도체 산업 구조와 공급망 이해",
-        "산업·과학기술 정책 및 지원 사업 분석",
-        "사업 기획서 작성과 이해관계자 협업",
-        "반도체 기업의 주요 공정과 기술 용어 이해"
-      ],
-      "terms": [
-        {
-          "term": "반도체산업지원실",
-          "explanation": "명칭상 반도체 산업을 지원하는 조직을 가리킵니다. 기사 제목에는 조직의 구체적인 권한이나 사업 내용이 제시되지 않았습니다."
-        },
-        {
-          "term": "과학기술수석",
-          "explanation": "정부의 과학기술 관련 정책이나 현안을 다루는 직책을 뜻합니다. 실제 담당 범위는 조직과 직무 설명을 확인해야 합니다."
-        },
-        {
-          "term": "산업 생태계",
-          "explanation": "반도체 기업뿐 아니라 소재·부품·장비 업체, 연구기관, 대학, 정부 등이 서로 연결되어 산업을 이루는 구조입니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-20",
-      "aiAnalyzedAt": "2026-12-19T16:11:40.454Z"
-    },
-    {
-      "id": 622,
-      "title": "[3대 메가프로젝트 성패 기로①] 반도체 ‘인프라 투자’·‘칩 상용화’는 기업에 맡겨야 - 시사저널e",
-      "category": "기업·시장",
-      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
-      "publishedAt": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oT3NTWlo0dUlNQnk5QWVwVmZZLUIwV2NkTzVGUjZrcmtqWGVNbFBncl92Z3BjaTJpMWxybFl0ZGhLd0owanlGNXFKbHMyalZtTkFoMWNJek9BZ2YtNllKZmN6UUkyMTBvb3VuclhBZjJfQdIBdkFVX3lxTE9qSVNwR2Ntclh3elgzZlczQmRvcWJQaVlFWVBhd2NfbGllLWw2NG1FVDgwRDFqcEpLX0dwS29NaWtfakoydUxUOTdiQ3BBRkY0Y1pXTE1keEdPTXNSZHBKNjNfNUIyVkd1RnBqV1d5WktBWHUzTHc?oc=5",
-      "summary": "[3대 메가프로젝트 성패 기로①] 반도체 ‘인프라 투자’·‘칩 상용화’는 기업에 맡겨야  시사저널e",
-      "technicalSignificance": "반도체 메가프로젝트에서 인프라 투자와 칩 상용화를 기업에 맡겨야 한다는 정책·산업 관련 주장입니다. 제목만으로는 어떤 프로젝트나 지원 방안을 다루는지 알 수 없어 기술적 세부사항이나 주장 근거를 평가하기 어렵습니다.",
-      "careerRelevance": "반도체 생산 인프라 구축, 칩 제품화, 사업화 전략과 관련된 직무를 생각해볼 수 있습니다. 정부와 기업의 역할 분담은 산업 환경에 영향을 줄 수 있지만, 기사 제목만으로 구체적인 취업 영향은 판단하기 어렵습니다.",
-      "relatedJobs": [
-        "반도체 생산·시설 인프라 엔지니어",
-        "반도체 제품기획·사업화 담당자",
-        "칩 설계·검증 엔지니어",
-        "반도체 산업·정책 분석가"
-      ],
-      "skillsToLearn": [
-        "반도체 제조 공정과 생산시설의 기본 구조",
-        "칩 설계부터 검증·양산까지의 제품화 과정",
-        "시장성·원가·수율을 고려한 사업성 분석",
-        "반도체 산업 정책과 공공·민간 투자 구조 이해"
-      ],
-      "terms": [
-        {
-          "term": "인프라 투자",
-          "explanation": "반도체 생산이나 연구를 가능하게 하는 시설·장비·전력·용수 등의 기반에 자금을 투입하는 것입니다."
-        },
-        {
-          "term": "칩 상용화",
-          "explanation": "개발된 반도체를 시험과 검증을 거쳐 실제 고객이 구매하고 사용할 수 있는 제품으로 만드는 과정입니다."
-        },
-        {
-          "term": "메가프로젝트",
-          "explanation": "대규모 자금과 여러 기관·기업의 협력이 필요한 사업을 가리키는 표현입니다. 구체적으로 어떤 사업을 뜻하는지는 제공된 내용만으로 확인할 수 없습니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-19",
-      "aiAnalyzedAt": "2026-12-18T17:01:18.776Z"
-    },
-    {
-      "id": 674,
-      "title": "[심층분석] 인도 AI 시장, 글로벌 빅테크 투자로 인프라 재편…한국 반도체·로봇·데이터센터 기업에 수출 기회 - 뉴스밸류",
-      "category": "기업·시장",
-      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
-      "publishedAt": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2N2NmNHRlVkpPbnNxQjl5WnFZakVxOEl2c1IzS0l3S1pUOTJqYUY1bmpqTXZvNzZVZ0hOSzRORkowZ2VXYXM1RVp3R1hCelZHSnpfOTNDNEkxb3dUUWxnRWUtbTdpZXZWWUE?oc=5",
-      "summary": "[심층분석] 인도 AI 시장, 글로벌 빅테크 투자로 인프라 재편…한국 반도체·로봇·데이터센터 기업에 수출 기회  뉴스밸류",
-      "technicalSignificance": "인도 AI 시장의 성장과 글로벌 기업 투자로 인프라가 재편되고, 한국 기업에 수출 기회가 있을 수 있다는 전망을 담은 제목입니다. 실제 투자 규모, 인프라 구성, 수출 대상 기업이나 제품은 제공된 내용만으로 확인할 수 없어 기회 규모를 판단하기 어렵습니다.",
-      "careerRelevance": "반도체·데이터센터·로봇 분야의 해외 사업개발과 시장분석, 제품 공급 업무와 연관될 수 있습니다. 인도 시장의 구체적인 수요와 규제에 관한 정보는 추가 확인이 필요합니다.",
-      "relatedJobs": [
-        "반도체 해외사업개발·기술영업",
-        "AI 데이터센터 인프라 엔지니어",
-        "로봇 시스템 엔지니어",
-        "해외시장·산업 분석가"
-      ],
-      "skillsToLearn": [
-        "AI 연산 및 데이터센터 인프라의 기본 구조",
-        "반도체·로봇 제품의 시장 및 경쟁 분석",
-        "수출·해외사업 실무와 국가별 규제 조사",
-        "영어를 포함한 국제 협업·기술 커뮤니케이션"
-      ],
-      "terms": [
-        {
-          "term": "AI 인프라",
-          "explanation": "AI 서비스를 학습하고 운영하는 데 필요한 컴퓨팅 장비, 네트워크, 전력, 냉각 및 데이터센터 등의 기반 시설입니다."
-        },
-        {
-          "term": "데이터센터",
-          "explanation": "서버와 네트워크 장비를 모아 데이터를 저장·처리하고 온라인 서비스를 운영하는 시설입니다."
-        },
-        {
-          "term": "수출 기회",
-          "explanation": "해외 시장의 수요에 맞춰 제품이나 서비스를 판매할 가능성을 뜻합니다. 이 뉴스 제목만으로 실제 계약이나 수출이 확정됐다고 볼 수는 없습니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-19",
-      "aiAnalyzedAt": "2026-12-18T17:01:18.776Z"
-    },
-    {
       "id": 458,
       "title": "[글로컬픽] 전남광주, ‘반도체 전문가’ 주은기·전용주 전면 배치 - MTN 머니투데이방송",
       "category": "기업·시장",
@@ -1303,45 +1571,6 @@
       "aiAnalyzedAt": "2026-12-22T18:26:29.097Z"
     },
     {
-      "id": 786,
-      "title": "반도체 불량 유발 초미세 입자, 고무도장 찍듯 골라 제거한다 - 전자신문",
-      "category": "공정",
-      "source": "\"반도체 제조 공정 OR 반도체 미세공정\" - Google 뉴스",
-      "publishedAt": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85WV9LZGZQRHFXTURJbjcyR3BTUE1HQjBlR0txdFJBLWFXakVmdW5EWHFuT29ZdmxQQlhDOTZNUkc0ZVRSdGdFd3pHWXMyQQ?oc=5",
-      "summary": "반도체 불량 유발 초미세 입자, 고무도장 찍듯 골라 제거한다  전자신문",
-      "technicalSignificance": "제목은 고무도장처럼 입자를 골라 제거하는 방식을 제시한다. 반도체 기판에서 불량을 유발하는 입자를 선택적으로 제거할 수 있다면 오염 관리에 도움이 될 수 있다. 다만 제목 외의 기술 설명이 없어 실제 제거 원리, 기판 손상 여부, 성능은 알 수 없다.",
-      "careerRelevance": "입자 결함을 줄이는 기술은 세정·결함 분석·수율 개선 업무와 연결된다. 기술의 개발 단계와 양산 적용 가능성은 제공된 정보만으로 판단하기 어렵다.",
-      "relatedJobs": [
-        "반도체 공정 엔지니어",
-        "결함 분석 엔지니어",
-        "세정 공정 엔지니어",
-        "수율 개선 엔지니어"
-      ],
-      "skillsToLearn": [
-        "반도체 표면 결함의 종류와 발생 원인",
-        "세정 공정 및 입자 제거 방식의 기초",
-        "현미경·표면 분석 등 결함 확인 방법",
-        "공정 조건 변화에 따른 결함 및 수율 데이터 해석"
-      ],
-      "terms": [
-        {
-          "term": "불량 유발 입자",
-          "explanation": "기판에 붙어 회로 형성이나 후속 공정을 방해해 제품 결함의 원인이 될 수 있는 작은 입자다."
-        },
-        {
-          "term": "고무도장 방식",
-          "explanation": "도장을 눌렀다 떼듯 표면과 접촉해 물질을 옮기거나 제거하는 방식을 비유한 표현이다. 실제 장치의 재료와 작동 조건은 제목만으로 알 수 없다."
-        },
-        {
-          "term": "결함 분석",
-          "explanation": "반도체 제조 중 생긴 이상이나 불량의 위치·종류·원인을 확인해 공정 개선에 활용하는 작업이다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-23",
-      "aiAnalyzedAt": "2026-12-22T18:26:29.097Z"
-    },
-    {
       "id": 896,
       "title": "도레이첨단소재, 고분자학회와 산학 협력…반도체 패키징·AI 소재 승부 - 파이낸셜포스트",
       "category": "패키징",
@@ -1496,45 +1725,6 @@
       ],
       "aiAnalyzedDate": "2026-12-29",
       "aiAnalyzedAt": "2026-12-28T22:22:08.323Z"
-    },
-    {
-      "id": 888,
-      "title": "美 반도체 장비 통제 확대 추진…삼성·SK하이닉스 中 공장 예외 여지 - 글로벌이코노믹",
-      "category": "장비",
-      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
-      "publishedAt": "2026-12-26",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOXd3QVl2M2RlSTZTeUZibEZ5VVNDMExweUNTSldOb2ZiOHpwSXNGbVpOTVQwZGl1cXpkVW8ydHVWb2pXUVJxLXo2LTFKYW5mWjZFZlc1VXBsRkRPYjlHbUZ2X1FGV3F0c3BkZGZpQ3VwQVgwZHlsSEoxa0VqNWVFMA?oc=5",
-      "summary": "美 반도체 장비 통제 확대 추진…삼성·SK하이닉스 中 공장 예외 여지  글로벌이코노믹",
-      "technicalSignificance": "미국이 반도체 제조 장비 통제 확대를 추진하고, 삼성전자와 SK하이닉스의 중국 공장에는 예외 가능성이 있다는 점이 핵심입니다. 통제 대상 장비와 적용 범위, 예외 조건 및 확정 여부는 제목만으로 확인되지 않아 중국 내 생산과 장비 도입에 미칠 영향을 단정하기 어렵습니다.",
-      "careerRelevance": "장비 도입·운영뿐 아니라 글로벌 생산 거점의 규정 준수와 공급망 관리 업무에도 관련될 수 있습니다. 실제 영향은 통제 세부안과 예외 적용 여부에 따라 달라질 수 있습니다.",
-      "relatedJobs": [
-        "반도체 제조설비 엔지니어",
-        "반도체 공정 엔지니어",
-        "글로벌 반도체 공급망 관리 담당자",
-        "수출통제·규정 준수 담당자"
-      ],
-      "skillsToLearn": [
-        "반도체 제조 장비의 구성과 공정 역할",
-        "반도체 공정 및 생산 라인 기초",
-        "수출통제·공급망 규정 분석",
-        "해외 생산 거점 운영 이해"
-      ],
-      "terms": [
-        {
-          "term": "반도체 제조 장비",
-          "explanation": "웨이퍼에 회로를 만들고 검사하는 반도체 제조 과정에 사용되는 설비를 말합니다."
-        },
-        {
-          "term": "장비 통제",
-          "explanation": "특정 반도체 장비의 수출이나 이전을 제한하거나 허가 대상으로 관리하는 조치입니다. 이 뉴스에서 다루는 구체적인 장비와 조건은 제공된 내용만으로 확인할 수 없습니다."
-        },
-        {
-          "term": "예외 적용",
-          "explanation": "일반적인 규정과 달리 특정 기업이나 시설에는 제한을 달리 적용하는 것을 뜻합니다. 삼성전자와 SK하이닉스의 중국 공장에 실제로 적용될지는 제목만으로 확정할 수 없습니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-28",
-      "aiAnalyzedAt": "2026-12-28T06:39:57.425Z"
     },
     {
       "id": 899,
@@ -2228,45 +2418,6 @@
       ],
       "aiAnalyzedDate": "2026-12-29",
       "aiAnalyzedAt": "2026-12-28T22:22:29.894Z"
-    },
-    {
-      "id": 883,
-      "title": "ASML, 유럽 첫 시총 1조달러 기업 도전…AI 반도체 장비 독점 경쟁력 주목 - 제민일보",
-      "category": "장비",
-      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
-      "publishedAt": "2026-12-26",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nNms5QTJZMlhYam05V3VWVXFJM1MxOXdLQ0hnbDBuOFJXZ0NCR1FrWEFuaTY2aFhkOWdkU193T19HLVZPZHN2Z05zbHZ4djdSckNXY2dPNXlTb19IV0tmZW5DZXl4Nlk?oc=5",
-      "summary": "ASML, 유럽 첫 시총 1조달러 기업 도전…AI 반도체 장비 독점 경쟁력 주목  제민일보",
-      "technicalSignificance": "제목은 AI 반도체 장비 수요와 ASML의 경쟁력을 조명합니다. ASML은 노광 장비 기업으로 알려져 있으며, 특히 EUV 노광 기술은 첨단 반도체 제조와 관련이 있습니다. 다만 기사 본문이 없어 시가총액 전망의 근거와 구체적인 장비 수요는 확인할 수 없습니다.",
-      "careerRelevance": "노광 장비의 원리와 반도체 제조에서 장비사의 역할을 이해하는 데 참고할 수 있습니다. 장비 개발·설치·유지보수뿐 아니라 공정 엔지니어 직무와도 연관됩니다.",
-      "relatedJobs": [
-        "반도체 장비 개발 엔지니어",
-        "노광 공정 엔지니어",
-        "장비 필드서비스 엔지니어",
-        "반도체 장비 유지보수 엔지니어"
-      ],
-      "skillsToLearn": [
-        "반도체 노광 공정과 리소그래피 기초",
-        "광학·정밀기계·진공 시스템 기초",
-        "장비 제어 및 센서 데이터 해석",
-        "장비 트러블슈팅과 안전 절차"
-      ],
-      "terms": [
-        {
-          "term": "노광",
-          "explanation": "빛을 이용해 웨이퍼 위 감광막에 회로 모양을 옮기는 반도체 제조 공정입니다."
-        },
-        {
-          "term": "EUV",
-          "explanation": "극자외선(Extreme Ultraviolet)을 이용하는 노광 기술입니다. 매우 미세한 회로 패턴을 만드는 데 활용됩니다."
-        },
-        {
-          "term": "장비 독점 경쟁력",
-          "explanation": "특정 장비나 기술을 공급할 수 있는 기업이 제한적이어서 해당 기업의 시장 내 영향력이 커지는 상황을 뜻합니다. 실제 경쟁 구도는 기사 본문 확인이 필요합니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-27",
-      "aiAnalyzedAt": "2026-12-26T17:03:23.757Z"
     },
     {
       "id": 890,
@@ -4984,45 +5135,6 @@
       ],
       "aiAnalyzedDate": "2026-11-29",
       "aiAnalyzedAt": "2026-11-29T00:36:39.408Z"
-    },
-    {
-      "id": 563,
-      "title": "AI 서버 수요 급증에 DRAM 가격 상승… 2027년까지 공급 부족 전망 - 올포칩",
-      "category": "메모리",
-      "source": "\"반도체 메모리 OR HBM DRAM NAND\" - Google 뉴스",
-      "publishedAt": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zbFdUZHRub2NzWkdMdW1nRDRQaWxxcFNCMHhXWkFKb2NVaWZMVzQ0T2dabTNaZ3BjUFdad3BfWThpdDFyRGFOT3pzelZ0N0h0cWVydTdXbjRxbDlUdmtpclpXcjJVdw?oc=5",
-      "summary": "AI 서버 수요 급증에 DRAM 가격 상승… 2027년까지 공급 부족 전망  올포칩",
-      "technicalSignificance": "제목은 AI 서버 수요 증가와 DRAM 가격 상승, 2027년까지의 공급 부족 전망을 연결합니다. AI 서버가 메모리 수요를 늘릴 수 있다는 점은 산업적으로 중요하지만, 부족 규모와 대상 제품(DRAM 세부 종류 등), 전망의 근거는 제공된 내용만으로 확인할 수 없습니다.",
-      "careerRelevance": "메모리 수요와 공급 변화는 제품 기획, 생산계획, 공정 운영, 시장 분석 업무와 관련됩니다. 다만 실제로 어떤 제품군의 증설이나 채용이 필요한지는 기사 본문이 없어 판단하기 어렵습니다.",
-      "relatedJobs": [
-        "DRAM 공정·소자 엔지니어",
-        "메모리 제품 기획·시장 분석",
-        "반도체 생산계획·수요예측",
-        "메모리 품질·수율 엔지니어"
-      ],
-      "skillsToLearn": [
-        "DRAM 셀 구조와 동작 원리",
-        "메모리 공정 및 수율의 기초",
-        "수요·공급과 재고 데이터를 분석하는 능력",
-        "AI 서버의 메모리 구성과 데이터 처리 흐름"
-      ],
-      "terms": [
-        {
-          "term": "DRAM",
-          "explanation": "데이터를 빠르게 읽고 쓸 수 있어 컴퓨터와 서버의 작업 공간으로 쓰이는 메모리입니다. 전원이 꺼지면 저장된 데이터가 사라집니다."
-        },
-        {
-          "term": "공급 부족",
-          "explanation": "시장에 필요한 양보다 생산·공급되는 양이 적은 상태입니다. 실제 부족 정도는 제품 종류와 시점에 따라 달라질 수 있습니다."
-        },
-        {
-          "term": "AI 서버",
-          "explanation": "인공지능 모델의 학습이나 추론을 수행하는 서버입니다. 일반적인 서버와 비교해 연산용 칩과 메모리 수요가 클 수 있습니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-12",
-      "aiAnalyzedAt": "2026-12-12T01:02:21.626Z"
     },
     {
       "id": 818,
