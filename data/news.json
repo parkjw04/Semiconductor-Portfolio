@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-30T19:28:05.405Z",
+  "generatedAt": "2026-12-31T06:25:43.304Z",
   "dailyBriefing": "AI 브리핑은 추후 분석 기능 연결 후 제공됩니다.",
   "articles": [
+    {
+      "id": 950,
+      "title": "초미세 공정 난제 해결…\"반도체 초격차, 공정 지식에 달렸다\" - 머니투데이",
+      "category": "공정",
+      "source": "\"반도체 제조 공정 OR 반도체 미세공정\" - Google 뉴스",
+      "publishedAt": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaSktKa01xdElhYWxOck5fdzJUN005MjZFQkIyNkZSbmJfNWEySUphME1XbFQ2ZnBxMzdOT0dEdWN5Z2NPY2RuZE9qWHFsTlVhV3g2RC1yc1dPZU8ydmhUVU52bmZCaGVpNnfSAW9BVV95cUxQN2FMcWtEbkZCdjNveElLeTdJQUhjUFY4TVJOMUpsSFVrM0I0TXBELS1id1QtdTRRY2ZjWTBTUU5tVUFONjdURWdScVZSRGRmQU1Pam1sVmRYbzB3bkt6eHlQZlBWeXlSSzRQZF9yRUE?oc=5",
+      "summary": "초미세 공정 난제 해결…\"반도체 초격차, 공정 지식에 달렸다\"  머니투데이",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 951,
+      "title": "中 AMEC, 반도체 식각장비 경쟁력 확대…한국 기업 영향은? - 초이스경제",
+      "category": "공정",
+      "source": "\"반도체 제조 공정 OR 반도체 미세공정\" - Google 뉴스",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKXzAxS3VXdWM2X3dqdDYzQ0hKQ3czRk5DYVFXYUNGWUlzQnQ4WFMzRGhiVmg4M09DWXRhYWRQOHVJVXhSNjhIN19QdDBNNWFQU2RnU2Qtd3RmSk1Uc0ZOVEt0dGMtQmZhV1RWQ2FxUdIBc0FVX3lxTFAzZnJ4MU1DNnMwemFCek9tMV9NbUdzcmN6dXppcmx0OG1TaHZTTDVFZUNkdmkwcmxTeVZfdC10LVBhUE96T2RJVV9LOVQ1ek4zMElmSXBOV19NSW5uZHFuQkFXbFVzSGtkQU9qbTUybFZieU0?oc=5",
+      "summary": "中 AMEC, 반도체 식각장비 경쟁력 확대…한국 기업 영향은?  초이스경제",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
     {
       "id": 839,
       "title": "“50나노 이하 초미세 입자도 골라 뗀다”... 한양대·삼성전자, 반도체 초정밀 세정 기술 개발 - 특허뉴스",
@@ -47,45 +75,6 @@
       "aiAnalyzedAt": "2026-12-24T17:59:58.261Z"
     },
     {
-      "id": 851,
-      "title": "삼성-SK, 日 업체와 특허도 공유한다…깊어지는 반도체 기술 동맹 - 한국경제",
-      "category": "공정",
-      "source": "\"반도체 제조 공정 OR 반도체 미세공정\" - Google 뉴스",
-      "publishedAt": "2026-12-24",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kZGhKa0IyV0lIQ0toSmFyeFVNLWRMbnV4ckpTbWJKRUt2bGp3aEM3SWlVV0ZSMmREZFB0QkZqbzk4VkhnSURfNG1VczRUZS1UT0p5cHhNMUJCdw?oc=5",
-      "summary": "삼성-SK, 日 업체와 특허도 공유한다…깊어지는 반도체 기술 동맹  한국경제",
-      "technicalSignificance": "제목에 따르면 삼성전자와 SK하이닉스가 일본 업체와 특허를 공유하며 기술 협력을 확대하는 흐름이다. 특허 공유는 공정 기술의 공동 개발이나 활용을 촉진할 수 있지만, 대상 업체와 특허 분야, 공유 범위가 제시되지 않아 구체적인 기술적 효과는 판단하기 어렵다.",
-      "careerRelevance": "반도체 공정 개발뿐 아니라 특허 분석과 기술 협력 업무에도 관련된 소식이다. 다만 기사 내용이 제목에 한정되어 실제 협력 분야나 채용 수요를 특정하기는 어렵다.",
-      "relatedJobs": [
-        "반도체 공정 엔지니어",
-        "공정 통합 엔지니어",
-        "반도체 특허·지식재산권(IP) 담당자",
-        "기술협력 및 사업개발 담당자"
-      ],
-      "skillsToLearn": [
-        "반도체 제조 공정의 기본 원리",
-        "특허 명세서와 청구항을 읽고 기술 범위를 파악하는 능력",
-        "특허 조사와 기술 동향 분석",
-        "기술 협력 및 지식재산권 관리의 기본 지식"
-      ],
-      "terms": [
-        {
-          "term": "특허 공유",
-          "explanation": "기업이나 기관이 보유한 특허 기술을 정해진 조건에 따라 서로 활용할 수 있도록 하는 방식이다."
-        },
-        {
-          "term": "공정 통합",
-          "explanation": "여러 제조 단계의 조건을 조정해 공정 전체가 원하는 성능과 수율을 내도록 관리하는 일이다."
-        },
-        {
-          "term": "지식재산권(IP)",
-          "explanation": "특허나 영업비밀처럼 기술과 창작물에 대한 권리를 말한다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-25",
-      "aiAnalyzedAt": "2026-12-24T17:59:58.261Z"
-    },
-    {
       "id": 908,
       "title": "AI 반도체 투자 다시 살아나나…노광·식각·검사장비주 일제히 '점프' - 핀포인트뉴스",
       "category": "공정",
@@ -125,167 +114,57 @@
       "aiAnalyzedAt": "2026-12-28T22:22:08.322Z"
     },
     {
-      "id": 446,
-      "title": "AI칩은 무조건 미세공정?…엔비디아가 택한 삼성 '4나노' - 조세일보",
+      "id": 851,
+      "title": "삼성-SK, 日 업체와 특허도 공유한다…깊어지는 반도체 기술 동맹 - 한국경제",
       "category": "공정",
       "source": "\"반도체 제조 공정 OR 반도체 미세공정\" - Google 뉴스",
-      "publishedAt": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fRUstVEJrSzNSdm0zeUpCaFdCc3VaTkFlSjFUckYxYThsWFpydUpFOHpZLTRTTGFhWHNNcHdRVGZfVzRkWVRmTThKTm9Ub0hTT04zS1NUVG9keFZ3anlB?oc=5",
-      "summary": "AI칩은 무조건 미세공정?…엔비디아가 택한 삼성 '4나노'  조세일보",
-      "technicalSignificance": "제목은 엔비디아의 AI 칩과 삼성전자의 4나노 공정이 관련돼 있음을 시사합니다. 다만 어떤 칩이 어떤 방식으로 생산되는지, 계약이나 양산이 확정됐는지는 기사 내용만으로 확인할 수 없습니다. AI 칩이라고 해서 항상 가장 미세한 공정만 선택하는 것은 아니며, 성능·전력·비용·수율·생산 가능 물량을 함께 고려할 수 있습니다.",
-      "careerRelevance": "파운드리 공정 선택과 고객 칩의 양산에는 공정개발, 설계-공정 협업, 제품 검증과 수율 개선이 필요합니다. AI 칩의 세부 설계나 삼성의 수주 범위는 정보가 부족하므로 관련 직무는 일반적인 연결 가능성을 기준으로 제시합니다.",
-      "relatedJobs": [
-        "파운드리 공정개발 엔지니어",
-        "공정통합·수율 엔지니어",
-        "반도체 제품·양산 엔지니어",
-        "설계-공정 협업 엔지니어"
-      ],
-      "skillsToLearn": [
-        "파운드리 공정과 공정 노드의 의미",
-        "전력·성능·면적·비용 간 트레이드오프 분석",
-        "웨이퍼 테스트와 양산 수율 기초",
-        "AI 가속기와 반도체 설계의 기초"
-      ],
-      "terms": [
-        {
-          "term": "4나노 공정",
-          "explanation": "파운드리의 공정 세대를 나타내는 명칭입니다. 업체별 정의와 구현 방식이 달라 숫자만으로 실제 성능을 직접 비교하기는 어렵습니다."
-        },
-        {
-          "term": "파운드리",
-          "explanation": "다른 회사가 설계한 반도체를 위탁받아 제조하는 사업 또는 제조 업체를 말합니다."
-        },
-        {
-          "term": "트레이드오프",
-          "explanation": "한 가지 목표를 개선할 때 다른 목표가 불리해질 수 있는 관계입니다. 칩 설계와 공정 선택에서는 성능, 전력, 비용, 수율 등을 함께 따집니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-08",
-      "aiAnalyzedAt": "2026-12-08T00:48:12.931Z"
-    },
-    {
-      "id": 786,
-      "title": "반도체 불량 유발 초미세 입자, 고무도장 찍듯 골라 제거한다 - 전자신문",
-      "category": "공정",
-      "source": "\"반도체 제조 공정 OR 반도체 미세공정\" - Google 뉴스",
-      "publishedAt": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85WV9LZGZQRHFXTURJbjcyR3BTUE1HQjBlR0txdFJBLWFXakVmdW5EWHFuT29ZdmxQQlhDOTZNUkc0ZVRSdGdFd3pHWXMyQQ?oc=5",
-      "summary": "반도체 불량 유발 초미세 입자, 고무도장 찍듯 골라 제거한다  전자신문",
-      "technicalSignificance": "제목은 고무도장처럼 입자를 골라 제거하는 방식을 제시한다. 반도체 기판에서 불량을 유발하는 입자를 선택적으로 제거할 수 있다면 오염 관리에 도움이 될 수 있다. 다만 제목 외의 기술 설명이 없어 실제 제거 원리, 기판 손상 여부, 성능은 알 수 없다.",
-      "careerRelevance": "입자 결함을 줄이는 기술은 세정·결함 분석·수율 개선 업무와 연결된다. 기술의 개발 단계와 양산 적용 가능성은 제공된 정보만으로 판단하기 어렵다.",
+      "publishedAt": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kZGhKa0IyV0lIQ0toSmFyeFVNLWRMbnV4ckpTbWJKRUt2bGp3aEM3SWlVV0ZSMmREZFB0QkZqbzk4VkhnSURfNG1VczRUZS1UT0p5cHhNMUJCdw?oc=5",
+      "summary": "삼성-SK, 日 업체와 특허도 공유한다…깊어지는 반도체 기술 동맹  한국경제",
+      "technicalSignificance": "제목에 따르면 삼성전자와 SK하이닉스가 일본 업체와 특허를 공유하며 기술 협력을 확대하는 흐름이다. 특허 공유는 공정 기술의 공동 개발이나 활용을 촉진할 수 있지만, 대상 업체와 특허 분야, 공유 범위가 제시되지 않아 구체적인 기술적 효과는 판단하기 어렵다.",
+      "careerRelevance": "반도체 공정 개발뿐 아니라 특허 분석과 기술 협력 업무에도 관련된 소식이다. 다만 기사 내용이 제목에 한정되어 실제 협력 분야나 채용 수요를 특정하기는 어렵다.",
       "relatedJobs": [
         "반도체 공정 엔지니어",
-        "결함 분석 엔지니어",
-        "세정 공정 엔지니어",
-        "수율 개선 엔지니어"
+        "공정 통합 엔지니어",
+        "반도체 특허·지식재산권(IP) 담당자",
+        "기술협력 및 사업개발 담당자"
       ],
       "skillsToLearn": [
-        "반도체 표면 결함의 종류와 발생 원인",
-        "세정 공정 및 입자 제거 방식의 기초",
-        "현미경·표면 분석 등 결함 확인 방법",
-        "공정 조건 변화에 따른 결함 및 수율 데이터 해석"
+        "반도체 제조 공정의 기본 원리",
+        "특허 명세서와 청구항을 읽고 기술 범위를 파악하는 능력",
+        "특허 조사와 기술 동향 분석",
+        "기술 협력 및 지식재산권 관리의 기본 지식"
       ],
       "terms": [
         {
-          "term": "불량 유발 입자",
-          "explanation": "기판에 붙어 회로 형성이나 후속 공정을 방해해 제품 결함의 원인이 될 수 있는 작은 입자다."
+          "term": "특허 공유",
+          "explanation": "기업이나 기관이 보유한 특허 기술을 정해진 조건에 따라 서로 활용할 수 있도록 하는 방식이다."
         },
         {
-          "term": "고무도장 방식",
-          "explanation": "도장을 눌렀다 떼듯 표면과 접촉해 물질을 옮기거나 제거하는 방식을 비유한 표현이다. 실제 장치의 재료와 작동 조건은 제목만으로 알 수 없다."
+          "term": "공정 통합",
+          "explanation": "여러 제조 단계의 조건을 조정해 공정 전체가 원하는 성능과 수율을 내도록 관리하는 일이다."
         },
         {
-          "term": "결함 분석",
-          "explanation": "반도체 제조 중 생긴 이상이나 불량의 위치·종류·원인을 확인해 공정 개선에 활용하는 작업이다."
+          "term": "지식재산권(IP)",
+          "explanation": "특허나 영업비밀처럼 기술과 창작물에 대한 권리를 말한다."
         }
       ],
-      "aiAnalyzedDate": "2026-12-23",
-      "aiAnalyzedAt": "2026-12-22T18:26:29.097Z"
+      "aiAnalyzedDate": "2026-12-25",
+      "aiAnalyzedAt": "2026-12-24T17:59:58.261Z"
     },
     {
-      "id": 939,
-      "title": "도레이첨단소재, 7개 대학과 반도체 패키징·AI 시뮬레이션 등 공동연구 논의 - 경북일보",
+      "id": 952,
+      "title": "AI 반도체 대형화…패키징 증설만으론 공급 한계 - 아이티데일리",
       "category": "패키징",
       "source": "\"반도체 첨단 패키징 OR HBM 패키징\" - Google 뉴스",
       "publishedAt": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00NWJOZG9iTEc2eXhCdjhGd09NcjZFUm1tMjBCLWdiN0lXQmJ3RE5NOVkydk4ybWlQOWl5VFRJbFg1MUlNaTJpNVFpMWhLZEZQOUVrQ0xUZFBraWJDT3p4c0NjMEY4Zm91ZDhKZkRoNA?oc=5",
-      "summary": "도레이첨단소재, 7개 대학과 반도체 패키징·AI 시뮬레이션 등 공동연구 논의  경북일보",
-      "technicalSignificance": "도레이첨단소재가 7개 대학과 반도체 패키징 및 AI 시뮬레이션 분야의 공동연구를 논의했다는 점에서 산학 협력을 통한 소재·공정 연구 확대 가능성이 있다. 다만 구체적인 연구 주제, 적용 소재, 일정과 성과는 제공된 내용만으로 확인하기 어렵다.",
-      "careerRelevance": "패키징 소재 연구와 공정 개발, 시뮬레이션 관련 진로와 연결될 수 있다. 대학과 기업의 공동연구는 연구개발 직무에서 요구되는 실험·해석·협업 경험의 중요성을 보여준다.",
-      "relatedJobs": [
-        "반도체 패키징 소재 연구개발",
-        "패키징 공정 개발 엔지니어",
-        "반도체 시뮬레이션 엔지니어",
-        "산학협력 연구원"
-      ],
-      "skillsToLearn": [
-        "반도체 패키징 구조와 공정 기초",
-        "고분자·필름 등 전자재료의 물성 평가 기초",
-        "실험 설계와 데이터 분석",
-        "AI 기반 시뮬레이션 및 수치해석 기초",
-        "공동연구 결과를 문서화하고 공유하는 능력"
-      ],
-      "terms": [
-        {
-          "term": "반도체 패키징",
-          "explanation": "반도체 칩을 외부 회로와 연결하고 보호해 실제 제품에서 사용할 수 있도록 조립하는 기술이다."
-        },
-        {
-          "term": "AI 시뮬레이션",
-          "explanation": "AI나 계산 모델을 활용해 실제 실험 전에 재료나 공정의 결과를 예측하고 분석하는 방법이다."
-        },
-        {
-          "term": "산학 공동연구",
-          "explanation": "기업과 대학이 인력·시설·지식을 함께 활용해 연구를 수행하는 방식이다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-31",
-      "aiAnalyzedAt": "2026-12-30T19:27:34.852Z"
-    },
-    {
-      "id": 940,
-      "title": "2027년 증시 키워드도 'AI'…HBM·기판·MLCC 병목株 주목 - 글로벌이코노믹",
-      "category": "패키징",
-      "source": "\"반도체 첨단 패키징 OR HBM 패키징\" - Google 뉴스",
-      "publishedAt": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ2NsZVFTa3A4VFdYLWo2SFZqdmo5V2hScHJlVklyMDJrZnNJbDByazBRcjQ3MDNUekd3elVyWXp5QXhuOURZS2FyVlNmSWVtaHZNSWp6M05EcUNXOGVBRmlnU0hQNEIxdkhCUHhVelZIVmRjX2Y2V3VjOE5BUVJBZlNrRnk?oc=5",
-      "summary": "2027년 증시 키워드도 'AI'…HBM·기판·MLCC 병목株 주목  글로벌이코노믹",
-      "technicalSignificance": "기사 제목은 AI 산업 성장과 함께 HBM, 기판, MLCC가 공급 병목 요인으로 주목받을 수 있다는 시장 관점을 제시한다. 실제 공급 부족의 규모나 지속 기간, 각 품목의 구체적 기술 이슈는 제공된 내용만으로 판단하기 어렵다.",
-      "careerRelevance": "AI 반도체 수요가 메모리뿐 아니라 패키지 기판과 수동소자 등 여러 부품 분야에 영향을 줄 수 있음을 보여준다. 관련 취업을 준비한다면 제품 기술뿐 아니라 생산능력과 공급망 구조도 이해하는 것이 도움이 된다.",
-      "relatedJobs": [
-        "HBM 공정·제품 엔지니어",
-        "반도체 패키지 기판 개발 엔지니어",
-        "MLCC 공정·품질 엔지니어",
-        "부품 수급·공급망 관리 직무",
-        "반도체 시장·기술 분석 직무"
-      ],
-      "skillsToLearn": [
-        "HBM의 기본 구조와 적층 기술",
-        "패키지 기판의 역할과 제조 공정 기초",
-        "MLCC의 구조와 전기적 특성 기초",
-        "생산능력·수요·재고 지표를 활용한 공급망 분석",
-        "시장 전망과 확인된 기술 사실을 구분해 자료를 읽는 능력"
-      ],
-      "terms": [
-        {
-          "term": "HBM",
-          "explanation": "여러 개의 메모리 칩을 수직으로 쌓고 넓은 연결부로 연결해 높은 대역폭을 제공하는 고성능 메모리다."
-        },
-        {
-          "term": "패키지 기판",
-          "explanation": "반도체 칩을 기판과 연결하고 전기 신호와 전력을 전달하는 패키지의 핵심 부품이다."
-        },
-        {
-          "term": "MLCC",
-          "explanation": "전기를 잠시 저장하고 회로의 전압 변동을 줄이는 데 쓰이는 적층세라믹콘덴서다."
-        },
-        {
-          "term": "공급 병목",
-          "explanation": "수요에 비해 특정 부품이나 생산 공정의 공급능력이 부족해 전체 제품 생산을 제한하는 상황이다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-31",
-      "aiAnalyzedAt": "2026-12-30T19:27:34.852Z"
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqeTZXUDBaQ05yVUNPN0dmelEzTGhCV0xxbnFORm1mVjlHb21ROGJ2b0xnMTJ6ZTQyX25NV2tCX1NvTDNPdTUzMTdLMFhKTlhtcVM3RkFlQ0poTEwyQ3VTYXdtV3hpUjd0?oc=5",
+      "summary": "AI 반도체 대형화…패키징 증설만으론 공급 한계  아이티데일리",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
     },
     {
       "id": 803,
@@ -325,47 +204,6 @@
       ],
       "aiAnalyzedDate": "2026-12-23",
       "aiAnalyzedAt": "2026-12-22T18:26:44.378Z"
-    },
-    {
-      "id": 941,
-      "title": "`AI 수혜` 한미반도체, 임직원에 733억 규모 자사주 지급 - 이데일리",
-      "category": "패키징",
-      "source": "\"반도체 첨단 패키징 OR HBM 패키징\" - Google 뉴스",
-      "publishedAt": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGc0aTF1eTBwQVVhQy1lNnM4MHRLbzdKb3VKblB1bTBrYWdPWE9vS3hyNWRJS2lYNzFILUFxT1JHa0hyd0J2cFdIZUdyd0MxZFg5RmF6VzZ6OF9mTjZVOEE5YXJBaU5pSFJ2UWh5Y0ttcnhlR0FsS3Z6UWRyTmtkVg?oc=5",
-      "summary": "`AI 수혜` 한미반도체, 임직원에 733억 규모 자사주 지급  이데일리",
-      "technicalSignificance": "한미반도체가 임직원에게 733억 원 규모의 자사주를 지급한다는 내용이다. 제목은 AI 수혜와 연결하고 있지만, 지급 목적·대상 범위·지급 방식과 회사의 구체적인 기술 또는 사업 성과는 제공된 내용만으로 확인하기 어렵다.",
-      "careerRelevance": "반도체 장비 기업의 인재 보상 및 유지 전략과 관련된 소식이다. 회사의 장비 기술과 실적이 채용·보상에 미치는 영향을 살펴보는 데 참고할 수 있지만, 이 소식만으로 채용 확대나 개인 보상 수준을 추정할 수는 없다.",
-      "relatedJobs": [
-        "반도체 패키징 장비 설계 엔지니어",
-        "장비 제어·전장 엔지니어",
-        "장비 설치·유지보수 엔지니어",
-        "반도체 장비 공정 응용 엔지니어",
-        "인사·보상 직무"
-      ],
-      "skillsToLearn": [
-        "반도체 패키징 장비의 구성과 작동 원리",
-        "기계·전기·제어 시스템 기초",
-        "장비 문제 해결과 현장 안전 역량",
-        "기업 공시와 주식 보상 관련 기본 용어",
-        "회사의 사업·기술 정보와 보상 관련 정보를 구분해 해석하는 능력"
-      ],
-      "terms": [
-        {
-          "term": "자사주",
-          "explanation": "회사가 발행한 주식 가운데 회사가 보유하고 있는 주식이다. 지급 조건에 따라 임직원 보상 등에 활용될 수 있다."
-        },
-        {
-          "term": "주식 보상",
-          "explanation": "임직원에게 현금 대신 또는 현금과 함께 주식을 제공해 보상하는 방식이다. 실제 권리와 지급 조건은 제도에 따라 다르다."
-        },
-        {
-          "term": "패키징 장비",
-          "explanation": "칩을 기판이나 다른 칩과 연결하고 조립하는 반도체 후공정에 사용하는 장비다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-31",
-      "aiAnalyzedAt": "2026-12-30T19:27:34.852Z"
     },
     {
       "id": 755,
@@ -409,13 +247,92 @@
       "aiAnalyzedAt": "2026-12-20T16:27:39.745Z"
     },
     {
+      "id": 887,
+      "title": "반도체 첨단패키징 '실리콘 브릿지', 국내 공공나노팹서도 구현 - 연합뉴스",
+      "category": "패키징",
+      "source": "\"반도체 첨단 패키징 OR HBM 패키징\" - Google 뉴스",
+      "publishedAt": "2026-11-04",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TYU5IUnd2Vmk4czlKcUlHQjUxdzJjMmdqaE84UEdsellZMnhOR0ctU1JKR25pbUdmVUNfUlRrOXhXNjdZRTdSSXc5RzVETUhSbE5VRGNwTDlHRUHSAWBBVV95cUxOUloyVjF4MDVqN2ozNUZ6SUtlbFk5VHZ4Y1NMUEkxSHBRMkNhNEFuRnpYNS1yYnNNM1FJcUowU3NrVmNzS2t6QTZ0akIxQjEzS2hJeWMtYXdsZGdmT0gzSl8?oc=5",
+      "summary": "반도체 첨단패키징 '실리콘 브릿지', 국내 공공나노팹서도 구현  연합뉴스",
+      "technicalSignificance": "국내 공공나노팹에서 실리콘 브릿지 기반 첨단 패키징을 구현했다는 점이 제목의 핵심입니다. 이는 관련 기술을 연구·시연할 수 있는 기반과 연결될 수 있지만, 구현 수준과 적용 대상, 양산 가능성은 기사 본문 없이는 판단하기 어렵습니다.",
+      "careerRelevance": "칩렛 연결과 첨단 패키징 연구·개발에 관심 있는 취업 준비생에게 관련성이 있습니다. 공공 연구시설에서의 구현은 패키징 공정, 설계, 평가 직무와 맞닿아 있지만 실제 채용이나 산업 적용 여부는 별도 확인이 필요합니다.",
+      "relatedJobs": [
+        "첨단 패키징 공정 엔지니어",
+        "칩렛·패키지 설계 엔지니어",
+        "반도체 공정개발 연구원",
+        "패키지 신뢰성·특성 평가 엔지니어"
+      ],
+      "skillsToLearn": [
+        "칩렛과 2.5D 패키징의 기본 구조",
+        "실리콘 기반 미세 배선과 접합 공정",
+        "패키지 설계 및 열·전기적 특성 평가",
+        "공정 조건 관리와 신뢰성 평가"
+      ],
+      "terms": [
+        {
+          "term": "실리콘 브릿지",
+          "explanation": "서로 다른 칩 사이에 놓여 고밀도 전기 연결을 제공하는 작은 실리콘 구조물입니다. 패키지 안에서 칩 간 신호를 연결하는 데 활용됩니다."
+        },
+        {
+          "term": "칩렛",
+          "explanation": "큰 칩의 기능을 여러 개의 작은 칩으로 나눠 만든 뒤 패키지 안에서 연결하는 설계 방식 또는 개별 칩을 말합니다."
+        },
+        {
+          "term": "공공나노팹",
+          "explanation": "기업·대학·연구기관 등이 나노·반도체 공정 연구에 활용할 수 있도록 마련된 공용 연구시설을 뜻합니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-28",
+      "aiAnalyzedAt": "2026-12-28T06:39:17.749Z"
+    },
+    {
+      "id": 939,
+      "title": "도레이첨단소재, 7개 대학과 반도체 패키징·AI 시뮬레이션 등 공동연구 논의 - 경북일보",
+      "category": "패키징",
+      "source": "\"반도체 첨단 패키징 OR HBM 패키징\" - Google 뉴스",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00NWJOZG9iTEc2eXhCdjhGd09NcjZFUm1tMjBCLWdiN0lXQmJ3RE5NOVkydk4ybWlQOWl5VFRJbFg1MUlNaTJpNVFpMWhLZEZQOUVrQ0xUZFBraWJDT3p4c0NjMEY4Zm91ZDhKZkRoNA?oc=5",
+      "summary": "도레이첨단소재, 7개 대학과 반도체 패키징·AI 시뮬레이션 등 공동연구 논의  경북일보",
+      "technicalSignificance": "도레이첨단소재가 7개 대학과 반도체 패키징 및 AI 시뮬레이션 분야의 공동연구를 논의했다는 점에서 산학 협력을 통한 소재·공정 연구 확대 가능성이 있다. 다만 구체적인 연구 주제, 적용 소재, 일정과 성과는 제공된 내용만으로 확인하기 어렵다.",
+      "careerRelevance": "패키징 소재 연구와 공정 개발, 시뮬레이션 관련 진로와 연결될 수 있다. 대학과 기업의 공동연구는 연구개발 직무에서 요구되는 실험·해석·협업 경험의 중요성을 보여준다.",
+      "relatedJobs": [
+        "반도체 패키징 소재 연구개발",
+        "패키징 공정 개발 엔지니어",
+        "반도체 시뮬레이션 엔지니어",
+        "산학협력 연구원"
+      ],
+      "skillsToLearn": [
+        "반도체 패키징 구조와 공정 기초",
+        "고분자·필름 등 전자재료의 물성 평가 기초",
+        "실험 설계와 데이터 분석",
+        "AI 기반 시뮬레이션 및 수치해석 기초",
+        "공동연구 결과를 문서화하고 공유하는 능력"
+      ],
+      "terms": [
+        {
+          "term": "반도체 패키징",
+          "explanation": "반도체 칩을 외부 회로와 연결하고 보호해 실제 제품에서 사용할 수 있도록 조립하는 기술이다."
+        },
+        {
+          "term": "AI 시뮬레이션",
+          "explanation": "AI나 계산 모델을 활용해 실제 실험 전에 재료나 공정의 결과를 예측하고 분석하는 방법이다."
+        },
+        {
+          "term": "산학 공동연구",
+          "explanation": "기업과 대학이 인력·시설·지식을 함께 활용해 연구를 수행하는 방식이다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-31",
+      "aiAnalyzedAt": "2026-12-30T19:27:34.852Z"
+    },
+    {
       "id": 767,
-      "title": "HBM부터 HDD까지 한 번...'TIGER 글로벌 메모리반도체 TOP10 ETF' - CNews",
+      "title": "HBM부터 HDD까지 한 번...'TIGER 글로벌 메모리반도체 TOP10 ETF' - thecommoditiesnews.com",
       "category": "메모리",
       "source": "\"반도체 메모리 OR HBM DRAM NAND\" - Google 뉴스",
       "publishedAt": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXcnI4MUpnSXNEZGU4alkxRDc0VGNCTVFWNEFPeTdrb1puWUhOVXhhc2dDMl9Ca3pxZFRPSWVDZXptRTZOZzAwZ0RteUo2TW51ak1PbDZNOElncU5ldEM2WmFVMC01RE43SUZpeFVXd2h0RXBmalRZ?oc=5",
-      "summary": "HBM부터 HDD까지 한 번...'TIGER 글로벌 메모리반도체 TOP10 ETF'  CNews",
+      "summary": "HBM부터 HDD까지 한 번...'TIGER 글로벌 메모리반도체 TOP10 ETF'  thecommoditiesnews.com",
       "technicalSignificance": "제목은 HBM부터 HDD까지 관련 기업이나 제품에 투자하는 글로벌 메모리 반도체 ETF를 소개합니다. 기술 뉴스라기보다는 투자 상품에 관한 내용이며, ETF의 실제 편입 종목과 비중은 본문이 없어 확인할 수 없습니다. HDD는 일반적으로 자기 디스크에 데이터를 저장하는 장치이므로 반도체 메모리와는 저장 방식이 다릅니다.",
       "careerRelevance": "반도체 취업과 직접 연결되는 기술·채용 정보는 제목에서 확인되지 않습니다. 다만 메모리 산업의 기업과 제품군을 조사하는 과정은 산업 동향을 이해하는 데 참고가 될 수 있습니다.",
       "relatedJobs": [
@@ -599,6 +516,489 @@
       ],
       "aiAnalyzedDate": "2026-12-20",
       "aiAnalyzedAt": "2026-12-19T16:10:52.310Z"
+    },
+    {
+      "id": 953,
+      "title": "[2027 정미년 전망] K-반도체 장비, 수출 장벽 더 높아졌지만…정부 지원 어디에 - 딜사이트",
+      "category": "장비",
+      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tZ1RQRUs3cjMzZFJKS0VwX1kzUGZkT1lSbW1GT3JTbFh4bHZia2xydExEUkVGQWtNNUloYnJldlphNVNOLVhzSnVNY1F3Vnc?oc=5",
+      "summary": "[2027 정미년 전망] K-반도체 장비, 수출 장벽 더 높아졌지만…정부 지원 어디에  딜사이트",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 954,
+      "title": "美 반도체 규제 앞두고 드러난 中 약점…외국산 장비 의존 여전 - 뉴시스",
+      "category": "장비",
+      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
+      "publishedAt": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoZlpoT005V2llaUEwUnRsb21FTVBTalc0TDd3VWJGSTF1SXgzZFJUX2xhcGpHdXZodi16Y3ZQMzV1ZlVOTU40dmJlVmExSC1yd0NVclh1cVJtZ0dzY19KWNIBeEFVX3lxTFBRUFNodHV0SmhBNVNjWjBxa3VsSzJZZmVsTWt2bWtuYWtrS2hMdVlua2xWVHVUbmRQWWFzdzdFeWJuUGpjSHFNbXdFa2Q1NjloVkIyZU5GdFpuMnlsVWpuR3R1V1ZMX25PZmtmaVAxS3lIcWRoTmk2QQ?oc=5",
+      "summary": "美 반도체 규제 앞두고 드러난 中 약점…외국산 장비 의존 여전  뉴시스",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 955,
+      "title": "중국에 판 韓 반도체 장비, 수리도 美 허락받아야 하나 - 주간동아",
+      "category": "장비",
+      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1POUoyUUJndlV3U3NkTzdiaWR6VF82aDRPUnNXZjJXR3JXWXY5YzM3LTFDa1Vwa2Fpbm52R01yOG00cVQ1ekRnaW42U2ViNTctM1NuNTlSc3RaZW9NbmJaVnZlMC0?oc=5",
+      "summary": "중국에 판 韓 반도체 장비, 수리도 美 허락받아야 하나  주간동아",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 956,
+      "title": "중고 장비 뜯어 부품 구하는 中 반도체…美 규제 임박에 '자립' 비상 - 뉴스핌",
+      "category": "장비",
+      "source": "\"반도체 제조 장비 OR 반도체 장비 기업\" - Google 뉴스",
+      "publishedAt": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LWHA1QTVlU09Rc1RISm4zdkpfNUh2YkxTZFYwTWs4anRDZHBKa1BTQm52V1ctWERZT3BIRkpnNnVNRDR1N0pQWW5hb1hfbFo0TUt5cWo5dU91SGVv?oc=5",
+      "summary": "중고 장비 뜯어 부품 구하는 中 반도체…美 규제 임박에 '자립' 비상  뉴스핌",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 957,
+      "title": "오픈AI, 반도체 공장 건설 가능성도 열어둬...AI 인프라 수직계열화 - AI타임스",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PUnFjNzdqTmZDcnlzalAwY01XS25OLTRPTlRNd0NYdHhJUkRjZVFlZDBMSDBHdUtIRlhrMy1kQ20yNlpYR0xyekhfaFhKY05XV1dyVDR3MF85TjU0VEdtclBJRzZBNHJGT0E?oc=5",
+      "summary": "오픈AI, 반도체 공장 건설 가능성도 열어둬...AI 인프라 수직계열화  AI타임스",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 958,
+      "title": "잠들지 않는 AI 반도체 심장 - 문화일보",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Hc09IMEYzemw0UUdmb1R3Y1NiR1Z5dzBIRFlYRUJKRGpXMnNtVDRuLURHWXNocjVpQ2p5b2dyUEk2WmswTUw3X3dYQzRUSGhj?oc=5",
+      "summary": "잠들지 않는 AI 반도체 심장  문화일보",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 959,
+      "title": "中 \"美 반도체 규제, 기술 자립 계기\"…AI기업 국산칩 적용 확대 - 연합뉴스TV",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtU3FQbm9aQkVOcFdHdmVFYVNTUFBjakFWTUJNVm9reVlJNVc1UlpvMTIzUUhJaFpONmc1dlA4Z3QtbUtYWXVycnd5TFJSZTdPZVNKdUFRV0drWmpmazZZRDNyTWFkdDg?oc=5",
+      "summary": "中 \"美 반도체 규제, 기술 자립 계기\"…AI기업 국산칩 적용 확대  연합뉴스TV",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 960,
+      "title": "한미반도체, AI 반도체 성장 결실 나눈다…직원당 1.3억 자사주 - 한스경제",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZZ3JnRV9XNXRWWjBjVkRPWE5QWFNGQXhIR3RBUERtTHlTQjNucnNiZGpDb0V5YzNONHVxQ1FWT0hiUkR5dlJ3dGVQU196b0xpS19tNXRkTDJzbzlPMkZVMDctQUk1TWozRnlF0gFvQVVfeXFMUFUtSWNHbDVwMVp1anE3ams1ZnBlbFF0N1ZFR2wtME1OR1ZPT1Nfb2htVDhMOFBwNUN4cUZ0RFRWVXExNUJCUy1wamQyenBoU0o4YXVkVlBIWXo1Ml8xdFRMYWZkT3lXZWljNUxZTW9B?oc=5",
+      "summary": "한미반도체, AI 반도체 성장 결실 나눈다…직원당 1.3억 자사주  한스경제",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 961,
+      "title": "AI 기술패권 경쟁 새 국면…美, 새해부터 대중국 첨단 반도체 수출 제한 강화 - 인공지능신문",
+      "category": "AI 반도체",
+      "source": "\"AI 반도체 OR GPU 반도체\" - Google 뉴스",
+      "publishedAt": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDZ044azBjVE5GbWE4STVRNWtxUTM3Z1RoSEdCT2ZLc1FQby1IeUtNcHJFWXcwdjY1MWpiY1ptSVRvRVBkN3hJc0ZHbkRCWmtwVmJWejVydEVLUFlVcnppRmNlYms1LXM?oc=5",
+      "summary": "AI 기술패권 경쟁 새 국면…美, 새해부터 대중국 첨단 반도체 수출 제한 강화  인공지능신문",
+      "technicalSignificance": "",
+      "careerRelevance": "",
+      "relatedJobs": [],
+      "skillsToLearn": [],
+      "terms": []
+    },
+    {
+      "id": 949,
+      "title": "배선 만들던 기업이 로봇으로…28곳, 1,693억원 걸고 신사업 도전 - 미디어원",
+      "category": "기업·시장",
+      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTEFZUUMyb0lOVGVxbzRQZ0ZfcFRHaUpsWmE2TUxoQUdidTFKZkFaZzh3TXQ1bHJpWFp4VXJXQW9zWHJJWDV1NHhqZFVoUmkzQy1LN1Z5VXM0bV9XaVZyem5tcTl2ei1lSUFfbFNfZEU0eERWcC1PMS1iYXF6ZmhtWThhZ1hlaGtNNWRN?oc=5",
+      "summary": "배선 만들던 기업이 로봇으로…28곳, 1,693억원 걸고 신사업 도전  미디어원",
+      "technicalSignificance": "배선 제조 기업이 로봇 분야 신사업에 도전하고 28개 기업이 총 1,693억원을 투자한다는 제목입니다. 기업의 사업 다각화와 로봇 산업 투자 동향을 보여주지만, 반도체 기술이나 투자 대상 기업별 세부 내역은 제공된 내용만으로 확인할 수 없습니다.",
+      "careerRelevance": "제목상 중심 분야는 로봇 신사업이므로 반도체 직무와의 직접적인 연결은 불분명합니다. 로봇에 반도체가 사용될 수는 있지만, 기사 내용만으로 해당 기업들의 반도체 투자나 채용 수요를 추정할 수 없습니다.",
+      "relatedJobs": [
+        "로봇 하드웨어·시스템 엔지니어",
+        "신사업 기획·사업개발 담당자",
+        "제조공정 엔지니어"
+      ],
+      "skillsToLearn": [
+        "로봇 시스템 및 자동화 기초",
+        "사업성·투자 분석",
+        "제조업의 생산공정과 원가 구조 이해"
+      ],
+      "terms": [
+        {
+          "term": "신사업",
+          "explanation": "기업이 기존에 하던 사업과 다른 새로운 분야에서 시작하려는 사업입니다."
+        },
+        {
+          "term": "사업 다각화",
+          "explanation": "기업이 한 분야에만 의존하지 않도록 여러 사업 분야로 활동 범위를 넓히는 전략입니다."
+        },
+        {
+          "term": "투자액",
+          "explanation": "사업을 시작하거나 확대하기 위해 투입하는 금액입니다. 제목만으로는 1,693억원의 기업별 배분이나 투자 목적을 알 수 없습니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-31",
+      "aiAnalyzedAt": "2026-12-30T19:28:05.395Z"
+    },
+    {
+      "id": 933,
+      "title": "로봇·반도체로 사업 갈아탄다…28개 기업, 1693억원 투자 - 데일리톱텐",
+      "category": "기업·시장",
+      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0RlZaaG95RE4xS1ctV1J5TjdwOVAwU1hlclZNcUVqSHVCWlBqZGp2a3BsNTNxTEY1Rmo0VGZzbHZSMnhNYXJhek93VUZuQmpWWDlzUUc3ekJ1eEhhWXM1Z0NvZFFnd0E?oc=5",
+      "summary": "로봇·반도체로 사업 갈아탄다…28개 기업, 1693억원 투자  데일리톱텐",
+      "technicalSignificance": "28개 기업이 로봇·반도체 분야로 사업을 전환하거나 확장하기 위해 총 1,693억원을 투자한다는 제목입니다. 두 산업을 둘러싼 기업의 사업 재편 움직임을 보여주지만, 기업별 투자액·기술·제품 및 로봇과 반도체 간 투자 배분은 제공된 내용에 없어 구체적인 기술적 의미를 판단하기 어렵습니다.",
+      "careerRelevance": "반도체 분야 진출을 추진하는 기업이 포함된다는 점에서 반도체 제조·설계·사업개발 직무와 연결될 가능성은 있습니다. 다만 어떤 기업이 어떤 반도체 분야에 진출하는지 확인되지 않아 특정 직무 수요를 단정할 수 없습니다.",
+      "relatedJobs": [
+        "반도체 공정·제조 엔지니어",
+        "반도체 설계·검증 엔지니어",
+        "반도체 사업개발 담당자",
+        "로봇 시스템 엔지니어"
+      ],
+      "skillsToLearn": [
+        "반도체 산업 가치사슬 이해",
+        "반도체 공정 또는 설계 기초",
+        "신규 사업의 기술·시장성 분석",
+        "로봇 및 반도체 산업 동향 조사"
+      ],
+      "terms": [
+        {
+          "term": "사업 전환",
+          "explanation": "기업이 기존 사업의 비중을 줄이거나 조정하고 새로운 사업 분야로 중심을 옮기는 것입니다."
+        },
+        {
+          "term": "반도체 가치사슬",
+          "explanation": "반도체의 설계, 제조, 패키징, 검사, 판매에 이르는 산업 단계와 참여 기업의 연결 구조입니다."
+        },
+        {
+          "term": "투자 규모",
+          "explanation": "사업 전환이나 확장에 투입하는 자금의 총액입니다. 제목에 나온 금액이 로봇과 반도체에 각각 얼마나 배분되는지는 알 수 없습니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-31",
+      "aiAnalyzedAt": "2026-12-30T19:28:05.395Z"
+    },
+    {
+      "id": 624,
+      "title": "반도체산업지원실장에 주은기 전 삼성전자 부사장 과학기술수석에 전용주 전 SK하이닉스 상무 임명 - 더코리아",
+      "category": "기업·시장",
+      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
+      "publishedAt": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qQV9FNFFfVHc4RjVTYlZuZ2ZkNmdwbDFRRDRWTHNRZDB1S3A1QTc5ZDB2SXE1TGNxV3AyM294S1J3Tmo3b1lvMjgyRQ?oc=5",
+      "summary": "반도체산업지원실장에 주은기 전 삼성전자 부사장 과학기술수석에 전용주 전 SK하이닉스 상무 임명  더코리아",
+      "technicalSignificance": "반도체 업계 경력을 가진 인사가 반도체산업지원실장과 과학기술수석에 임명됐다는 내용입니다. 산업 지원과 과학기술 정책에 업계 경험이 반영될 가능성은 있지만, 담당 업무와 구체적인 정책은 제목만으로 확인하기 어려워 정보가 부족합니다.",
+      "careerRelevance": "반도체 산업 정책, 정부 지원 사업, 산학연 협력 등 기업 외부의 산업 생태계 관련 진로와 연결됩니다. 임명 사실만으로 지원 사업의 확대나 채용 변화를 예측할 수는 없습니다.",
+      "relatedJobs": [
+        "반도체 산업·기술 정책 연구원",
+        "정부 지원 사업 기획 및 운영 담당자",
+        "반도체 기업 대외협력·정부관계 담당자",
+        "산학연 협력 및 사업개발 담당자"
+      ],
+      "skillsToLearn": [
+        "반도체 산업 구조와 공급망 이해",
+        "산업·과학기술 정책 및 지원 사업 분석",
+        "사업 기획서 작성과 이해관계자 협업",
+        "반도체 기업의 주요 공정과 기술 용어 이해"
+      ],
+      "terms": [
+        {
+          "term": "반도체산업지원실",
+          "explanation": "명칭상 반도체 산업을 지원하는 조직을 가리킵니다. 기사 제목에는 조직의 구체적인 권한이나 사업 내용이 제시되지 않았습니다."
+        },
+        {
+          "term": "과학기술수석",
+          "explanation": "정부의 과학기술 관련 정책이나 현안을 다루는 직책을 뜻합니다. 실제 담당 범위는 조직과 직무 설명을 확인해야 합니다."
+        },
+        {
+          "term": "산업 생태계",
+          "explanation": "반도체 기업뿐 아니라 소재·부품·장비 업체, 연구기관, 대학, 정부 등이 서로 연결되어 산업을 이루는 구조입니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-20",
+      "aiAnalyzedAt": "2026-12-19T16:11:40.454Z"
+    },
+    {
+      "id": 622,
+      "title": "[3대 메가프로젝트 성패 기로①] 반도체 ‘인프라 투자’·‘칩 상용화’는 기업에 맡겨야 - 시사저널e",
+      "category": "기업·시장",
+      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
+      "publishedAt": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oT3NTWlo0dUlNQnk5QWVwVmZZLUIwV2NkTzVGUjZrcmtqWGVNbFBncl92Z3BjaTJpMWxybFl0ZGhLd0owanlGNXFKbHMyalZtTkFoMWNJek9BZ2YtNllKZmN6UUkyMTBvb3VuclhBZjJfQdIBdkFVX3lxTE9qSVNwR2Ntclh3elgzZlczQmRvcWJQaVlFWVBhd2NfbGllLWw2NG1FVDgwRDFqcEpLX0dwS29NaWtfakoydUxUOTdiQ3BBRkY0Y1pXTE1keEdPTXNSZHBKNjNfNUIyVkd1RnBqV1d5WktBWHUzTHc?oc=5",
+      "summary": "[3대 메가프로젝트 성패 기로①] 반도체 ‘인프라 투자’·‘칩 상용화’는 기업에 맡겨야  시사저널e",
+      "technicalSignificance": "반도체 메가프로젝트에서 인프라 투자와 칩 상용화를 기업에 맡겨야 한다는 정책·산업 관련 주장입니다. 제목만으로는 어떤 프로젝트나 지원 방안을 다루는지 알 수 없어 기술적 세부사항이나 주장 근거를 평가하기 어렵습니다.",
+      "careerRelevance": "반도체 생산 인프라 구축, 칩 제품화, 사업화 전략과 관련된 직무를 생각해볼 수 있습니다. 정부와 기업의 역할 분담은 산업 환경에 영향을 줄 수 있지만, 기사 제목만으로 구체적인 취업 영향은 판단하기 어렵습니다.",
+      "relatedJobs": [
+        "반도체 생산·시설 인프라 엔지니어",
+        "반도체 제품기획·사업화 담당자",
+        "칩 설계·검증 엔지니어",
+        "반도체 산업·정책 분석가"
+      ],
+      "skillsToLearn": [
+        "반도체 제조 공정과 생산시설의 기본 구조",
+        "칩 설계부터 검증·양산까지의 제품화 과정",
+        "시장성·원가·수율을 고려한 사업성 분석",
+        "반도체 산업 정책과 공공·민간 투자 구조 이해"
+      ],
+      "terms": [
+        {
+          "term": "인프라 투자",
+          "explanation": "반도체 생산이나 연구를 가능하게 하는 시설·장비·전력·용수 등의 기반에 자금을 투입하는 것입니다."
+        },
+        {
+          "term": "칩 상용화",
+          "explanation": "개발된 반도체를 시험과 검증을 거쳐 실제 고객이 구매하고 사용할 수 있는 제품으로 만드는 과정입니다."
+        },
+        {
+          "term": "메가프로젝트",
+          "explanation": "대규모 자금과 여러 기관·기업의 협력이 필요한 사업을 가리키는 표현입니다. 구체적으로 어떤 사업을 뜻하는지는 제공된 내용만으로 확인할 수 없습니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-19",
+      "aiAnalyzedAt": "2026-12-18T17:01:18.776Z"
+    },
+    {
+      "id": 674,
+      "title": "[심층분석] 인도 AI 시장, 글로벌 빅테크 투자로 인프라 재편…한국 반도체·로봇·데이터센터 기업에 수출 기회 - 뉴스밸류",
+      "category": "기업·시장",
+      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
+      "publishedAt": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2N2NmNHRlVkpPbnNxQjl5WnFZakVxOEl2c1IzS0l3S1pUOTJqYUY1bmpqTXZvNzZVZ0hOSzRORkowZ2VXYXM1RVp3R1hCelZHSnpfOTNDNEkxb3dUUWxnRWUtbTdpZXZWWUE?oc=5",
+      "summary": "[심층분석] 인도 AI 시장, 글로벌 빅테크 투자로 인프라 재편…한국 반도체·로봇·데이터센터 기업에 수출 기회  뉴스밸류",
+      "technicalSignificance": "인도 AI 시장의 성장과 글로벌 기업 투자로 인프라가 재편되고, 한국 기업에 수출 기회가 있을 수 있다는 전망을 담은 제목입니다. 실제 투자 규모, 인프라 구성, 수출 대상 기업이나 제품은 제공된 내용만으로 확인할 수 없어 기회 규모를 판단하기 어렵습니다.",
+      "careerRelevance": "반도체·데이터센터·로봇 분야의 해외 사업개발과 시장분석, 제품 공급 업무와 연관될 수 있습니다. 인도 시장의 구체적인 수요와 규제에 관한 정보는 추가 확인이 필요합니다.",
+      "relatedJobs": [
+        "반도체 해외사업개발·기술영업",
+        "AI 데이터센터 인프라 엔지니어",
+        "로봇 시스템 엔지니어",
+        "해외시장·산업 분석가"
+      ],
+      "skillsToLearn": [
+        "AI 연산 및 데이터센터 인프라의 기본 구조",
+        "반도체·로봇 제품의 시장 및 경쟁 분석",
+        "수출·해외사업 실무와 국가별 규제 조사",
+        "영어를 포함한 국제 협업·기술 커뮤니케이션"
+      ],
+      "terms": [
+        {
+          "term": "AI 인프라",
+          "explanation": "AI 서비스를 학습하고 운영하는 데 필요한 컴퓨팅 장비, 네트워크, 전력, 냉각 및 데이터센터 등의 기반 시설입니다."
+        },
+        {
+          "term": "데이터센터",
+          "explanation": "서버와 네트워크 장비를 모아 데이터를 저장·처리하고 온라인 서비스를 운영하는 시설입니다."
+        },
+        {
+          "term": "수출 기회",
+          "explanation": "해외 시장의 수요에 맞춰 제품이나 서비스를 판매할 가능성을 뜻합니다. 이 뉴스 제목만으로 실제 계약이나 수출이 확정됐다고 볼 수는 없습니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-19",
+      "aiAnalyzedAt": "2026-12-18T17:01:18.776Z"
+    },
+    {
+      "id": 446,
+      "title": "AI칩은 무조건 미세공정?…엔비디아가 택한 삼성 '4나노' - 조세일보",
+      "category": "공정",
+      "source": "\"반도체 제조 공정 OR 반도체 미세공정\" - Google 뉴스",
+      "publishedAt": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fRUstVEJrSzNSdm0zeUpCaFdCc3VaTkFlSjFUckYxYThsWFpydUpFOHpZLTRTTGFhWHNNcHdRVGZfVzRkWVRmTThKTm9Ub0hTT04zS1NUVG9keFZ3anlB?oc=5",
+      "summary": "AI칩은 무조건 미세공정?…엔비디아가 택한 삼성 '4나노'  조세일보",
+      "technicalSignificance": "제목은 엔비디아의 AI 칩과 삼성전자의 4나노 공정이 관련돼 있음을 시사합니다. 다만 어떤 칩이 어떤 방식으로 생산되는지, 계약이나 양산이 확정됐는지는 기사 내용만으로 확인할 수 없습니다. AI 칩이라고 해서 항상 가장 미세한 공정만 선택하는 것은 아니며, 성능·전력·비용·수율·생산 가능 물량을 함께 고려할 수 있습니다.",
+      "careerRelevance": "파운드리 공정 선택과 고객 칩의 양산에는 공정개발, 설계-공정 협업, 제품 검증과 수율 개선이 필요합니다. AI 칩의 세부 설계나 삼성의 수주 범위는 정보가 부족하므로 관련 직무는 일반적인 연결 가능성을 기준으로 제시합니다.",
+      "relatedJobs": [
+        "파운드리 공정개발 엔지니어",
+        "공정통합·수율 엔지니어",
+        "반도체 제품·양산 엔지니어",
+        "설계-공정 협업 엔지니어"
+      ],
+      "skillsToLearn": [
+        "파운드리 공정과 공정 노드의 의미",
+        "전력·성능·면적·비용 간 트레이드오프 분석",
+        "웨이퍼 테스트와 양산 수율 기초",
+        "AI 가속기와 반도체 설계의 기초"
+      ],
+      "terms": [
+        {
+          "term": "4나노 공정",
+          "explanation": "파운드리의 공정 세대를 나타내는 명칭입니다. 업체별 정의와 구현 방식이 달라 숫자만으로 실제 성능을 직접 비교하기는 어렵습니다."
+        },
+        {
+          "term": "파운드리",
+          "explanation": "다른 회사가 설계한 반도체를 위탁받아 제조하는 사업 또는 제조 업체를 말합니다."
+        },
+        {
+          "term": "트레이드오프",
+          "explanation": "한 가지 목표를 개선할 때 다른 목표가 불리해질 수 있는 관계입니다. 칩 설계와 공정 선택에서는 성능, 전력, 비용, 수율 등을 함께 따집니다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-08",
+      "aiAnalyzedAt": "2026-12-08T00:48:12.931Z"
+    },
+    {
+      "id": 786,
+      "title": "반도체 불량 유발 초미세 입자, 고무도장 찍듯 골라 제거한다 - 전자신문",
+      "category": "공정",
+      "source": "\"반도체 제조 공정 OR 반도체 미세공정\" - Google 뉴스",
+      "publishedAt": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85WV9LZGZQRHFXTURJbjcyR3BTUE1HQjBlR0txdFJBLWFXakVmdW5EWHFuT29ZdmxQQlhDOTZNUkc0ZVRSdGdFd3pHWXMyQQ?oc=5",
+      "summary": "반도체 불량 유발 초미세 입자, 고무도장 찍듯 골라 제거한다  전자신문",
+      "technicalSignificance": "제목은 고무도장처럼 입자를 골라 제거하는 방식을 제시한다. 반도체 기판에서 불량을 유발하는 입자를 선택적으로 제거할 수 있다면 오염 관리에 도움이 될 수 있다. 다만 제목 외의 기술 설명이 없어 실제 제거 원리, 기판 손상 여부, 성능은 알 수 없다.",
+      "careerRelevance": "입자 결함을 줄이는 기술은 세정·결함 분석·수율 개선 업무와 연결된다. 기술의 개발 단계와 양산 적용 가능성은 제공된 정보만으로 판단하기 어렵다.",
+      "relatedJobs": [
+        "반도체 공정 엔지니어",
+        "결함 분석 엔지니어",
+        "세정 공정 엔지니어",
+        "수율 개선 엔지니어"
+      ],
+      "skillsToLearn": [
+        "반도체 표면 결함의 종류와 발생 원인",
+        "세정 공정 및 입자 제거 방식의 기초",
+        "현미경·표면 분석 등 결함 확인 방법",
+        "공정 조건 변화에 따른 결함 및 수율 데이터 해석"
+      ],
+      "terms": [
+        {
+          "term": "불량 유발 입자",
+          "explanation": "기판에 붙어 회로 형성이나 후속 공정을 방해해 제품 결함의 원인이 될 수 있는 작은 입자다."
+        },
+        {
+          "term": "고무도장 방식",
+          "explanation": "도장을 눌렀다 떼듯 표면과 접촉해 물질을 옮기거나 제거하는 방식을 비유한 표현이다. 실제 장치의 재료와 작동 조건은 제목만으로 알 수 없다."
+        },
+        {
+          "term": "결함 분석",
+          "explanation": "반도체 제조 중 생긴 이상이나 불량의 위치·종류·원인을 확인해 공정 개선에 활용하는 작업이다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-23",
+      "aiAnalyzedAt": "2026-12-22T18:26:29.097Z"
+    },
+    {
+      "id": 940,
+      "title": "2027년 증시 키워드도 'AI'…HBM·기판·MLCC 병목株 주목 - 글로벌이코노믹",
+      "category": "패키징",
+      "source": "\"반도체 첨단 패키징 OR HBM 패키징\" - Google 뉴스",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ2NsZVFTa3A4VFdYLWo2SFZqdmo5V2hScHJlVklyMDJrZnNJbDByazBRcjQ3MDNUekd3elVyWXp5QXhuOURZS2FyVlNmSWVtaHZNSWp6M05EcUNXOGVBRmlnU0hQNEIxdkhCUHhVelZIVmRjX2Y2V3VjOE5BUVJBZlNrRnk?oc=5",
+      "summary": "2027년 증시 키워드도 'AI'…HBM·기판·MLCC 병목株 주목  글로벌이코노믹",
+      "technicalSignificance": "기사 제목은 AI 산업 성장과 함께 HBM, 기판, MLCC가 공급 병목 요인으로 주목받을 수 있다는 시장 관점을 제시한다. 실제 공급 부족의 규모나 지속 기간, 각 품목의 구체적 기술 이슈는 제공된 내용만으로 판단하기 어렵다.",
+      "careerRelevance": "AI 반도체 수요가 메모리뿐 아니라 패키지 기판과 수동소자 등 여러 부품 분야에 영향을 줄 수 있음을 보여준다. 관련 취업을 준비한다면 제품 기술뿐 아니라 생산능력과 공급망 구조도 이해하는 것이 도움이 된다.",
+      "relatedJobs": [
+        "HBM 공정·제품 엔지니어",
+        "반도체 패키지 기판 개발 엔지니어",
+        "MLCC 공정·품질 엔지니어",
+        "부품 수급·공급망 관리 직무",
+        "반도체 시장·기술 분석 직무"
+      ],
+      "skillsToLearn": [
+        "HBM의 기본 구조와 적층 기술",
+        "패키지 기판의 역할과 제조 공정 기초",
+        "MLCC의 구조와 전기적 특성 기초",
+        "생산능력·수요·재고 지표를 활용한 공급망 분석",
+        "시장 전망과 확인된 기술 사실을 구분해 자료를 읽는 능력"
+      ],
+      "terms": [
+        {
+          "term": "HBM",
+          "explanation": "여러 개의 메모리 칩을 수직으로 쌓고 넓은 연결부로 연결해 높은 대역폭을 제공하는 고성능 메모리다."
+        },
+        {
+          "term": "패키지 기판",
+          "explanation": "반도체 칩을 기판과 연결하고 전기 신호와 전력을 전달하는 패키지의 핵심 부품이다."
+        },
+        {
+          "term": "MLCC",
+          "explanation": "전기를 잠시 저장하고 회로의 전압 변동을 줄이는 데 쓰이는 적층세라믹콘덴서다."
+        },
+        {
+          "term": "공급 병목",
+          "explanation": "수요에 비해 특정 부품이나 생산 공정의 공급능력이 부족해 전체 제품 생산을 제한하는 상황이다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-31",
+      "aiAnalyzedAt": "2026-12-30T19:27:34.852Z"
+    },
+    {
+      "id": 941,
+      "title": "`AI 수혜` 한미반도체, 임직원에 733억 규모 자사주 지급 - 이데일리",
+      "category": "패키징",
+      "source": "\"반도체 첨단 패키징 OR HBM 패키징\" - Google 뉴스",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGc0aTF1eTBwQVVhQy1lNnM4MHRLbzdKb3VKblB1bTBrYWdPWE9vS3hyNWRJS2lYNzFILUFxT1JHa0hyd0J2cFdIZUdyd0MxZFg5RmF6VzZ6OF9mTjZVOEE5YXJBaU5pSFJ2UWh5Y0ttcnhlR0FsS3Z6UWRyTmtkVg?oc=5",
+      "summary": "`AI 수혜` 한미반도체, 임직원에 733억 규모 자사주 지급  이데일리",
+      "technicalSignificance": "한미반도체가 임직원에게 733억 원 규모의 자사주를 지급한다는 내용이다. 제목은 AI 수혜와 연결하고 있지만, 지급 목적·대상 범위·지급 방식과 회사의 구체적인 기술 또는 사업 성과는 제공된 내용만으로 확인하기 어렵다.",
+      "careerRelevance": "반도체 장비 기업의 인재 보상 및 유지 전략과 관련된 소식이다. 회사의 장비 기술과 실적이 채용·보상에 미치는 영향을 살펴보는 데 참고할 수 있지만, 이 소식만으로 채용 확대나 개인 보상 수준을 추정할 수는 없다.",
+      "relatedJobs": [
+        "반도체 패키징 장비 설계 엔지니어",
+        "장비 제어·전장 엔지니어",
+        "장비 설치·유지보수 엔지니어",
+        "반도체 장비 공정 응용 엔지니어",
+        "인사·보상 직무"
+      ],
+      "skillsToLearn": [
+        "반도체 패키징 장비의 구성과 작동 원리",
+        "기계·전기·제어 시스템 기초",
+        "장비 문제 해결과 현장 안전 역량",
+        "기업 공시와 주식 보상 관련 기본 용어",
+        "회사의 사업·기술 정보와 보상 관련 정보를 구분해 해석하는 능력"
+      ],
+      "terms": [
+        {
+          "term": "자사주",
+          "explanation": "회사가 발행한 주식 가운데 회사가 보유하고 있는 주식이다. 지급 조건에 따라 임직원 보상 등에 활용될 수 있다."
+        },
+        {
+          "term": "주식 보상",
+          "explanation": "임직원에게 현금 대신 또는 현금과 함께 주식을 제공해 보상하는 방식이다. 실제 권리와 지급 조건은 제도에 따라 다르다."
+        },
+        {
+          "term": "패키징 장비",
+          "explanation": "칩을 기판이나 다른 칩과 연결하고 조립하는 반도체 후공정에 사용하는 장비다."
+        }
+      ],
+      "aiAnalyzedDate": "2026-12-31",
+      "aiAnalyzedAt": "2026-12-30T19:27:34.852Z"
     },
     {
       "id": 942,
@@ -926,82 +1326,6 @@
       "aiAnalyzedAt": "2026-12-30T19:28:05.395Z"
     },
     {
-      "id": 949,
-      "title": "배선 만들던 기업이 로봇으로…28곳, 1,693억원 걸고 신사업 도전 - 미디어원",
-      "category": "기업·시장",
-      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
-      "publishedAt": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTEFZUUMyb0lOVGVxbzRQZ0ZfcFRHaUpsWmE2TUxoQUdidTFKZkFaZzh3TXQ1bHJpWFp4VXJXQW9zWHJJWDV1NHhqZFVoUmkzQy1LN1Z5VXM0bV9XaVZyem5tcTl2ei1lSUFfbFNfZEU0eERWcC1PMS1iYXF6ZmhtWThhZ1hlaGtNNWRN?oc=5",
-      "summary": "배선 만들던 기업이 로봇으로…28곳, 1,693억원 걸고 신사업 도전  미디어원",
-      "technicalSignificance": "배선 제조 기업이 로봇 분야 신사업에 도전하고 28개 기업이 총 1,693억원을 투자한다는 제목입니다. 기업의 사업 다각화와 로봇 산업 투자 동향을 보여주지만, 반도체 기술이나 투자 대상 기업별 세부 내역은 제공된 내용만으로 확인할 수 없습니다.",
-      "careerRelevance": "제목상 중심 분야는 로봇 신사업이므로 반도체 직무와의 직접적인 연결은 불분명합니다. 로봇에 반도체가 사용될 수는 있지만, 기사 내용만으로 해당 기업들의 반도체 투자나 채용 수요를 추정할 수 없습니다.",
-      "relatedJobs": [
-        "로봇 하드웨어·시스템 엔지니어",
-        "신사업 기획·사업개발 담당자",
-        "제조공정 엔지니어"
-      ],
-      "skillsToLearn": [
-        "로봇 시스템 및 자동화 기초",
-        "사업성·투자 분석",
-        "제조업의 생산공정과 원가 구조 이해"
-      ],
-      "terms": [
-        {
-          "term": "신사업",
-          "explanation": "기업이 기존에 하던 사업과 다른 새로운 분야에서 시작하려는 사업입니다."
-        },
-        {
-          "term": "사업 다각화",
-          "explanation": "기업이 한 분야에만 의존하지 않도록 여러 사업 분야로 활동 범위를 넓히는 전략입니다."
-        },
-        {
-          "term": "투자액",
-          "explanation": "사업을 시작하거나 확대하기 위해 투입하는 금액입니다. 제목만으로는 1,693억원의 기업별 배분이나 투자 목적을 알 수 없습니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-31",
-      "aiAnalyzedAt": "2026-12-30T19:28:05.395Z"
-    },
-    {
-      "id": 933,
-      "title": "로봇·반도체로 사업 갈아탄다…28개 기업, 1693억원 투자 - 데일리톱텐",
-      "category": "기업·시장",
-      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
-      "publishedAt": "2026-12-30",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0RlZaaG95RE4xS1ctV1J5TjdwOVAwU1hlclZNcUVqSHVCWlBqZGp2a3BsNTNxTEY1Rmo0VGZzbHZSMnhNYXJhek93VUZuQmpWWDlzUUc3ekJ1eEhhWXM1Z0NvZFFnd0E?oc=5",
-      "summary": "로봇·반도체로 사업 갈아탄다…28개 기업, 1693억원 투자  데일리톱텐",
-      "technicalSignificance": "28개 기업이 로봇·반도체 분야로 사업을 전환하거나 확장하기 위해 총 1,693억원을 투자한다는 제목입니다. 두 산업을 둘러싼 기업의 사업 재편 움직임을 보여주지만, 기업별 투자액·기술·제품 및 로봇과 반도체 간 투자 배분은 제공된 내용에 없어 구체적인 기술적 의미를 판단하기 어렵습니다.",
-      "careerRelevance": "반도체 분야 진출을 추진하는 기업이 포함된다는 점에서 반도체 제조·설계·사업개발 직무와 연결될 가능성은 있습니다. 다만 어떤 기업이 어떤 반도체 분야에 진출하는지 확인되지 않아 특정 직무 수요를 단정할 수 없습니다.",
-      "relatedJobs": [
-        "반도체 공정·제조 엔지니어",
-        "반도체 설계·검증 엔지니어",
-        "반도체 사업개발 담당자",
-        "로봇 시스템 엔지니어"
-      ],
-      "skillsToLearn": [
-        "반도체 산업 가치사슬 이해",
-        "반도체 공정 또는 설계 기초",
-        "신규 사업의 기술·시장성 분석",
-        "로봇 및 반도체 산업 동향 조사"
-      ],
-      "terms": [
-        {
-          "term": "사업 전환",
-          "explanation": "기업이 기존 사업의 비중을 줄이거나 조정하고 새로운 사업 분야로 중심을 옮기는 것입니다."
-        },
-        {
-          "term": "반도체 가치사슬",
-          "explanation": "반도체의 설계, 제조, 패키징, 검사, 판매에 이르는 산업 단계와 참여 기업의 연결 구조입니다."
-        },
-        {
-          "term": "투자 규모",
-          "explanation": "사업 전환이나 확장에 투입하는 자금의 총액입니다. 제목에 나온 금액이 로봇과 반도체에 각각 얼마나 배분되는지는 알 수 없습니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-31",
-      "aiAnalyzedAt": "2026-12-30T19:28:05.395Z"
-    },
-    {
       "id": 925,
       "title": "서영학 여수시장, 국가산단 반도체 소재 대전환 '현장 행보' - 광주in",
       "category": "기업·시장",
@@ -1039,84 +1363,6 @@
       ],
       "aiAnalyzedDate": "2026-12-30",
       "aiAnalyzedAt": "2026-12-29T19:54:51.735Z"
-    },
-    {
-      "id": 624,
-      "title": "반도체산업지원실장에 주은기 전 삼성전자 부사장 과학기술수석에 전용주 전 SK하이닉스 상무 임명 - 더코리아",
-      "category": "기업·시장",
-      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
-      "publishedAt": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qQV9FNFFfVHc4RjVTYlZuZ2ZkNmdwbDFRRDRWTHNRZDB1S3A1QTc5ZDB2SXE1TGNxV3AyM294S1J3Tmo3b1lvMjgyRQ?oc=5",
-      "summary": "반도체산업지원실장에 주은기 전 삼성전자 부사장 과학기술수석에 전용주 전 SK하이닉스 상무 임명  더코리아",
-      "technicalSignificance": "반도체 업계 경력을 가진 인사가 반도체산업지원실장과 과학기술수석에 임명됐다는 내용입니다. 산업 지원과 과학기술 정책에 업계 경험이 반영될 가능성은 있지만, 담당 업무와 구체적인 정책은 제목만으로 확인하기 어려워 정보가 부족합니다.",
-      "careerRelevance": "반도체 산업 정책, 정부 지원 사업, 산학연 협력 등 기업 외부의 산업 생태계 관련 진로와 연결됩니다. 임명 사실만으로 지원 사업의 확대나 채용 변화를 예측할 수는 없습니다.",
-      "relatedJobs": [
-        "반도체 산업·기술 정책 연구원",
-        "정부 지원 사업 기획 및 운영 담당자",
-        "반도체 기업 대외협력·정부관계 담당자",
-        "산학연 협력 및 사업개발 담당자"
-      ],
-      "skillsToLearn": [
-        "반도체 산업 구조와 공급망 이해",
-        "산업·과학기술 정책 및 지원 사업 분석",
-        "사업 기획서 작성과 이해관계자 협업",
-        "반도체 기업의 주요 공정과 기술 용어 이해"
-      ],
-      "terms": [
-        {
-          "term": "반도체산업지원실",
-          "explanation": "명칭상 반도체 산업을 지원하는 조직을 가리킵니다. 기사 제목에는 조직의 구체적인 권한이나 사업 내용이 제시되지 않았습니다."
-        },
-        {
-          "term": "과학기술수석",
-          "explanation": "정부의 과학기술 관련 정책이나 현안을 다루는 직책을 뜻합니다. 실제 담당 범위는 조직과 직무 설명을 확인해야 합니다."
-        },
-        {
-          "term": "산업 생태계",
-          "explanation": "반도체 기업뿐 아니라 소재·부품·장비 업체, 연구기관, 대학, 정부 등이 서로 연결되어 산업을 이루는 구조입니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-20",
-      "aiAnalyzedAt": "2026-12-19T16:11:40.454Z"
-    },
-    {
-      "id": 622,
-      "title": "[3대 메가프로젝트 성패 기로①] 반도체 ‘인프라 투자’·‘칩 상용화’는 기업에 맡겨야 - 시사저널e",
-      "category": "기업·시장",
-      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
-      "publishedAt": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oT3NTWlo0dUlNQnk5QWVwVmZZLUIwV2NkTzVGUjZrcmtqWGVNbFBncl92Z3BjaTJpMWxybFl0ZGhLd0owanlGNXFKbHMyalZtTkFoMWNJek9BZ2YtNllKZmN6UUkyMTBvb3VuclhBZjJfQdIBdkFVX3lxTE9qSVNwR2Ntclh3elgzZlczQmRvcWJQaVlFWVBhd2NfbGllLWw2NG1FVDgwRDFqcEpLX0dwS29NaWtfakoydUxUOTdiQ3BBRkY0Y1pXTE1keEdPTXNSZHBKNjNfNUIyVkd1RnBqV1d5WktBWHUzTHc?oc=5",
-      "summary": "[3대 메가프로젝트 성패 기로①] 반도체 ‘인프라 투자’·‘칩 상용화’는 기업에 맡겨야  시사저널e",
-      "technicalSignificance": "반도체 메가프로젝트에서 인프라 투자와 칩 상용화를 기업에 맡겨야 한다는 정책·산업 관련 주장입니다. 제목만으로는 어떤 프로젝트나 지원 방안을 다루는지 알 수 없어 기술적 세부사항이나 주장 근거를 평가하기 어렵습니다.",
-      "careerRelevance": "반도체 생산 인프라 구축, 칩 제품화, 사업화 전략과 관련된 직무를 생각해볼 수 있습니다. 정부와 기업의 역할 분담은 산업 환경에 영향을 줄 수 있지만, 기사 제목만으로 구체적인 취업 영향은 판단하기 어렵습니다.",
-      "relatedJobs": [
-        "반도체 생산·시설 인프라 엔지니어",
-        "반도체 제품기획·사업화 담당자",
-        "칩 설계·검증 엔지니어",
-        "반도체 산업·정책 분석가"
-      ],
-      "skillsToLearn": [
-        "반도체 제조 공정과 생산시설의 기본 구조",
-        "칩 설계부터 검증·양산까지의 제품화 과정",
-        "시장성·원가·수율을 고려한 사업성 분석",
-        "반도체 산업 정책과 공공·민간 투자 구조 이해"
-      ],
-      "terms": [
-        {
-          "term": "인프라 투자",
-          "explanation": "반도체 생산이나 연구를 가능하게 하는 시설·장비·전력·용수 등의 기반에 자금을 투입하는 것입니다."
-        },
-        {
-          "term": "칩 상용화",
-          "explanation": "개발된 반도체를 시험과 검증을 거쳐 실제 고객이 구매하고 사용할 수 있는 제품으로 만드는 과정입니다."
-        },
-        {
-          "term": "메가프로젝트",
-          "explanation": "대규모 자금과 여러 기관·기업의 협력이 필요한 사업을 가리키는 표현입니다. 구체적으로 어떤 사업을 뜻하는지는 제공된 내용만으로 확인할 수 없습니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-19",
-      "aiAnalyzedAt": "2026-12-18T17:01:18.776Z"
     },
     {
       "id": 829,
@@ -1325,45 +1571,6 @@
       "terms": []
     },
     {
-      "id": 674,
-      "title": "[심층분석] 인도 AI 시장, 글로벌 빅테크 투자로 인프라 재편…한국 반도체·로봇·데이터센터 기업에 수출 기회 - 뉴스밸류",
-      "category": "기업·시장",
-      "source": "\"반도체 산업 시장 기업 투자\" - Google 뉴스",
-      "publishedAt": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2N2NmNHRlVkpPbnNxQjl5WnFZakVxOEl2c1IzS0l3S1pUOTJqYUY1bmpqTXZvNzZVZ0hOSzRORkowZ2VXYXM1RVp3R1hCelZHSnpfOTNDNEkxb3dUUWxnRWUtbTdpZXZWWUE?oc=5",
-      "summary": "[심층분석] 인도 AI 시장, 글로벌 빅테크 투자로 인프라 재편…한국 반도체·로봇·데이터센터 기업에 수출 기회  뉴스밸류",
-      "technicalSignificance": "인도 AI 시장의 성장과 글로벌 기업 투자로 인프라가 재편되고, 한국 기업에 수출 기회가 있을 수 있다는 전망을 담은 제목입니다. 실제 투자 규모, 인프라 구성, 수출 대상 기업이나 제품은 제공된 내용만으로 확인할 수 없어 기회 규모를 판단하기 어렵습니다.",
-      "careerRelevance": "반도체·데이터센터·로봇 분야의 해외 사업개발과 시장분석, 제품 공급 업무와 연관될 수 있습니다. 인도 시장의 구체적인 수요와 규제에 관한 정보는 추가 확인이 필요합니다.",
-      "relatedJobs": [
-        "반도체 해외사업개발·기술영업",
-        "AI 데이터센터 인프라 엔지니어",
-        "로봇 시스템 엔지니어",
-        "해외시장·산업 분석가"
-      ],
-      "skillsToLearn": [
-        "AI 연산 및 데이터센터 인프라의 기본 구조",
-        "반도체·로봇 제품의 시장 및 경쟁 분석",
-        "수출·해외사업 실무와 국가별 규제 조사",
-        "영어를 포함한 국제 협업·기술 커뮤니케이션"
-      ],
-      "terms": [
-        {
-          "term": "AI 인프라",
-          "explanation": "AI 서비스를 학습하고 운영하는 데 필요한 컴퓨팅 장비, 네트워크, 전력, 냉각 및 데이터센터 등의 기반 시설입니다."
-        },
-        {
-          "term": "데이터센터",
-          "explanation": "서버와 네트워크 장비를 모아 데이터를 저장·처리하고 온라인 서비스를 운영하는 시설입니다."
-        },
-        {
-          "term": "수출 기회",
-          "explanation": "해외 시장의 수요에 맞춰 제품이나 서비스를 판매할 가능성을 뜻합니다. 이 뉴스 제목만으로 실제 계약이나 수출이 확정됐다고 볼 수는 없습니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-19",
-      "aiAnalyzedAt": "2026-12-18T17:01:18.776Z"
-    },
-    {
       "id": 914,
       "title": "[반도체 패권 中] 삼성전자·SK하이닉스 뒤엔 소부장 있었다…K반도체 숨은 주역들 - 중앙이코노미뉴스",
       "category": "공정",
@@ -1467,45 +1674,6 @@
       ],
       "aiAnalyzedDate": "2026-12-30",
       "aiAnalyzedAt": "2026-12-29T19:54:10.898Z"
-    },
-    {
-      "id": 887,
-      "title": "반도체 첨단패키징 '실리콘 브릿지', 국내 공공나노팹서도 구현 - 연합뉴스",
-      "category": "패키징",
-      "source": "\"반도체 첨단 패키징 OR HBM 패키징\" - Google 뉴스",
-      "publishedAt": "2026-11-04",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TYU5IUnd2Vmk4czlKcUlHQjUxdzJjMmdqaE84UEdsellZMnhOR0ctU1JKR25pbUdmVUNfUlRrOXhXNjdZRTdSSXc5RzVETUhSbE5VRGNwTDlHRUHSAWBBVV95cUxOUloyVjF4MDVqN2ozNUZ6SUtlbFk5VHZ4Y1NMUEkxSHBRMkNhNEFuRnpYNS1yYnNNM1FJcUowU3NrVmNzS2t6QTZ0akIxQjEzS2hJeWMtYXdsZGdmT0gzSl8?oc=5",
-      "summary": "반도체 첨단패키징 '실리콘 브릿지', 국내 공공나노팹서도 구현  연합뉴스",
-      "technicalSignificance": "국내 공공나노팹에서 실리콘 브릿지 기반 첨단 패키징을 구현했다는 점이 제목의 핵심입니다. 이는 관련 기술을 연구·시연할 수 있는 기반과 연결될 수 있지만, 구현 수준과 적용 대상, 양산 가능성은 기사 본문 없이는 판단하기 어렵습니다.",
-      "careerRelevance": "칩렛 연결과 첨단 패키징 연구·개발에 관심 있는 취업 준비생에게 관련성이 있습니다. 공공 연구시설에서의 구현은 패키징 공정, 설계, 평가 직무와 맞닿아 있지만 실제 채용이나 산업 적용 여부는 별도 확인이 필요합니다.",
-      "relatedJobs": [
-        "첨단 패키징 공정 엔지니어",
-        "칩렛·패키지 설계 엔지니어",
-        "반도체 공정개발 연구원",
-        "패키지 신뢰성·특성 평가 엔지니어"
-      ],
-      "skillsToLearn": [
-        "칩렛과 2.5D 패키징의 기본 구조",
-        "실리콘 기반 미세 배선과 접합 공정",
-        "패키지 설계 및 열·전기적 특성 평가",
-        "공정 조건 관리와 신뢰성 평가"
-      ],
-      "terms": [
-        {
-          "term": "실리콘 브릿지",
-          "explanation": "서로 다른 칩 사이에 놓여 고밀도 전기 연결을 제공하는 작은 실리콘 구조물입니다. 패키지 안에서 칩 간 신호를 연결하는 데 활용됩니다."
-        },
-        {
-          "term": "칩렛",
-          "explanation": "큰 칩의 기능을 여러 개의 작은 칩으로 나눠 만든 뒤 패키지 안에서 연결하는 설계 방식 또는 개별 칩을 말합니다."
-        },
-        {
-          "term": "공공나노팹",
-          "explanation": "기업·대학·연구기관 등이 나노·반도체 공정 연구에 활용할 수 있도록 마련된 공용 연구시설을 뜻합니다."
-        }
-      ],
-      "aiAnalyzedDate": "2026-12-28",
-      "aiAnalyzedAt": "2026-12-28T06:39:17.749Z"
     },
     {
       "id": 294,
